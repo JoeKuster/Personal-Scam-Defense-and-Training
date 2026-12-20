@@ -10,13 +10,40 @@ This method protects non-technical people with layers that are cheap first and s
 4. **The helper does the technical work.** Sign-ins, approvals, updates, and recovery are handled by the helper. The protected user keeps using their device the way they always have.
 5. **Train in small doses.** One short item a month beats one long course a year. Celebrate reports, never shame clicks.
 6. **Spend only where the matrix says it helps.** Each tier is justified by threats it covers in the [protection matrix](protection-matrix.md).
+7. **There is no one thing.** No single product, setting, or habit makes anyone safe, and attackers change tactics constantly. Layers do the work: when one fails, the next one catches it.
+
+## Why you are a target
+
+**"I have nothing worth stealing" is the most expensive belief in security.** Attacks are automated. Nobody chose you. A program sent the same message to millions of people, and AI now lets criminals write a personal, fluent message to every one of them at almost no cost. You are never "not worth their time," because it costs them no time.
+
+There is almost always something of value:
+
+- **Your money,** in any amount.
+- **Your identity,** for opening accounts and filing false claims.
+- **Your email and social accounts,** which are trusted by everyone who knows you. A stolen account is used to scam your contacts in your name.
+- **Your device,** which can live rent free in a criminal network: sending spam, hiding their traffic, or attacking others.
+- **Your saved passwords and sign-in sessions,** which are sold in bulk.
+- **Your access to someone else:** your employer, a relative with savings, a business you buy from.
+
+## The locksmith's advice
+
+A locksmith will tell you that you do not need the best lock in the world. You need a better lock than your neighbors, because a thief working down the street takes the easy doors first.
+
+That still holds, and the free steps in [Tier 0](tier-0-foundation.md) and [Tier 1](tier-1-family-basics.md) are that better lock. They defeat the automated, try-every-door attacks that make up most of what reaches you.
+
+Two things have changed since the locksmith's day:
+
+- **AI lets attackers try every door on every street at once.** "Better than the neighbors" now means better than the automated attack, not better than the house next door.
+- **Many scams do not pick the lock at all.** They ring the bell and talk their way in. Habits, a passphrase, and safeguards at the bank cover that. See the [scenario packs](scenarios.md).
+
+So: no single fix, no perfect safety, and no reason for despair. A handful of layers puts you well ahead, and reviewing them a few times a year keeps you there.
 
 ## The threats that actually hit families and small teams
 
 | # | Threat | What it looks like |
 | --- | --- | --- |
 | 1 | Phishing links | A text about a package, toll, bank alert or prize, with a link to a fake sign-in or payment page |
-| 2 | Malicious and adware apps | "Cleaner", "booster", flashlight, wallpaper or free VPN apps full of ads, or apps installed from outside the official store |
+| 2 | Malicious and adware apps | "Cleaner", "booster", flashlight, wallpaper or free VPN apps full of ads, apps installed from outside the official store, or a fake "verify you are human" page that tells you to paste a command |
 | 3 | Fake virus pop-ups | A browser page that says the device is infected, an email about a charge you did not make, or a search result, each showing a phone number to call |
 | 4 | Remote-access takeover | A "support agent" asks the user to install a remote tool, then takes over the device or bank account |
 | 5 | Account takeover | Reused or weak passwords, or codes read out to a scammer |
@@ -77,7 +104,13 @@ One person holding the keys to another adult's devices is a position of trust. H
 Every page in this repository leans on two short rules for the protected user:
 
 - **The contact-first rule:** nobody who contacts you first gets a code, a password, a payment, or access to your device.
-- **The trusted-helper rule:** only your named helper connects to your device, and only after you asked for help. Sharing your screen in a chat or video call counts as connecting.
+- **The trusted-helper rule:** only your named helper connects to your device, and only after you asked for help. Sharing your screen in a chat or video call counts as connecting. Never install a remote access app unless your helper asked for it, by name, on a call you started.
+
+Three habits back them up:
+
+- **Fall back to what you already had.** The number on your card, the contact already saved, the old email address. A "new number" or "new email" is confirmed on the old one first.
+- **Use a passphrase** with family and with your helper, shared only in a way that leaves no record. See the [family verification pack](scenarios.md#family-verification-pack).
+- **Never paste a command** because a page, a caller, or a chat told you to. See [fake CAPTCHA pages](scenarios.md#fake-captcha-and-paste-this-command-pages).
 
 ## What this method does not cover
 

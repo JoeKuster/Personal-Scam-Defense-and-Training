@@ -6,6 +6,7 @@ Plain-language meanings for the words used in this repository. Listed A to Z.
 | --- | --- |
 | Admin (administrator) account | A computer account that is allowed to install software and change system settings. Everyday use is safer from a standard account. |
 | Adware | An app whose real job is to show ads, often full-screen and hard to close. Usually arrives disguised as a "cleaner" or "booster." |
+| AI agent | An AI tool that can take actions for you, such as browsing, clicking, sending, or running commands, not only answer questions. |
 | Allow-list | A list of approved apps. Anything not on the list cannot be installed. The opposite of trying to list everything bad. |
 | Antivirus | Software that looks for and blocks known malicious programs. Windows, Mac, Android, and iPhone all have protection built in. |
 | Authenticator app | An app that shows a short, changing code or an approval prompt as your second step when signing in. |
@@ -14,32 +15,38 @@ Plain-language meanings for the words used in this repository. Listed A to Z.
 | BEC (business email compromise) | A scam where a criminal pretends to be a boss, vendor, or customer by email to redirect a payment. |
 | Browser | The app you use to open websites, such as Chrome, Safari, Edge, or Firefox. |
 | Carrier | The company that provides your mobile phone service. |
-| Code word | A word your family agrees on in private. A caller claiming an emergency must say it. |
+| ClickFix | The security industry's name for the fake CAPTCHA trick. See Fake CAPTCHA. |
+| Code word or passphrase | A word or short phrase your family and helper agree on in private and never write down. A caller asking for money, a code, or access must say it. |
 | Compliance policy | A set of minimum rules for a managed device, such as "has a PIN" or "is updated." The helper is alerted when a device falls below them. |
 | Conditional Access | A Microsoft feature that decides whether a sign-in is allowed based on conditions, such as "only from a healthy, managed device." Other platforms call this context-aware access. |
 | Contact-first rule | Nobody who contacts you first gets a code, a password, a payment, or access to your device. |
 | Control | Any setting, tool, or habit that lowers a risk. A screen lock is a control. So is a call-back rule. |
 | Credit freeze | A free lock on your credit file (US) that stops anyone opening new credit in your name. You can lift it whenever you need to. |
+| Deepfake | Audio, video, or a picture made by a computer to look or sound like a real person. |
 | DMARC, SPF, DKIM | Three settings a business publishes so other mail systems can tell real email from its domain apart from forgeries. |
 | DNS | The internet's phone book. It turns a name like example.com into the address a device connects to. |
 | EDR (endpoint detection and response) | Security software that watches a computer's behavior, not only known bad files, and helps investigate and undo an attack. |
 | End-of-life (EOL) | A device or system the maker no longer updates. New security holes stay open forever. |
 | Endpoint | Any device a person uses: phone, tablet, laptop, desktop. |
 | Factory reset | Erasing a device back to the state it was in when new. |
+| Fake CAPTCHA | A fake "prove you are human" page that tells you to press keys and paste a command. Doing so installs malicious software. |
 | Filtering DNS | A DNS service that refuses to look up known scam, malware, or ad sites, so they fail to load in any app. |
 | Fully managed (Android) | A setup where the whole phone is controlled by a management service. It requires a factory reset to start. |
+| Infostealer | Malware that copies saved passwords, sign-in sessions, and wallet files and sends them to a criminal. |
 | Malware | Any software made to harm you or steal from you. Viruses and ransomware are kinds of malware. |
 | MDM (mobile device management) | A service that lets a helper or company set rules on devices from a distance: required PIN, approved apps, remote lock, and remote erase. |
 | MDR (managed detection and response) | A paid team that watches your security alerts around the clock and responds for you. |
 | MFA, 2FA, or two-step sign-in (multi-factor or two-factor authentication) | Signing in with two things: something you know (a password) plus something you have (a phone prompt, code, or security key). Also called two-step verification. |
 | Operating system (OS) | The main software that runs a device, such as Android, iOS, Windows, or macOS. |
 | Passkey | A newer way to sign in with your fingerprint, face, or device PIN in place of a password. A passkey cannot be typed into a fake site. |
+| Passphrase | See Code word or passphrase. |
 | Password manager | An app that creates and remembers a different strong password for every site and fills it in only on the real site. |
 | Phishing | A message that pretends to be from a company or person you trust to get you to click a link, share a code, or pay. |
 | Phishing-resistant MFA | A second step that cannot be handed to a fake website, such as a passkey or security key. |
 | Pop-up | A small window or message that appears on top of what you were doing. Many fake virus warnings are pop-ups. |
 | Port-out or SIM swap | A scam where a criminal convinces your phone carrier to move your number to their SIM, so they receive your calls and text codes. |
 | Private DNS | The Android setting where you enter a filtering DNS provider's name. |
+| Prompt injection | Hidden instructions inside a web page, email, or document that try to steer an AI assistant reading it. |
 | Protected user | In this repository, the person being looked after. No technical skill is expected. |
 | Protection matrix | A table of threats (rows) against protection levels (columns), with a score in each cell. It shows where you are weak and what to add next. |
 | QR code | A square barcode you scan with a phone camera. It opens a link, so treat it like a link from whoever put it there. |
@@ -58,6 +65,7 @@ Plain-language meanings for the words used in this repository. Listed A to Z.
 | SOC (security operations center) | A team that monitors security alerts. |
 | Standard user | A computer account that cannot install most software or change system settings without an admin's password. |
 | Tenant | An organization's private space in a cloud service such as Microsoft 365 or Google Workspace. It holds the organization's accounts, devices, and rules. |
+| Terminal, Run box, PowerShell | Places on a computer where typed commands run. No website needs you to open one. |
 | Tier | A level of protection in this repository, from 0 (free basics) to 4 (enterprise grade). Each tier includes the ones below it. |
 | Trusted helper | The one named person who handles the technical side for a protected user. |
 | Trusted-helper rule | Only your named helper connects to your device, and only after you asked for help. |

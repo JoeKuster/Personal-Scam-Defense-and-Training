@@ -12,6 +12,15 @@ You do not need to read the whole repository. Do the first 15 minutes today, the
 2. **Slow down and check through a second path.** Hang up and call the number on the back of your card. Close the message and open the real app. Ask someone you trust.
 3. **Layers beat willpower.** Nobody spots every scam. A few free settings stop many of them before you ever have to decide. The rules on this page cover the rest.
 
+## Is this really worth doing?
+
+Yes, for two reasons.
+
+- **You are a target, whoever you are.** Attacks are automated, and AI lets criminals write to everyone at once. Even with little money, your email account and your device are worth stealing, to scam the people who trust you. See [why you are a target](methodology.md#why-you-are-a-target).
+- **You do not need to be perfect.** A locksmith will tell you that you do not need the best lock in the world, only a better one than most. The free steps on this page are that lock.
+
+There is no one thing that makes anyone safe, and attackers keep changing tactics. A few layers, checked a few times a year, put you well ahead.
+
 ## The first 15 minutes (free)
 
 If you are helping someone else, do these on your own phone first, then do them together. If you are doing this for yourself, go at your own pace.
@@ -46,6 +55,18 @@ Follow [Tier 1: Family basics](tier-1-family-basics.md). In short:
 5. Print the [one-page guide](../training/one-page-guide.md) and put it by the phone.
 6. Do month 1 of the [training plan](../training/curriculum.md) together. It takes ten minutes.
 
+## Five habits to agree on (free)
+
+1. **Use a passphrase** with your family and your helper. Share it in person only, never in a text, email, or recorded call. [How](scenarios.md#family-verification-pack).
+2. **Fall back to the old number.** If anyone contacts you, check through the number on your card or the contact you already had. Do not trust a "new number" or "new email" until the old one confirms it.
+3. **Never install a remote access app** unless your helper asked for it, by name, on a call you started.
+4. **Never paste a command** because a web page told you to, even one that looks like an ordinary "I am not a robot" check. [Why](scenarios.md#fake-captcha-and-paste-this-command-pages).
+5. **A voice or a face is not proof.** Both can be faked. [Deepfakes](deepfakes.md).
+
+## Settings for your device
+
+Step-by-step settings for [Windows, Mac, Linux, Android, and iPhone](platforms/README.md).
+
 ## Add the free money and phone protections
 
 These are not tied to a tier. Most take five to twenty minutes each and cost nothing. They are listed in [scenario packs](scenarios.md):
@@ -71,7 +92,7 @@ Move up only if one of these is happening:
 
 ## Learn with an AI assistant
 
-If you use an AI chat assistant, the [prompts folder](../prompts/README.md) has ready-made prompts that turn this repository into a tutor: quizzes, practice scam calls, and a personal plan builder.
+If you use an AI chat assistant, the [prompts folder](../prompts/README.md) has ready-made prompts that turn this repository into a tutor: quizzes, practice scam calls, and a personal plan builder. Read [using AI tools safely](ai-safety.md) first.
 
 ## Report what you see
 

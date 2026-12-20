@@ -1,5 +1,13 @@
 # Changelog
 
+## Version 2.1, December 2026
+
+- Added [platform guides](docs/platforms/README.md) for Windows, macOS, Linux, Android, and iPhone.
+- Added [deepfakes and cloned voices](docs/deepfakes.md), [using AI tools safely](docs/ai-safety.md), [public threat reports](docs/threat-reports.md), and [build your own security advisor](prompts/build-your-own-advisor.md) with prompt injection protection.
+- Added the fake CAPTCHA and paste-this-command pack.
+- Family verification pack: passphrase handling that leaves no record, fall back to the old number, never trust a new number or email.
+- Methodology: no single fix, why everyone is a target, and the locksmith's advice.
+
 ## Version 2, December 2026
 
 - Added a beginner path: [Start here](docs/start-here.md), [If you were scammed](docs/if-you-were-scammed.md), [How to report a scam](docs/reporting.md), and a [glossary](docs/glossary.md).

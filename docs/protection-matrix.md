@@ -42,7 +42,7 @@ Product names in this table come from the Microsoft worked example. Other platfo
 | # | Threat | Tier 0 | Tier 1 adds | Tier 2 adds | Tier 3 adds | Tier 4 adds |
 | --- | --- | --- | --- | --- | --- | --- |
 | 1 | Phishing links | Browser safe browsing | Filtering DNS, password manager fills only real sites, training | Defender web protection on phones, DNS locked by policy | Safe Links in email, Conditional Access limits what a stolen sign-in can reach | Phishing simulation, secure web gateway |
-| 2 | Malicious and adware apps | Official store, Play Protect or Gatekeeper | Training, one browser | Approved apps only, sideloading blocked, Defender malware scanning | EDR on computers | Advanced hunting |
+| 2 | Malicious and adware apps | Official store, Play Protect or Gatekeeper | Training, one browser, the never-paste-a-command rule | Approved apps only, sideloading blocked, Defender malware scanning | EDR on computers | Advanced hunting |
 | 3 | Fake virus pop-ups | None | Filtering DNS and ad blocking, website notifications blocked, the trusted-helper rule, printed guide | SmartScreen with no override, standard user | EDR flags follow-on installs | MDR team responds |
 | 4 | Remote-access takeover | None | Trusted-helper rule, standard user | Phones: remote tools not on the allow-list cannot be installed. Computers: known scammer tools blocked, Quick Assist removed. Screen sharing inside approved chat apps is still possible | EDR can alert on remote tools if someone watches the alerts | MDR team watches and responds |
 | 5 | Account takeover | Account recovery set | Password manager, MFA on key accounts, backup codes printed | Same as Tier 1 | Conditional Access, phishing-resistant MFA for admins | Identity risk policies, privileged identity management |
@@ -58,6 +58,8 @@ Product names in this table come from the Microsoft worked example. Other platfo
 - Tier 2 is where malicious apps go from "hope they notice" to "blocked by policy." It makes remote-access takeover much harder, but it cannot stop someone sharing their screen in an ordinary chat app, so the trusted-helper rule still matters.
 - Tiers 3 and 4 mostly add business email protection, access control that depends on device health, and people who watch alerts.
 - Scores for Tiers 3 and 4 assume business accounts inside the tenant. A personal email or bank account stays at its Tier 2 score.
+- Fake "prove you are human" pages that have you paste a command belong to row 2. You run the attacker's program yourself, so antivirus and a standard account often do not stop it. The rule in the [fake CAPTCHA pack](scenarios.md#fake-captcha-and-paste-this-command-pages) is the main defense below Tier 2.
+- No tier reaches "safe." A 3 means strong, not solved. Attackers change tactics, so re-score a few times a year.
 - The totals add ten rows as if they were equally important. They are not. Use the totals to compare tiers, and use your own weights to decide.
 
 Charts built from these scores: [protection charts](protection-charts.md).
@@ -70,7 +72,7 @@ For these rows, a 2 means an agreed rule plus a safeguard at the bank or carrier
 
 | # | Threat | Tier 0 | Tier 1 | Tier 1 plus packs | Packs that help |
 | --- | --- | --- | --- | --- | --- |
-| A | Impersonation calls (bank, government, "grandchild in trouble," cloned voices) | 0 | 1 | 2 | [Family verification](scenarios.md#family-verification-pack), [Money and identity](scenarios.md#money-and-identity-pack) |
+| A | Impersonation calls (bank, government, "grandchild in trouble," cloned voices and deepfake video) | 0 | 1 | 2 | [Family verification](scenarios.md#family-verification-pack), [Money and identity](scenarios.md#money-and-identity-pack) |
 | B | Romance and investment scams | 0 | 1 | 1 | [Relationship and investment](scenarios.md#relationship-and-investment-pack), [Money and identity](scenarios.md#money-and-identity-pack) |
 | C | Payment pressure (gift cards, wires, crypto, payment apps) | 0 | 1 | 2 | [Money and identity](scenarios.md#money-and-identity-pack) |
 | D | Identity theft and new accounts in your name | 0 | 0 | 2 | [Money and identity](scenarios.md#money-and-identity-pack) |

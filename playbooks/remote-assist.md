@@ -1,6 +1,6 @@
 # Playbook: remote assist
 
-The protected user learns one rule: **only the trusted helper connects, only through the approved tool, and only after the user asked for help.** Every option below is set up so the user approves each session.
+The protected user learns one rule: **only the trusted helper connects, only through the approved tool, and only after the user asked for help.** They never install a remote access app unless the helper asked for it, by name, on a call the user started. If in doubt, the user asks for the passphrase (see the [family verification pack](../docs/scenarios.md#family-verification-pack)). Every option below is set up so the user approves each session.
 
 ## Options
 

@@ -4,6 +4,8 @@ The tiers are a ladder. Scenario packs are side steps: small groups of controls 
 
 Find the situation that sounds like yours, then add the packs it lists.
 
+Two are for everyone, whatever the situation: the [family verification pack](#family-verification-pack) and the [fake CAPTCHA rule](#fake-captcha-and-paste-this-command-pages).
+
 ## Which packs fit which situation
 
 | Situation | Minimum tier | Packs to add | Consider moving up when |
@@ -41,15 +43,36 @@ For an older relative, the helper can offer to be added as a read-only viewer or
 
 ## Family verification pack
 
-**Covers:** "grandchild in jail" calls, cloned voices, fake bank and government callers. **Cost:** free. **Time:** 15 minutes.
+**Covers:** "grandchild in jail" calls, cloned voices and deepfake video, fake bank and government callers, and anyone pretending to be your trusted helper. **Cost:** free. **Time:** 15 minutes.
 
-1. **Agree on a family code word.** Anyone calling with an emergency and asking for money must say it. Do not write it in a text or post it anywhere.
-2. **Adopt the call-back rule:** hang up, then call the person or company on a number you already have. A real emergency survives a two-minute call back.
-3. **Know that caller ID can be faked** and that a familiar voice can be copied from a short clip. A voice alone proves nothing.
-4. **Let unknown numbers go to voicemail.** First add doctors, the pharmacy, the bank, and family to contacts. Then turn on call screening or "silence unknown callers." Check voicemail once a day.
-5. **Practice once.** Have a family member call and play the scammer. The [practice call prompt](../prompts/learner-prompts.md#practice-a-scam-phone-call) is a script you can run with an AI assistant.
+1. **Agree on a code word or passphrase,** with your family and with your trusted helper. A short phrase of three or four unrelated words is harder to guess than one word. Anyone who calls with an emergency, or asks for money, a code, or access to a device, must say it.
+2. **Share it only in a way that leaves no record.** Say it in person, or on a call you started yourself to a number you already had. Never put it in a text, an email, a chat app, a voicemail, a shared note, or a social post. Do not say it on a recorded or transcribed call, such as a video meeting with captions or an AI note-taker running. Anything that leaves a trail can be read later by someone who gets into that account.
+3. **Never say it to someone who asks for it.** The caller proves themselves to you. If a caller says "what is our code word?", that is a scammer fishing. If you think it has leaked, choose a new one in person.
+4. **Fall back to the old number, always.** Hang up, then contact the person or company the way you did before today: the number already saved in your phone, the number on the back of your card, the address you have always used. A real emergency survives a two-minute call back.
+5. **Do not trust a "new number" or a "new email."** "I dropped my phone, this is my new number" and "we have changed our email address" are how these scams open. Confirm the change on the old number or the old address, or through another family member, before you use the new one.
+6. **A voice, a face, or caller ID proves nothing.** All three can be faked, live. See [deepfakes and cloned voices](deepfakes.md).
+7. **Let unknown numbers go to voicemail.** First add doctors, the pharmacy, the bank, and family to contacts. Then turn on call screening or "silence unknown callers." Check voicemail once a day.
+8. **Practice once.** Have a family member call and play the scammer. The [practice call prompt](../prompts/learner-prompts.md#practice-a-scam-phone-call) is a script you can run with an AI assistant.
+
+The same passphrase protects the helper relationship. If a message or call that seems to come from your helper asks you to install something, share your screen, or read out a code, ask for the passphrase and call them back on the number you already have.
 
 Read more: FTC on [family emergency scams](https://consumer.ftc.gov/articles/scammers-use-fake-emergencies-steal-your-money) and [impersonation scams](https://consumer.ftc.gov/articles/how-avoid-government-impersonation-scam).
+
+## Fake CAPTCHA and "paste this command" pages
+
+**Covers:** fake "verify you are human" pages, fake error fixes, fake meeting or update downloads, and fake support chats that tell you to copy and paste a command. Security people call this ClickFix. **Cost:** free. **Time:** 5 minutes to learn.
+
+**How it works.** A web page shows a familiar "I am not a robot" box. When you click, it quietly copies a command to your clipboard. Then it shows steps: "Press the Windows key and R. Press Ctrl and V. Press Enter." On a Mac it says to open Terminal and paste. You have just run the attacker's program yourself, so most protections do not stop it. It usually installs software that steals saved passwords, sign-in sessions, and wallet files within seconds.
+
+**The rule.** A real "prove you are human" check only asks you to tick a box, pick pictures, or solve a puzzle on the page. It never asks you to press a key combination, open Run, PowerShell, Terminal, or Command Prompt, or paste anything anywhere.
+
+1. **Never paste or type a command because a web page, an email, a caller, a video, or a chat told you to.** Not into Run, a terminal, File Explorer's address bar, or the browser's address bar.
+2. **If a page asks, close the tab.** If it will not close, turn the device off.
+3. **The same trick wears other costumes:** "fix this error," "update your browser," "join the meeting," "unlock the document," "claim your refund," and step-by-step "fixes" in video comments or from an AI chat page.
+4. **If your helper ever needs you to run something,** they will be on a call you started, and they will say the passphrase.
+5. **If you already did it,** treat it as a break-in. Disconnect the device from the internet and follow [if you were scammed](if-you-were-scammed.md). From a different device, change your email password first, then bank and other passwords, and sign out of all sessions. Treat every password saved in that browser as stolen.
+
+Platform details: [Windows](platforms/windows.md#the-paste-a-command-trick-on-windows), [macOS](platforms/macos.md#the-two-tricks-that-beat-a-macs-protection), [Linux](platforms/linux.md#the-paste-a-command-trick-on-linux).
 
 ## Phone number pack
 
@@ -81,7 +104,7 @@ These scams run for weeks or months and feel like a real relationship. Technical
 1. **The rule:** never send money, gift cards, or cryptocurrency to someone you have not met in person, and never invest through a site or app a new online friend recommends.
 2. **Warning signs:** they avoid meeting in person, they move the chat to a private messaging app quickly, they talk about a sure investment, there is always a reason they need money.
 4. **A second opinion:** agree that any new online relationship that turns to money gets mentioned to the helper. No judgment.
-3. **A video call is not proof.** Faces and voices can be faked live.
+3. **A video call is not proof.** Faces and voices can be faked live. See [deepfakes](deepfakes.md).
 5. **Search before you trust.** Save the profile photo and upload it to an image search such as images.google.com to see whether it appears under other names. Search the investment site's name with the word "scam."
 6. **The trusted contact and transfer limits** from the money and identity pack slow things down if it goes wrong.
 

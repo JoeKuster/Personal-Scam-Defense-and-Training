@@ -120,6 +120,7 @@ These are designed for children's accounts. For protecting an adult, see [altern
 
 | Resource | From |
 | --- | --- |
+| [Public threat reports](threat-reports.md) | The yearly reports from the FBI, FTC, Microsoft, Verizon, and others, with prompts for studying them |
 | [The six-month curriculum](../training/curriculum.md) | This repository, built from free government and nonprofit material |
 | [FTC consumer scam advice](https://consumer.ftc.gov/scams) | US Federal Trade Commission |
 | [Pass It On](https://consumer.ftc.gov/features/pass-it-on) | FTC material written for older adults to share |

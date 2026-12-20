@@ -25,6 +25,7 @@ Steps 1 to 10 work in any country. Phone numbers and reporting sites marked (US)
 9. **Check what the scammer may have changed:**
    - In your email account, look for forwarding rules, filters, and recovery phone numbers or addresses you did not add. Remove them.
    - In your bank and payment apps, look for new payees or linked accounts you did not add.
+   - If you pasted a command because a web page told you to, treat it the same way as someone controlling your computer.
    - If someone controlled your computer, change every password that was saved in its browser, starting with email and bank. Do this from a different device.
 10. **Write down what happened** while you remember: dates, amounts, phone numbers, names, screenshots. Reports and banks will ask for it.
 11. **If you shared your Social Security number or other identity details (US),** go to [IdentityTheft.gov](https://www.identitytheft.gov/) for a step-by-step recovery plan, and freeze your credit (see the [money and identity pack](scenarios.md#money-and-identity-pack)).

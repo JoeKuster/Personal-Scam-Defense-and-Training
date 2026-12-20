@@ -46,6 +46,10 @@ Nothing in higher tiers can fix a device that no longer gets security updates. D
 
 Check support dates for any device at [endoflife.date](https://endoflife.date/).
 
+## Settings for each device
+
+The [platform guides](platforms/README.md) list where each setting lives on Windows, Mac, Linux, Android, and iPhone.
+
 ## Next
 
 - More free options for each job: [free tools](free-tools.md).

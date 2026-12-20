@@ -18,6 +18,8 @@ It starts with basics that cost nothing and take 15 minutes. It climbs, one leve
 | Running a small business | [Small business payments pack](docs/scenarios.md#small-business-payments-pack) (free, one hour) | [Tier 3: Small business](docs/tier-3-small-business.md) |
 | The "family IT person" with a Microsoft tenant | [Worked example: Microsoft tenant](docs/microsoft-tenant-example.md) | [Managed enrollment playbook](playbooks/managed-enrollment.md) |
 | On Apple or Google, not Microsoft | [Alternatives](docs/alternatives.md) | The same tiers, different tools |
+| Looking for settings on my device | [Platform guides](docs/platforms/README.md) for Windows, Mac, Linux, Android, iPhone | [Tier 1](docs/tier-1-family-basics.md) |
+| Using AI tools and want to stay safe | [Using AI tools safely](docs/ai-safety.md) | [Build your own security advisor](prompts/build-your-own-advisor.md) |
 | Learning with an AI assistant | [AI prompts](prompts/README.md) | Paste the [context pack](prompts/context-pack.md) and go |
 
 Want to report a scam, even one that did not work? See [How to report a scam](docs/reporting.md).
@@ -25,6 +27,12 @@ Want to report a scam, even one that did not work? See [How to report a scam](do
 Not sure what a word means? See the [glossary](docs/glossary.md).
 
 If you are new, you can stop reading this page now and open [Start here](docs/start-here.md). Everything below explains how the full method is built.
+
+## Three things to know before you start
+
+- **There is no one thing.** No product or setting makes anyone safe, and attackers change tactics constantly. This guide is built from layers for that reason.
+- **You are a target, whoever you are.** Attacks are automated, and AI lets criminals reach everyone at once. An email account or a device is worth stealing even when the bank balance is not. See [why you are a target](docs/methodology.md#why-you-are-a-target).
+- **You do not need the best lock in the world.** You need a better one than most. The free steps here are that lock. See [the locksmith's advice](docs/methodology.md#the-locksmiths-advice).
 
 ## The idea in one picture
 
@@ -100,6 +108,10 @@ That is an example, not a requirement. The [alternatives](docs/alternatives.md) 
 | [docs/if-you-were-scammed.md](docs/if-you-were-scammed.md) | What to do right now, and where to report | Beginner |
 | [docs/reporting.md](docs/reporting.md) | How and where to report a scam, by type and by country | Beginner |
 | [docs/glossary.md](docs/glossary.md) | Plain-language meanings | Beginner |
+| [docs/platforms/](docs/platforms/README.md) | Settings for Windows, macOS, Linux, Android, and iPhone | Beginner |
+| [docs/deepfakes.md](docs/deepfakes.md) | Cloned voices and fake video, and what still works | Beginner |
+| [docs/ai-safety.md](docs/ai-safety.md) | Using AI tools safely, including prompt injection | Beginner to helper |
+| [docs/threat-reports.md](docs/threat-reports.md) | Public threat reports, and how to study them with AI | Helper |
 | [docs/free-tools.md](docs/free-tools.md) | Free tools and services, by job | Beginner |
 | [docs/scenarios.md](docs/scenarios.md) | Free add-on packs for specific situations | Beginner |
 | [training/](training/) | Free six-month curriculum and a printable one-page guide | Beginner |
@@ -121,6 +133,7 @@ That is an example, not a requirement. The [alternatives](docs/alternatives.md) 
 - **Consent first.** Only manage devices with the owner's clear agreement. Explain what you will see by default, what you could see as an administrator, and what you promise not to look at. They can end it at any time.
 - **Least privilege.** The protected user gets a standard account, approved apps only, and no admin rights they do not need.
 - **Two rules for the protected user.** The contact-first rule: nobody who contacts you first gets a code, a password, a payment, or access to your device. The trusted-helper rule: only your named helper connects to your device, and only after you asked for help.
+- **Three habits behind the rules.** Fall back to the number or address you already had. Use a passphrase that was never written down. Never paste a command a web page gave you.
 - **Checks on the helper.** The helper never holds bank passwords, and a second trusted person knows the arrangement. See [methodology](docs/methodology.md#checks-on-the-helper).
 - **Prefer prevention over cleanup.** Stopping an app or a link at the door is cheaper than removing adware later.
 - **Never shame a click.** People who fear blame stop reporting. Reports are the best early warning you have.
