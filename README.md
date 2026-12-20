@@ -20,6 +20,8 @@ It starts with basics that cost nothing and take 15 minutes. It climbs, one leve
 | On Apple or Google, not Microsoft | [Alternatives](docs/alternatives.md) | The same tiers, different tools |
 | Learning with an AI assistant | [AI prompts](prompts/README.md) | Paste the [context pack](prompts/context-pack.md) and go |
 
+Want to report a scam, even one that did not work? See [How to report a scam](docs/reporting.md).
+
 Not sure what a word means? See the [glossary](docs/glossary.md).
 
 ## The idea in one picture
@@ -94,6 +96,7 @@ That is an example, not a requirement. The [alternatives](docs/alternatives.md) 
 | --- | --- | --- |
 | [docs/start-here.md](docs/start-here.md) | The first 15 minutes, first hour, and first weekend | Beginner |
 | [docs/if-you-were-scammed.md](docs/if-you-were-scammed.md) | What to do right now, and where to report | Beginner |
+| [docs/reporting.md](docs/reporting.md) | How and where to report a scam, by type and by country | Beginner |
 | [docs/glossary.md](docs/glossary.md) | Plain-language meanings | Beginner |
 | [docs/free-tools.md](docs/free-tools.md) | Free tools and services, by job | Beginner |
 | [docs/scenarios.md](docs/scenarios.md) | Free add-on packs for specific situations | Beginner |

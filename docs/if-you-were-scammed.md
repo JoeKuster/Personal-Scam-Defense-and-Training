@@ -26,7 +26,7 @@ This page uses US contacts first. Other countries are listed at the bottom.
 
 ## This week: report it
 
-Reporting helps investigators and sometimes helps you recover money.
+Reporting helps investigators and sometimes helps you recover money. The full guide, by scam type and by country, is in [How to report a scam](reporting.md).
 
 | Where | What for |
 | --- | --- |

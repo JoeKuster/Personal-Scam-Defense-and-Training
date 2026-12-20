@@ -73,7 +73,7 @@ Scenario packs (mostly free):
 
 To build a personal matrix: list people and devices, pick the threats that apply, weigh each low, medium, or high, score today honestly, find high-weight threats scoring 0 or 1, choose the cheapest control that raises each by one point, assign an owner and date, re-score every three months.
 
-If someone was scammed: stop contact, disconnect the device if someone is connected, call the bank on the number on the card, change the email password from a trusted device, tell a trusted person, report it (in the US: ReportFraud.ftc.gov and IC3.gov), and beware of "recovery" scams afterward.
+If someone was scammed: stop contact, disconnect the device if someone is connected, call the bank on the number on the card, change the email password from a trusted device, tell a trusted person, report it to the national fraud agency and to the service where it happened (in the US: ReportFraud.ftc.gov and IC3.gov; scam texts go to 7726), and beware of "recovery" scams afterward.
 
 Confirm you have read this by replying with a three-sentence summary of the method, then ask me who I am trying to protect.
 ```

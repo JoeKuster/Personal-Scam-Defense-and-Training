@@ -68,6 +68,20 @@ First tell me if there is anything urgent I should do right now.
 Then explain which scam pattern this matches, what the warning signs were, and what single habit or setting would have stopped it.
 ```
 
+## Help me write a scam report
+
+Do the urgent steps in [If you were scammed](../docs/if-you-were-scammed.md) first. Leave out passwords, codes, and full account numbers.
+
+```text
+Help me write a clear report about a scam, to submit to my bank and to a fraud reporting agency.
+Ask me one question at a time to collect: what happened in order, dates and times, how I was contacted, the phone numbers, email addresses, or website names the scammer used, how I paid and how much, and what I have already done.
+Do not ask for passwords, sign-in codes, or full card or account numbers.
+Then write a short factual summary in plain words, with a timeline, that I can paste into a report form.
+Finish with a list of the places I should report this in [my country], and remind me to check each address myself.
+```
+
+Where to send it: [How to report a scam](../docs/reporting.md).
+
 ## Make it stick
 
 ```text

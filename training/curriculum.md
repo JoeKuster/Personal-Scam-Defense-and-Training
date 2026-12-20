@@ -19,7 +19,7 @@ Celebrate every scam the protected user reports. Never shame a click.
 - [National Cybersecurity Alliance online safety basics](https://staysafeonline.org/resources/online-safety-basics): short webinars and guides.
 - The other free Global Cyber Alliance courses in the same bundle: passwords and 2FA, software updates, backups.
 - FTC consumer alerts: pick one new scam alert a month to share.
-- Report real scams: forward spam texts to 7726 and report fraud at ReportFraud.ftc.gov (US).
+- Report real scams: see [how to report a scam](../docs/reporting.md).
 
 ## Learn with an AI assistant
 

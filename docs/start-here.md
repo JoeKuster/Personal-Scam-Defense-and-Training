@@ -73,6 +73,10 @@ Move up only when the [protection matrix](protection-matrix.md) shows a threat t
 
 If you use an AI chat assistant, the [prompts folder](../prompts/README.md) has ready-made prompts that turn this repository into a tutor: quizzes, practice scam calls, and a personal plan builder.
 
+## Report what you see
+
+Reporting a scam message takes a minute and protects other people. See [How to report a scam](reporting.md).
+
 ## Words you do not know
 
 See the [glossary](glossary.md).
