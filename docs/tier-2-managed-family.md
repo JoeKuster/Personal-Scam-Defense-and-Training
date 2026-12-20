@@ -1,0 +1,53 @@
+# Tier 2: Managed family
+
+**Cost:** about $11 per protected user per month at list price ($132 per year paid upfront, about $139 if an annual term is paid monthly). **Time:** about one day of setup plus a half-day dry run. **Goal:** the protected user can only install approved apps, every device has managed endpoint protection, and the helper can lock, wipe and assist remotely.
+
+Use this tier when Tier 1 is in place and the protected user still ends up with adware, scam apps, or remote-access calls.
+
+## What it uses
+
+| Piece | Product used in this guide | Role |
+| --- | --- | --- |
+| Identity | A member account for the protected user in the helper's Microsoft Entra tenant | Ties devices to management. Runs as a background account: the helper handles every sign-in |
+| Device management | Microsoft Intune Plan 1 (list $8 per user per month) | Approved-app store, policies, compliance, lock and wipe |
+| Endpoint protection | Microsoft Defender for Endpoint Plan 1 (list about $2.50 to $3.00 per user per month) | Antivirus, web protection on phones, attack surface reduction on Windows. One user license covers up to 5 devices |
+| Filtering DNS | Carried over from Tier 1, now locked by policy | Users cannot change it |
+| Remote assist | TeamViewer (free personal-use tier) or self-hosted RustDesk | The helper connects only when the protected user asks |
+
+Any comparable MDM and endpoint product can follow the same pattern. Microsoft is used here because one license pair covers Android and Windows and many helpers already know it.
+
+## Key design decisions
+
+1. **Android fully managed, not a work profile.** A work profile only protects the work container, so junk on the personal side keeps arriving. Fully managed controls the whole phone, but needs a factory reset to enroll.
+2. **Approved apps only.** Fully managed devices show only apps the helper approves in Managed Google Play. The protected user asks, and the helper approves. Sideloading stays blocked.
+3. **Windows: MDM-only enrollment.** The protected user keeps their existing local or Microsoft account and profile. The helper becomes a separate local admin, and the protected user becomes a standard user.
+4. **Background account.** The protected user never needs to know the tenant password. The helper signs in once at enrollment, and apps renew tokens silently after that.
+5. **Skip simple-sign-in methods meant for frontline workers.** QR code sign-in needs an Entra ID P1 or frontline license, works only on shared mobile devices, and is single-factor. SMS sign-in needs the same licenses and is being retired. Neither fits a personal device.
+
+## Licensing traps
+
+- **Defender for Business does not mix.** A tenant with both Defender for Business and Defender for Endpoint Plan 2 defaults everyone to the Defender for Business experience. If the helper's tenant already uses Defender for Endpoint (for example for their own lab or business), license protected users with Defender for Endpoint Plan 1, not Business Premium or Defender for Business.
+- **Plan 1 and Plan 2 in one tenant.** If the tenant has Plan 2 for other users, set Defender subscription settings to mixed mode and tag the protected user's devices as Plan 1.
+- **No Conditional Access.** Intune Plan 1 plus Defender for Endpoint Plan 1 does not include Entra ID P1. Compliance policies alert the helper but do not block access. Cover the protected user's MFA with security defaults or per-user MFA.
+- **Monthly billing.** Annual terms paid monthly cost about 5% more than paying upfront. Annual terms can only be cancelled in a short window after purchase, so buy after the device health check passes.
+
+## Controls this tier adds
+
+| Area | Android (fully managed) | Windows (MDM-only) |
+| --- | --- | --- |
+| App control | Approved apps only, unknown sources blocked, second app stores disabled | Standard user, SmartScreen with no override, block common scammer remote tools |
+| Endpoint protection | Defender app with web protection (local VPN) and malware scanning | Defender Antivirus with cloud protection, potentially unwanted apps blocked, tamper protection, attack surface reduction rules |
+| DNS | Private DNS locked to the filtering resolver | Filtering resolver via its app or the browser's DNS-over-HTTPS policy |
+| Device hygiene | PIN required, developer options blocked, automatic system updates, minimum OS in compliance | Update ring with short deadlines, BitLocker required |
+| Recovery | Remote lock, passcode reset, wipe (do not block factory reset on Samsung devices, or Intune wipes fail) | Remote lock and wipe |
+
+Full steps: [managed enrollment playbook](../playbooks/managed-enrollment.md). Build the [app allow-list](../playbooks/app-allowlist.md) first and run the [dry run](../playbooks/dry-run.md) on the helper's own devices before touching the protected user's.
+
+## Exit check
+
+- [ ] Devices show as compliant in Intune and onboarded in Defender.
+- [ ] Installing an app from a browser download is blocked.
+- [ ] The store shows only approved apps.
+- [ ] A test of Defender's web protection is blocked.
+- [ ] The helper completed a remote-assist session with full control.
+- [ ] A remote wipe was tested on a test device.

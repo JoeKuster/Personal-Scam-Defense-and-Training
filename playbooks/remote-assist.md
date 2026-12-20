@@ -1,0 +1,40 @@
+# Playbook: remote assist
+
+The protected user learns one rule: **only the trusted helper connects, only through the approved tool, and only after the user asked for help.** Every option below is set up so the user approves each session.
+
+## Options
+
+| | TeamViewer (free) | RustDesk on a small cloud VM | RustDesk on a home lab VM |
+| --- | --- | --- | --- |
+| Cash cost per year | $0 (personal, non-commercial use only) | About $48 to $72 for the VM | $0 |
+| Setup effort | Lowest | Low: one VM, a firewall, two services | Medium: DMZ network segment, port forwards, dynamic DNS |
+| Exposes the helper's home network | No | No | Yes, inbound ports |
+| Works during a home internet outage | Yes | Yes | No |
+| Who controls the infrastructure | The vendor | The helper | The helper |
+| Android control | Limited on the free tier; prove full control in a dry run | Yes (user approves each session) | Yes |
+| Scam-confusion risk | Higher: scammers commonly ask victims to install TeamViewer | Low | Low |
+
+Intune Remote Help is not an option for personal phones: on Android it supports only dedicated (kiosk) devices.
+
+## Option A: TeamViewer free tier
+
+1. The helper uses a TeamViewer account with 2FA, only from personal devices. The free tier is for personal, non-commercial use.
+2. Android: approve TeamViewer QuickSupport in the managed store. Grant screen capture and accessibility (or the maker's add-on it asks for) so the helper can control, not just view.
+3. Windows: install TeamViewer with easy access and unattended passwords turned off, so the user reads out the ID and one-time password each session. If available on your tier, restrict incoming connections to the helper's account.
+4. Teach the rule with the TeamViewer twist: the user opens TeamViewer only when the helper asks. Anyone else asking them to open it is a scammer.
+5. Move off TeamViewer if it flags commercial use, Android control is view-only, or a scammer tries the TeamViewer angle.
+
+## Option B: self-hosted RustDesk (recommended self-hosted design)
+
+1. **One single-purpose host** runs both the ID server (hbbs) and the relay (hbbr). A small cloud Linux VM keeps the helper's home network off the internet and keeps working during home outages.
+2. **Open only what is needed:** TCP 21115 to 21117 and UDP 21116. Keep 21118 and 21119 closed unless you use the web client, and never expose 21114. Restrict sources in the cloud firewall where you can.
+3. **Pin every client to the server's public key,** and confirm a client without the key is refused.
+4. **Client settings for the protected user:** accept sessions by click only, no permanent password, no unattended access, direct IP access off, LAN discovery off, TCP tunneling off, remote restart off, file transfer off unless needed. On Android, the user approves screen capture at the start of every session.
+5. **Operations:** patch the OS and RustDesk within days of a release, ship logs somewhere you will look at them, and onboard the host to your endpoint protection if you can.
+6. **Avoid** running the relay on a security-critical host (for example a VPN or zero-trust connector), and avoid putting a VPN client on the phone just for remote assist: Android allows one VPN at a time, and Defender web protection already uses it.
+
+RustDesk sessions are end-to-end encrypted, so the relay cannot read the traffic. RustDesk Server Pro adds an audit log, access control, 2FA and centralized settings for a yearly fee, which is usually more than a family needs.
+
+## Every session
+
+See [interaction diagram 4](../docs/interaction-diagrams.md#4-a-real-remote-assist-session). End every session when the job is done, and tell the user what you changed.

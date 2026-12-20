@@ -1,0 +1,41 @@
+# Tier 1: Family basics
+
+**Cost:** $0 to about $60 per year (mostly a password manager and an optional paid DNS filter). **Time:** about 2 hours. **Goal:** block bad links before they load, stop password reuse, and give the protected user one simple rule for every scam call.
+
+## Controls
+
+| Control | Why | Low-cost options |
+| --- | --- | --- |
+| Password manager | Stops password reuse and fills passwords only on the real site | A family plan the helper already pays for, or the one built into the phone or browser |
+| Multi-factor authentication on key accounts | A stolen password alone is no longer enough | Authenticator app or passkeys on email, bank and the main Google, Apple or Microsoft account |
+| Filtering DNS | Blocks known phishing, malware and ad domains in every app, not only the browser | Hosted filtering DNS (for example NextDNS, about $19.90 per year for unlimited queries), or a free malware-only resolver such as Quad9 |
+| One safe browser | Fewer places for scam pop-ups to live | One browser with built-in ad and tracker blocking, set as the default; remove the others where possible |
+| Message scam protection | Catches scam texts before they are read | Spam and scam protection in the phone's messaging app |
+| Standard user on the computer | Most junk installs need admin rights | Make the helper a separate admin; the protected user becomes a standard user |
+| The trusted-helper rule | Defeats remote-access and "tech support" scams | Only the named helper ever connects to the device, and only after the protected user asked for help |
+| Short monthly training | Builds the habit of stopping and asking | The [six-month curriculum](../training/curriculum.md) |
+| Printed one-page guide | Something to look at when panic sets in | [training/one-page-guide.md](../training/one-page-guide.md) |
+
+## Notes on filtering DNS
+
+- **Android:** use Private DNS (DNS-over-TLS) with the provider's hostname. Android's specified-hostname mode fails closed: if the resolver is unreachable, the phone has no DNS at all. A hosted service avoids tying the protected user's internet to the helper's home network.
+- **Self-hosting** (AdGuard Home, Pi-hole) is free in cash but not in practice. Doing it reliably means a small cloud VM (roughly $50 to $85 a year), a public port, certificates, and patching. For one family, a hosted filter is usually cheaper and more reliable.
+- **Free tiers** with query caps can stop filtering silently when the cap is hit. Pay for unlimited queries if the protected user is a heavy clicker.
+
+## Steps
+
+1. Set up the password manager. Move saved browser passwords into it, then turn off the browser's own password saving.
+2. Turn on MFA for email, banking and the main platform account.
+3. Configure filtering DNS on every device, and turn on its security protections and one ad and tracker list.
+4. Pick one browser, set it as the default, and remove or disable the others where the platform allows.
+5. Turn on spam and scam protection in the messaging app.
+6. On computers, create a separate admin for the helper and make the protected user a standard user.
+7. Teach the trusted-helper rule, print the one-page guide, and do training month 1 together.
+
+## Exit check
+
+- [ ] Password manager in use, browser password saving off.
+- [ ] MFA on email, bank and platform account.
+- [ ] A test lookup shows the filtering DNS is active on every device.
+- [ ] The protected user is a standard user on every computer.
+- [ ] The one-page guide is printed and the protected user can repeat the trusted-helper rule.

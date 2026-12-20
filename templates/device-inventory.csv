@@ -1,0 +1,3 @@
+device_name,owner_role,type,make_model,os_version,security_patch_level,on_update_list,update_support_ends,health_check_result,tier,managed,replacement_date,notes
+Example phone,Protected user,Phone,,,,Yes,,Go,2,Yes,,
+Example laptop,Protected user,Laptop,,,,Yes,,Go,2,Yes,,

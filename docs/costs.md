@@ -1,0 +1,44 @@
+# Costs
+
+All prices are US list prices per user, checked in December 2026. They exclude tax, and your agreement or reseller may differ. Check current pricing before you buy.
+
+## Microsoft licenses
+
+| Product | List price | Used in | Source |
+| --- | --- | --- | --- |
+| Microsoft Intune Plan 1 | $8.00 per user per month, paid yearly | Tier 2 | [Microsoft Intune pricing](https://www.microsoft.com/en-us/security/business/microsoft-intune-pricing) |
+| Microsoft Defender for Endpoint Plan 1 | About $2.50 to $3.00 per user per month (covers up to 5 devices) | Tier 2 | [Secureframe](https://secureframe.com/blog/defender-for-endpoint-p1-vs-p2-vs-business), [Atonement Licensing](https://atonementlicensing.com/blog/defender-xdr-suite-pricing/) |
+| Microsoft Defender for Endpoint Plan 2 | About $5.20 per user per month | Tier 4 | Same as above |
+| Microsoft Defender for Business (standalone) | $3.00 per user per month, paid yearly | Tier 3 alternative | [Microsoft Defender for Business pricing](https://microsoft.com/en-us/security/business/microsoft-defender-for-business-and-individuals-free-trial) |
+| Microsoft 365 Business Premium | $22.00 per user per month, paid yearly | Tier 3 | Same as above |
+| Defender Suite or Purview Suite for Business Premium | $10.00 per user per month each, paid yearly | Tier 4 add-on | [Microsoft security add-on plans](https://www.microsoft.com/security/pricing/small-medium-business/security-add-on-plans) |
+| Microsoft Defender Suite or Microsoft Entra Suite (for E3) | $12.00 per user per month each, paid yearly | Tier 4 add-on | [Microsoft security suites pricing](https://www.microsoft.com/en-us/security/pricing/enterprise/security-suites) |
+| Microsoft 365 E5 | $60.00 per user per month, paid yearly | Tier 4 | [Microsoft Intune pricing](https://www.microsoft.com/en-us/security/business/microsoft-intune-pricing) |
+
+**Monthly billing:** since April 2025, Microsoft prices annual subscriptions paid monthly about 5% higher than paying the year upfront ([Microsoft Tech Community](https://techcommunity.microsoft.com/t5/microsoft-365-blog/flexible-billing-for-microsoft-365-copilot-pricing-updates-for-annual/ba-p/4288536)).
+
+## Other services
+
+| Service | Price | Used in | Source |
+| --- | --- | --- | --- |
+| NextDNS Free | $0, capped at 300,000 queries a month (filtering stops past the cap until the month resets) | Tier 1 | [TechRadar review](https://www.techradar.com/reviews/nextdns), [NextDNS help](https://help.nextdns.io/t/p8hmvaw?pg=1) |
+| NextDNS Pro | $19.90 per year, unlimited queries | Tier 1 | Same as above |
+| TeamViewer free | $0 for personal, non-commercial use; Android support is limited | Tier 2 remote assist | [TeamViewer product description](https://www.teamviewer.com/cs/legal/product-descriptions/teamviewer-remote/) |
+| TeamViewer Remote Access | $24.90 per month, billed annually; mobile support is an add-on | Paid remote assist | [RealVNC on TeamViewer pricing](https://www.realvnc.com/en/blog/teamviewer-pricing/) |
+| RustDesk (open-source server) | $0, self-hosted | Self-hosted remote assist | [RustDesk pricing](https://rustdesk.com/pricing) |
+| RustDesk Server Pro Individual | $11.88 per month, billed annually | Self-hosted remote assist with audit log, access control, 2FA | [RustDesk pricing](https://rustdesk.com/pt/pricing) |
+| Small cloud VM (for self-hosting) | About $3.80 to $5.00 per month for the smallest sizes | Optional | [CloudPriceBook comparison](https://cloud-cost-557.pages.dev/compute-vps/) |
+| Password manager family plan | Varies by vendor; check current pricing | Tier 1 | Vendor sites |
+| Training content | $0 | All tiers | [training/curriculum.md](../training/curriculum.md) |
+
+## Per-user totals used in the charts
+
+| Tier | What is counted | Per user per year (paid upfront) |
+| --- | --- | --- |
+| 0 | Built-in features | $0 |
+| 1 | Password manager share plus optional NextDNS Pro | $0 to about $60 (estimate) |
+| 2 | Intune Plan 1 plus Defender for Endpoint Plan 1 at $3.00 | $132 (plus Tier 1 costs) |
+| 3 | Microsoft 365 Business Premium | $264 |
+| 4 | Microsoft 365 E5 | $720 |
+
+**Example, one protected user at Tier 2:** $132 for licenses plus $19.90 for NextDNS Pro comes to about $152 a year paid upfront, or about $159 with monthly billing on the Microsoft licenses. Add cloud backup storage if the user's photos outgrow the free tier.

@@ -1,0 +1,7 @@
+app_name,package_name,installed_from,category,decision,assignment,notes
+Microsoft Defender,com.microsoft.scmx,com.android.vending,Security,Sanctioned,Required,Web protection and malware scanning
+Example browser,,com.android.vending,Browser,Sanctioned,Required,The only browser
+Example password manager,,com.android.vending,Security,Sanctioned,Required,
+Example remote-assist app,,com.android.vending,Support,Sanctioned,Required,Opened only when the helper asks
+Example cleaner app,,unknown,Utility,Unsanctioned,,Adware carrier
+Example banking app,,com.android.vending,Finance,Review,,Decide phone or computer only
