@@ -40,6 +40,8 @@ Attackers change tactics every year. The organizations below publish free report
 | [AI Risk Management Framework](https://www.nist.gov/itl/ai-risk-management-framework) | US NIST | How organizations should think about AI risk |
 | [MITRE ATLAS](https://atlas.mitre.org/) | MITRE | A catalog of real attacks on AI systems |
 
+For a short, dated summary drawn from these sources, see [what attackers are doing now](current-tactics.md).
+
 Reports are republished each year, and addresses change. If a link fails, search for the report by name on the publisher's own site.
 
 ## How to read a vendor report

@@ -19,6 +19,10 @@ It starts with basics that cost nothing and take 15 minutes. It climbs, one leve
 | The "family IT person" with a Microsoft tenant | [Worked example: Microsoft tenant](docs/microsoft-tenant-example.md) | [Managed enrollment playbook](playbooks/managed-enrollment.md) |
 | On Apple or Google, not Microsoft | [Alternatives](docs/alternatives.md) | The same tiers, different tools |
 | Looking for settings on my device | [Platform guides](docs/platforms/README.md) for Windows, Mac, Linux, Android, iPhone | [Tier 1](docs/tier-1-family-basics.md) |
+| Traveling abroad | [International travel and border crossings](docs/travel-and-borders.md) | [Phone number pack](docs/scenarios.md#phone-number-pack) |
+| Tired of passwords and codes | [Passkeys and phishing-resistant sign-in](docs/passkeys.md) | [Tier 1](docs/tier-1-family-basics.md) |
+| Wondering what is true and what is marketing | [Myths and marketing tricks](docs/myths.md) | [What attackers are doing now](docs/current-tactics.md) |
+| Thinking about a security career | [Getting started in cybersecurity](docs/careers.md) | [Public threat reports](docs/threat-reports.md) |
 | Using AI tools and want to stay safe | [Using AI tools safely](docs/ai-safety.md) | [Build your own security advisor](prompts/build-your-own-advisor.md) |
 | Learning with an AI assistant | [AI prompts](prompts/README.md) | Paste the [context pack](prompts/context-pack.md) and go |
 
@@ -109,6 +113,11 @@ That is an example, not a requirement. The [alternatives](docs/alternatives.md) 
 | [docs/reporting.md](docs/reporting.md) | How and where to report a scam, by type and by country | Beginner |
 | [docs/glossary.md](docs/glossary.md) | Plain-language meanings | Beginner |
 | [docs/platforms/](docs/platforms/README.md) | Settings for Windows, macOS, Linux, Android, and iPhone | Beginner |
+| [docs/current-tactics.md](docs/current-tactics.md) | The most common attacker tactics, dated, with sources | Beginner |
+| [docs/myths.md](docs/myths.md) | Busted myths, and marketing tricks used to sell security | Beginner |
+| [docs/passkeys.md](docs/passkeys.md) | Passkeys, security keys, Windows Hello, and passwordless sign-in | Beginner to helper |
+| [docs/travel-and-borders.md](docs/travel-and-borders.md) | Travel scams and what to expect at border control | Beginner |
+| [docs/careers.md](docs/careers.md) | Blue-team and red-team career paths, training, and a certificate tier list | Career starter |
 | [docs/deepfakes.md](docs/deepfakes.md) | Cloned voices and fake video, and what still works | Beginner |
 | [docs/ai-safety.md](docs/ai-safety.md) | Using AI tools safely, including prompt injection | Beginner to helper |
 | [docs/threat-reports.md](docs/threat-reports.md) | Public threat reports, and how to study them with AI | Helper |

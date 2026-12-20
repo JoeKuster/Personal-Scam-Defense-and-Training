@@ -68,6 +68,10 @@ The full list is in [free tools](free-tools.md).
 - Make a Windows account a standard user: [Microsoft's instructions](https://support.microsoft.com/en-us/windows/manage-user-accounts-in-windows-104dc19f-6430-4b49-6a2b-e4dbd1dcdf32).
 - Block scam calls and texts: [FTC guide](https://consumer.ftc.gov/articles/how-block-unwanted-calls).
 
+## Passkeys
+
+Where an account offers a passkey, use it. It is the one sign-in method a fake website cannot capture. See [passkeys and phishing-resistant sign-in](passkeys.md).
+
 ## Settings for each device
 
 See the [platform guides](platforms/README.md) for Windows, Mac, Linux, Android, and iPhone.

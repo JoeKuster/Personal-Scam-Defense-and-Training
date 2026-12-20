@@ -14,6 +14,7 @@ Plain-language meanings for the words used in this repository. Listed A to Z.
 | Background account | In the worked example, an account the helper creates and runs for a protected user so that devices can be managed. The protected user never needs its password. |
 | Backup | A second copy of your photos, contacts, and files, kept somewhere other than the device. |
 | BEC (business email compromise) | A scam where a criminal pretends to be a boss, vendor, or customer by email to redirect a payment. |
+| Blue team, red team | Security jobs. The blue team defends. The red team tests defenses by attacking them with permission. |
 | Browser | The app you use to open websites, such as Chrome, Safari, Edge, or Firefox. |
 | Carrier | The company that provides your mobile phone service. |
 | ClickFix | The security industry's name for the fake CAPTCHA trick. See Fake CAPTCHA. |
@@ -38,6 +39,7 @@ Plain-language meanings for the words used in this repository. Listed A to Z.
 | Filtering DNS | A DNS service that refuses to look up known scam, malware, or ad sites, so they fail to load in any app. |
 | Firewall | Built-in protection that refuses unwanted incoming connections. |
 | Fully managed (Android) | A setup where the whole phone is controlled by a management service. It requires a factory reset to start. |
+| Hardware security key | A small USB or tap-to-phone device that holds a passkey and cannot be copied. YubiKey is a well-known brand. |
 | Infostealer | Malware that copies saved passwords, sign-in sessions, and wallet files and sends them to a criminal. |
 | Malware | Any software made to harm you or steal from you. Viruses and ransomware are kinds of malware. |
 | MDM (mobile device management) | A service that lets a helper or company set rules on devices from a distance: required PIN, approved apps, remote lock, and remote erase. |
@@ -47,8 +49,10 @@ Plain-language meanings for the words used in this repository. Listed A to Z.
 | Passkey | A newer way to sign in with your fingerprint, face, or device PIN in place of a password. A passkey cannot be typed into a fake site. |
 | Passphrase | See Code word or passphrase. |
 | Password manager | An app that creates and remembers a different strong password for every site and fills it in only on the real site. |
+| Passwordless | Signing in with no password at all, usually with a passkey. |
 | Phishing | A message that pretends to be from a company or person you trust to get you to click a link, share a code, or pay. |
 | Phishing-resistant MFA | A second step that cannot be handed to a fake website, such as a passkey or security key. |
+| Phishing-resistant sign-in | A sign-in method, such as a passkey or security key, that will not answer a fake website. See [passkeys](passkeys.md). |
 | Pop-up | A small window or message that appears on top of what you were doing. Many fake virus warnings are pop-ups. |
 | Port-out or SIM swap | A scam where a criminal convinces your phone carrier to move your number to their SIM, so they receive your calls and text codes. |
 | Private DNS | The Android setting where you enter a filtering DNS provider's name. |
@@ -81,6 +85,8 @@ Plain-language meanings for the words used in this repository. Listed A to Z.
 | Trusted-helper rule | Only your named helper connects to your device, and only after you asked for help. |
 | Two-step sign-in | See MFA. |
 | Vishing | Phishing by voice call. |
+| VPN | A service that hides your traffic from the network you are on. It does not stop phishing, scam calls, or malware. |
+| Windows Hello | The face, fingerprint, or PIN sign-in on a Windows PC. The PIN works only on that PC. |
 | Work profile | An Android setup that manages only a separate work area of the phone and leaves the personal side alone. |
 | XDR (extended detection and response) | EDR that also covers email, sign-ins, and cloud apps in one place. |
 

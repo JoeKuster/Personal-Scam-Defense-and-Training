@@ -65,6 +65,13 @@ These are the same rules as the [fridge sheet](../training/one-page-guide.md), i
 4. **Never do what a web page tells you to do outside the page:** paste a command, press a key combination, open a file, or install an add-on. Even on a page that looks like an ordinary "I am not a robot" check. [Why](scenarios.md#fake-captcha-and-paste-this-command-pages).
 5. **A voice or a face is not proof.** Both can be faked. [Deepfakes](deepfakes.md).
 
+## What is true, and what is happening now
+
+- [Myths and marketing tricks](myths.md): a VPN does not protect you from everything, Macs do get malware, and the "From" line in an email proves nothing.
+- [What attackers are doing now](current-tactics.md): the most common tactics, dated.
+- [Passkeys](passkeys.md): the sign-in method a fake website cannot steal.
+- [Travel and border crossings](travel-and-borders.md), if you are going abroad.
+
 ## Settings for your device
 
 Step-by-step settings for [Windows, Mac, Linux, Android, and iPhone](platforms/README.md).

@@ -189,7 +189,7 @@ Read more: [FTC cybersecurity for small business](https://www.ftc.gov/business-g
 
 **Covers:** targeted account takeover, device theft with a known passcode, sophisticated phishing. **Cost:** free, plus about $50 to $60 for two security keys. **Time:** about two hours.
 
-1. **Buy two security keys** and register both on your main accounts. Keep one somewhere safe.
+1. **Buy two security keys** and register both on your main accounts. Keep one somewhere safe. See [passkeys and security keys](passkeys.md#hardware-security-keys-yubikey-and-others).
 2. **Enroll in the strongest account program:** [Google Advanced Protection](https://landing.google.com/intl/en/advancedprotection/) for Google accounts. Use passkeys or security keys for your Apple and Microsoft accounts.
 3. **Turn on theft protections:** [Stolen Device Protection](https://support.apple.com/en-us/120340) on iPhone, [theft protection](https://support.google.com/android/answer/15146908) on Android.
 4. **Consider the extreme modes** if you believe you are personally targeted: [Lockdown Mode](https://support.apple.com/en-us/105120) on Apple devices, Advanced Protection on Android (see the [Android guide](platforms/android.md#advanced-protection)).
@@ -197,6 +197,8 @@ Read more: [FTC cybersecurity for small business](https://www.ftc.gov/business-g
 6. **Reduce what is public** about you: home address, family names, and travel plans feed convincing scams.
 
 ## Travel pack
+
+The full guide, including border crossings and scams aimed at travelers, is in [international travel and border crossings](travel-and-borders.md). The short version:
 
 **Covers:** lost or stolen devices, fake Wi-Fi portals, card skimming. **Cost:** free. **Time:** 20 minutes before each trip.
 

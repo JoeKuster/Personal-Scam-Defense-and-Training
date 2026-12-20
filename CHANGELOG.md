@@ -1,5 +1,13 @@
 # Changelog
 
+## Version 2.2, December 2026
+
+- Added [passkeys and phishing-resistant sign-in](docs/passkeys.md): password managers, hardware keys, Windows Hello, and Mac single sign-on.
+- Added [international travel and border crossings](docs/travel-and-borders.md).
+- Added [myths and marketing tricks](docs/myths.md), including fear-based selling by security vendors.
+- Added [what attackers are doing now](docs/current-tactics.md), dated 20 December 2026, with sources.
+- Added [getting started in cybersecurity](docs/careers.md): blue-team and red-team paths, training, and a certificate tier list.
+
 ## Version 2.1, December 2026
 
 - Added [platform guides](docs/platforms/README.md) for Windows, macOS, Linux, Android, and iPhone.

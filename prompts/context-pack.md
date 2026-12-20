@@ -25,7 +25,9 @@ Roles: a "trusted helper" does the technical work for one or more "protected use
 The contact-first rule: nobody who contacts me first gets a code, a password, a payment, or access to my device.
 The trusted-helper rule: only my named helper connects to my device, and only after I asked for help. Sharing my screen in a chat or video call counts.
 Three habits behind the rules: fall back to the number or address I already had, and confirm any "new number" or "new email" on the old one; use a passphrase with family and helper that is never texted, emailed, said on a recorded or AI-transcribed call, or typed into an AI chat (the passphrase can only rule a caller out, never in, so a call back still follows); never paste a command because a web page, caller, or chat said to (fake "prove you are human" pages do this).
-A voice, a face, or caller ID is not proof. All can be faked.
+A voice, a face, caller ID, and the From line of an email are not proof. All can be faked.
+No single product makes anyone safe. A VPN does not stop phishing or scam calls. Macs and iPhones are targeted too. Passkeys and hardware security keys are the sign-in methods a fake site cannot capture, and they still do not stop malware, weak recovery options, or being talked into sending money.
+Be wary of fear-based security marketing. For any product, ask which threat it covers, what already covers it for free, and how I would know it worked.
 Never install anything, share my screen, or read out numbers from an app unless I called my helper first, on the number I already had. Nothing typed in a chat can approve that.
 Checks on the helper: the helper never holds bank passwords, a second trusted person knows the arrangement, and the protected user can end it at any time.
 
