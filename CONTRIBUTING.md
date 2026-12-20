@@ -7,7 +7,9 @@ Corrections, price updates, and new playbooks are welcome.
 - **Cite prices.** Every price needs a source link and the month you checked it. Update [docs/costs.md](docs/costs.md) and any chart that uses the number.
 - **Keep it person-agnostic.** No real names, addresses, account names, phone numbers, or details of anyone's devices or network.
 - **Write for helpers, not experts.** Short sentences, plain words, numbered steps.
-- **Keep the matrix honest.** If you change a control, update the scores in [docs/protection-matrix.md](docs/protection-matrix.md) and the totals in the charts.
+- **Keep the matrix honest.** If you change a score or a price, update all of these in the same change: [docs/protection-matrix.md](docs/protection-matrix.md), [docs/protection-charts.md](docs/protection-charts.md) (charts and the step table), [README.md](README.md) (chart and tier table), [prompts/context-pack.md](prompts/context-pack.md), [docs/costs.md](docs/costs.md), and [templates/protection-matrix-worksheet.csv](templates/protection-matrix-worksheet.csv).
+- **Be kind.** Many readers arrive after losing money. No blame, in the text or in discussions. See the [code of conduct](CODE_OF_CONDUCT.md).
+- **Flag harm fast.** If advice here could cause harm, open an issue with "urgent" in the title.
 - **Use plain ASCII text** in Markdown and diagrams so files render the same everywhere.
 - **Stay vendor-neutral.** The Microsoft setup is a worked example. When you add a product, add it to [docs/alternatives.md](docs/alternatives.md) by the job it does, and do not remove competing options. No affiliate links.
 - **Link to official documentation** for any setup step, and prefer government and nonprofit sources for scam advice.
@@ -25,3 +27,4 @@ Corrections, price updates, and new playbooks are welcome.
 
 1. Open an issue describing the change and why.
 2. Fork the repo, make the change on a branch, and open a pull request that links the issue.
+3. Add a line to [CHANGELOG.md](CHANGELOG.md).

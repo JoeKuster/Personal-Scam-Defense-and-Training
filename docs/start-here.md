@@ -10,23 +10,23 @@ You do not need to read the whole repository. Do the first 15 minutes today, the
 
 1. **Scams work on pressure, not stupidity.** Smart, careful people get caught every day. The scammer's main tools are hurry, fear, and secrecy.
 2. **Slow down and check through a second path.** Hang up and call the number on the back of your card. Close the message and open the real app. Ask someone you trust.
-3. **Layers beat willpower.** Nobody spots every scam. A few free settings stop most of them before you ever have to decide.
+3. **Layers beat willpower.** Nobody spots every scam. A few free settings stop many of them before you ever have to decide. The rules on this page cover the rest.
 
 ## The first 15 minutes (free)
 
-Do these on your own phone first. Then do them with the person you are helping.
+If you are helping someone else, do these on your own phone first, then do them together. If you are doing this for yourself, go at your own pace.
 
 | # | Do this | Why it matters | How |
 | --- | --- | --- | --- |
 | 1 | Install pending updates and turn on automatic updates | Updates close the holes attackers use | [Android](https://support.google.com/android/answer/7680439), [iPhone and iPad](https://support.apple.com/en-us/118575), [Windows](https://support.microsoft.com/en-us/windows/install-windows-updates-3c5ae7fc-9fb6-9af1-1984-b5e0412c556a), [Mac](https://support.apple.com/en-us/108382) |
 | 2 | Set a screen lock (6 digits or more, or fingerprint or face) | A lost phone should not be an open wallet | Settings, then search for "screen lock" or "passcode" |
-| 3 | Turn on two-step sign-in for your main email account | Whoever controls your email can reset every other password | [Google](https://myaccount.google.com/security-checkup), [Apple](https://support.apple.com/en-us/102660), [Microsoft](https://account.microsoft.com/security) |
-| 4 | Learn the one rule: **nobody who contacts you first gets a code, a password, a payment, or access to your device** | This single rule defeats most phone and pop-up scams | Say it out loud. Write it down |
-| 5 | Pick a trusted helper and save their number as a favorite | Panic is easier to beat with one person to call | Contacts app, mark as favorite |
+| 3 | Turn on two-step sign-in for your main email account. This means that after your password, the account also asks for a code or a tap on your phone | Whoever controls your email can reset every other password | When it offers backup codes, print them and keep them with your important papers. [Google](https://myaccount.google.com/security-checkup), [Apple](https://support.apple.com/en-us/102660), [Microsoft](https://account.microsoft.com/security) |
+| 4 | Learn the contact-first rule: **nobody who contacts you first gets a code, a password, a payment, or access to your device** | This one rule defeats most phone and pop-up scams | Say it out loud. Write it down |
+| 5 | Pick a trusted helper and save their number as a favorite | Panic is easier to beat with one person to call | Contacts app, mark as favorite. No one comes to mind? Choose a relative, neighbor, or friend you would call in any other emergency |
 
-That is a real improvement already. In the [protection matrix](protection-matrix.md) terms, you have started Tier 0.
+That is a real improvement already. You have started the first level, called Tier 0.
 
-## The first hour (free): finish Tier 0
+## The first hour per device (free): finish Tier 0
 
 Follow [Tier 0: Foundation](tier-0-foundation.md). In short:
 
@@ -59,7 +59,7 @@ These are not tied to a tier. Most take five to twenty minutes each and cost not
 
 Stop at Tier 1 if things are quiet. Most households should.
 
-Move up only when the [protection matrix](protection-matrix.md) shows a threat that is real for you and still scores low:
+Move up only if one of these is happening:
 
 | What is happening | Where to go |
 | --- | --- |
@@ -80,3 +80,5 @@ Reporting a scam message takes a minute and protects other people. See [How to r
 ## Words you do not know
 
 See the [glossary](glossary.md).
+
+Back to the [README](../README.md).

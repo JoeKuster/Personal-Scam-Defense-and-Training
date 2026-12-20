@@ -80,15 +80,23 @@ A tenant that manages other people's devices is worth attacking. Before enrollin
 
 Say this out loud before enrolling anyone, and get a clear yes.
 
-| The helper can see | The helper cannot see |
+| Shown in the management console | Not shown in the management console |
 | --- | --- |
 | Device model, operating system version, and whether it is updated | Photos, messages, email, and call history |
 | The list of installed apps | What is inside any app |
 | Whether the device meets the rules (PIN set, encrypted, protected) | Passwords |
-| Threats that Defender blocked, including the web address that was blocked | General browsing history |
+| Threats that Defender blocked, including the web address that was blocked | A general list of pages visited (at Tier 2) |
 | The device's location, only if the helper triggers a "locate lost device" action, where supported | Location history |
 
-The helper **can** lock or erase the whole device and reset its passcode. On a fully managed phone, that power is real, so agree in advance when it would be used. Two separate things add visibility and should be explained too: the filtering DNS service keeps a log of the site names the device looks up (you can shorten or turn off that log), and a remote-assist session shows the helper the screen while it is open.
+This table describes what the tools show by default at Tier 2. It is not a technical guarantee. Be plain about the rest:
+
+- **The helper is an administrator.** An administrator on the laptop can open files on it. An administrator can change policies or install apps.
+- **The helper can lock or erase the whole device and reset its passcode.** Agree in advance when that would be used.
+- **The filtering DNS service logs every site name the device looks up,** unless you shorten or turn off the log. Decide the log setting together.
+- **A remote-assist session shows the helper the screen** while it is open.
+- **At Tier 3 and above,** the security tools on computers also record which sites and programs were used.
+
+The real safeguard is trust in the helper, so choose the helper with care, tell the person all of this before they agree, and follow the [checks on the helper](methodology.md#checks-on-the-helper).
 
 Microsoft's own list: [What information can your organization see](https://learn.microsoft.com/en-us/intune/intune-service/user-help/what-info-can-your-company-see-when-you-enroll-your-device-in-intune).
 
@@ -110,7 +118,8 @@ Start with Microsoft's own guided setup: [Microsoft 365 Business Premium securit
 - **Effort.** Expect a day of setup, a half-day dry run, and about 30 minutes a week afterward. See [ongoing operations](../playbooks/ongoing-operations.md).
 - **A reset is required** to fully manage an Android phone. Back up first, using the [managed enrollment playbook](../playbooks/managed-enrollment.md).
 - **It does not stop a phone call.** A managed phone still rings. The [family verification pack](scenarios.md#family-verification-pack) and training matter at every tier.
-- **iPhones** can be enrolled in Intune too, but supervising a personal iPhone needs Apple Business Manager. See [alternatives](alternatives.md#iphone-households).
+- **Stopping is possible.** See [ending management](../playbooks/managed-enrollment.md#ending-management).
+- **iPhones** can be enrolled in Intune too, but supervising a personal iPhone needs Apple Business Manager, which is for registered organizations. See [alternatives](alternatives.md#iphone-households).
 
 ## Next steps
 
@@ -119,3 +128,4 @@ Start with Microsoft's own guided setup: [Microsoft 365 Business Premium securit
 3. Do the [dry run](../playbooks/dry-run.md) on your own spare devices.
 4. Follow the [managed enrollment playbook](../playbooks/managed-enrollment.md).
 5. Settle into [ongoing operations](../playbooks/ongoing-operations.md).
+Back to the [README](../README.md).

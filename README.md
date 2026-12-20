@@ -15,7 +15,7 @@ It starts with basics that cost nothing and take 15 minutes. It climbs, one leve
 | New to this and want to protect myself | [Start here](docs/start-here.md) (15 minutes, free) | [Free tools](docs/free-tools.md), [Scenario packs](docs/scenarios.md) |
 | Helping a parent, relative, or friend | [Start here](docs/start-here.md), then the [one-page guide](training/one-page-guide.md) | [Scenario packs](docs/scenarios.md), [Tier 2](docs/tier-2-managed-family.md) if problems continue |
 | A parent of children or teens | [Children and teens pack](docs/scenarios.md#children-and-teens-pack) | [Free tools](docs/free-tools.md#family-controls-for-children) |
-| Running a small business | [Tier 3: Small business](docs/tier-3-small-business.md) | [Small business payments pack](docs/scenarios.md#small-business-payments-pack) |
+| Running a small business | [Small business payments pack](docs/scenarios.md#small-business-payments-pack) (free, one hour) | [Tier 3: Small business](docs/tier-3-small-business.md) |
 | The "family IT person" with a Microsoft tenant | [Worked example: Microsoft tenant](docs/microsoft-tenant-example.md) | [Managed enrollment playbook](playbooks/managed-enrollment.md) |
 | On Apple or Google, not Microsoft | [Alternatives](docs/alternatives.md) | The same tiers, different tools |
 | Learning with an AI assistant | [AI prompts](prompts/README.md) | Paste the [context pack](prompts/context-pack.md) and go |
@@ -24,13 +24,15 @@ Want to report a scam, even one that did not work? See [How to report a scam](do
 
 Not sure what a word means? See the [glossary](docs/glossary.md).
 
+If you are new, you can stop reading this page now and open [Start here](docs/start-here.md). Everything below explains how the full method is built.
+
 ## The idea in one picture
 
 There are five levels, called tiers. Each tier keeps everything from the tiers below it.
 
 ```mermaid
 flowchart LR
-    T0["Tier 0<br/>Foundation<br/>$0"] --> T1["Tier 1<br/>Family basics<br/>about $0 to $60 per year"]
+    T0["Tier 0<br/>Foundation<br/>$0"] --> T1["Tier 1<br/>Family basics<br/>$0 to about $60 per year"]
     T1 --> T2["Tier 2<br/>Managed family<br/>about $132 per user per year"]
     T2 --> T3["Tier 3<br/>Small business<br/>about $264 per user per year"]
     T3 --> T4["Tier 4<br/>Enterprise grade<br/>about $720 per user per year"]
@@ -56,13 +58,13 @@ The method is built on a **protection matrix**: threats down the side, tiers acr
 
 ```mermaid
 xychart-beta
-    title "Protection coverage score by tier (out of 30)"
+    title "Device threat coverage score by tier (out of 30)"
     x-axis ["Tier 0", "Tier 1", "Tier 2", "Tier 3", "Tier 4"]
     y-axis "Coverage score" 0 --> 30
-    bar [7, 15, 23, 28, 30]
+    bar [9, 16, 22, 27, 30]
 ```
 
-The scores cover 10 common device threats. They are a planning aid, not a lab measurement. A second table covers the scams that happen in conversation (impersonation calls, romance and investment scams, payment pressure), where free habits and bank safeguards matter more than any product.
+This chart covers 10 common device threats. It leaves out the scams that cost people the most money. Those happen in conversation (impersonation calls, romance and investment scams, payment pressure) and are scored in a second table, where free habits and bank safeguards matter more than any product. All scores are judgment calls for planning, not lab measurements.
 
 - Read the scores and the controls behind them: [protection matrix](docs/protection-matrix.md).
 - Build one for your own household or business: [build your own matrix](docs/protection-matrix.md#build-your-own-matrix).
@@ -74,20 +76,20 @@ Tiers 2 to 4 need real products, so this repository shows one complete setup: a 
 
 That is an example, not a requirement. The [alternatives](docs/alternatives.md) page maps every job to Google, Apple, independent, and free options, and shows how to compare them.
 
-## Start here
+## The whole path in six steps
 
 1. Do the [first 15 minutes](docs/start-here.md).
 2. Run the [device health check](playbooks/device-health-check.md). If a device no longer gets security updates, fix that first. Nothing else matters as much.
 3. Put [Tier 0](docs/tier-0-foundation.md) and [Tier 1](docs/tier-1-family-basics.md) in place.
 4. Add the free [scenario packs](docs/scenarios.md) that fit.
 5. Start the [six-month training plan](training/curriculum.md) and print the [one-page guide](training/one-page-guide.md).
-6. If the protected user still gets hit, read the [methodology](docs/methodology.md), then move to [Tier 2](docs/tier-2-managed-family.md).
+6. If the protected user still gets hit, move to [Tier 2](docs/tier-2-managed-family.md). The [methodology](docs/methodology.md) explains the reasoning.
 
 ## Who this is for
 
 - **Anyone** who wants to be harder to scam.
 - **Trusted helpers:** the family member, friend, or part-time IT person who ends up fixing everyone's devices.
-- **Protected users:** people who click links, install apps they do not need, or get pulled into "your computer has a virus" calls. No technical skill is expected from them.
+- **Protected users:** the people being looked after. Anyone can be one, at any age. No technical skill is expected from them.
 - **Small businesses:** owners who want real protection without a full-time security team.
 
 ## Repository map
@@ -108,16 +110,18 @@ That is an example, not a requirement. The [alternatives](docs/alternatives.md) 
 | [docs/protection-charts.md](docs/protection-charts.md) | Cost against impact, coverage by tier, where to invest next | Helper |
 | [docs/alternatives.md](docs/alternatives.md) | The same jobs on Google, Apple, independent, and free tools | Helper |
 | [docs/microsoft-tenant-example.md](docs/microsoft-tenant-example.md) | The worked example: a Microsoft tenant for family or a small business | Advanced |
-| [docs/interaction-diagrams.md](docs/interaction-diagrams.md) | How a blocked link, an app request, a remote-assist session, and a scam report flow | Helper |
+| [docs/interaction-diagrams.md](docs/interaction-diagrams.md) | Six diagrams: a blocked link, an app request, a scam call, a remote-assist session, enrollment, and how the layers stack | Helper |
 | [docs/costs.md](docs/costs.md) | Price table with sources and as-of dates | Helper |
 | [playbooks/](playbooks/) | Step-by-step guides: device health check, managed enrollment, app allow-list, remote assist, dry run, ongoing operations | Helper to advanced |
+| [CHANGELOG.md](CHANGELOG.md) | What changed in each version | Everyone |
 | [templates/](templates/) | CSV templates: device inventory, app allow-list, protection matrix worksheet | Helper |
 
 ## Ground rules
 
-- **Consent first.** Only manage devices with the owner's clear agreement. Explain what you can see (installed apps, device health, lock and wipe) and what you cannot (messages, photos, browsing content).
+- **Consent first.** Only manage devices with the owner's clear agreement. Explain what you will see by default, what you could see as an administrator, and what you promise not to look at. They can end it at any time.
 - **Least privilege.** The protected user gets a standard account, approved apps only, and no admin rights they do not need.
-- **One trusted helper.** The protected user learns one rule: only the named helper ever connects to their device, and only when the protected user asked for help first.
+- **Two rules for the protected user.** The contact-first rule: nobody who contacts you first gets a code, a password, a payment, or access to your device. The trusted-helper rule: only your named helper connects to your device, and only after you asked for help.
+- **Checks on the helper.** The helper never holds bank passwords, and a second trusted person knows the arrangement. See [methodology](docs/methodology.md#checks-on-the-helper).
 - **Prefer prevention over cleanup.** Stopping an app or a link at the door is cheaper than removing adware later.
 - **Never shame a click.** People who fear blame stop reporting. Reports are the best early warning you have.
 
@@ -127,7 +131,7 @@ This is general guidance, not legal, financial, or professional security advice.
 
 ## License
 
-Content is licensed under [Creative Commons Attribution 4.0 International (CC BY 4.0)](https://creativecommons.org/licenses/by/4.0/). See [LICENSE](LICENSE).
+Content is licensed under [Creative Commons Attribution 4.0 International (CC BY 4.0)](https://creativecommons.org/licenses/by/4.0/). See [LICENSE](LICENSE). Credit as: Personal Scam Defense and Training contributors, with a link to this repository.
 
 ## Contributing
 

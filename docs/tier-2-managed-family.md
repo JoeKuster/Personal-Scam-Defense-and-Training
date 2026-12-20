@@ -2,6 +2,10 @@
 
 **Cost:** about $11 per protected user per month at list price ($132 per year paid upfront, about $139 if an annual term is paid monthly). **Time:** about one day of setup plus a half-day dry run. **Goal:** the protected user can only install approved apps, every device has managed endpoint protection, and the helper can lock, wipe and assist remotely.
 
+**Who this page is for:** a helper who is comfortable with administrator tools, or willing to learn them. If that is not you, stay at Tier 1, add the free [scenario packs](scenarios.md), and consider asking a technical relative or a local IT provider to run this tier for you.
+
+**Before you start:** this tier is for an adult who has agreed to it. It needs a factory reset of the phone and about 30 minutes a week from the helper afterward. Try the free [scenario packs](scenarios.md), especially the [simple device pack](scenarios.md#simple-device-pack), first.
+
 Use this tier when Tier 1 is in place and the protected user still ends up with adware, scam apps, or remote-access calls.
 
 ## What it uses
@@ -15,8 +19,6 @@ Use this tier when Tier 1 is in place and the protected user still ends up with 
 | Remote assist | TeamViewer (free personal-use tier) or self-hosted RustDesk | The helper connects only when the protected user asks |
 
 Any comparable MDM and endpoint product can follow the same pattern. Microsoft is used here because one license pair covers Android and Windows and many helpers already know it. The design is explained in the [Microsoft tenant worked example](microsoft-tenant-example.md), and the same tier on Google, Apple, and independent tools is in [alternatives](alternatives.md).
-
-**Before you start:** this tier is for an adult who has agreed to it. It needs a factory reset of the phone and about 30 minutes a week from the helper afterward. Try the free [scenario packs](scenarios.md), especially the [simple device pack](scenarios.md#simple-device-pack), first.
 
 ## Key design decisions
 
@@ -37,13 +39,19 @@ Any comparable MDM and endpoint product can follow the same pattern. Microsoft i
 
 | Area | Android (fully managed) | Windows (MDM-only) |
 | --- | --- | --- |
-| App control | Approved apps only, unknown sources blocked, second app stores disabled | Standard user, SmartScreen with no override, block common scammer remote tools |
+| App control | Approved apps only, unknown sources blocked, second app stores disabled | Standard user, SmartScreen with no override, common scammer remote tools blocked, Quick Assist removed |
 | Endpoint protection | Defender app with web protection (local VPN) and malware scanning | Defender Antivirus with cloud protection, potentially unwanted apps blocked, tamper protection, attack surface reduction rules |
 | DNS | Private DNS locked to the filtering resolver | Filtering resolver via its app or the browser's DNS-over-HTTPS policy |
 | Device hygiene | PIN required, developer options blocked, automatic system updates, minimum OS in compliance | Update ring with short deadlines, BitLocker required |
 | Recovery | Remote lock, passcode reset, wipe (do not block factory reset on Samsung devices, or Intune wipes fail) | Remote lock and wipe |
 
-Full steps: [managed enrollment playbook](../playbooks/managed-enrollment.md). Build the [app allow-list](../playbooks/app-allowlist.md) first and run the [dry run](../playbooks/dry-run.md) on the helper's own devices before touching the protected user's.
+Full steps: [managed enrollment playbook](../playbooks/managed-enrollment.md). Build the [app allow-list](../playbooks/app-allowlist.md) first, choose a tool with the [remote assist playbook](../playbooks/remote-assist.md), and run the [dry run](../playbooks/dry-run.md) on the helper's own devices before touching the protected user's.
+
+## What this tier does not stop
+
+- A phone call. The phone still rings, and the two rules still matter.
+- Screen sharing inside an approved chat or video app.
+- Anything the person does willingly at their bank. Add the free [scenario packs](scenarios.md).
 
 ## Exit check
 
@@ -66,3 +74,5 @@ Full steps: [managed enrollment playbook](../playbooks/managed-enrollment.md). B
 - [What the organization can see on an enrolled device](https://learn.microsoft.com/en-us/intune/intune-service/user-help/what-info-can-your-company-see-when-you-enroll-your-device-in-intune)
 
 **Ask your AI assistant:** "Help me plan a respectful conversation with my [relative] about managing their phone. Cover what changes for them, what I can and cannot see, and that it is their choice." More in the [helper prompts](../prompts/helper-prompts.md).
+
+Previous: [Tier 1](tier-1-family-basics.md). Next: [Tier 3](tier-3-small-business.md). Back to the [README](../README.md).

@@ -12,3 +12,5 @@ Run the whole Tier 2 setup against test devices about a week before the protecte
 8. **Clean up:** retire and delete both test devices in Intune, offboard them in Defender, delete the virtual machine, and create a fresh enrollment token for the real day.
 
 Budget about half a day. Fix anything that fails before booking the protected user's session.
+
+Back to the [README](../README.md).

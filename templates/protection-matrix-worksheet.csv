@@ -12,7 +12,7 @@ threat_id,threat,applies,weight,score_today,gap,next_control,pack_or_tier,cost_p
 A,Impersonation calls,Yes,,,,,,,,,,
 B,Romance and investment scams,,,,,,,,,,,
 C,Payment pressure,Yes,,,,,,,,,,
-D,Identity theft and new-account fraud,Yes,,,,,,,,,,
+D,Identity theft and new accounts in your name,Yes,,,,,,,,,,
 E,Phone number takeover,Yes,,,,,,,,,,
 F,"Fake shops, jobs, rentals and marketplace deals",Yes,,,,,,,,,,
 ,Add your own,,,,,,,,,,,

@@ -8,12 +8,12 @@ Find the situation that sounds like yours, then add the packs it lists.
 
 | Situation | Minimum tier | Packs to add | Consider moving up when |
 | --- | --- | --- | --- |
-| Protecting yourself | 1 | Money and identity, Phone number | You become a likely target (see High-risk person) |
+| Protecting yourself | 1 | Money and identity, Phone number, Buying, selling, and jobs | You become a likely target (see High-risk person) |
 | An aging parent or relative living on their own | 1 | Money and identity, Family verification, Phone number, Simple device | Junk apps or "support" calls keep getting through (Tier 2) |
 | Someone who was recently scammed | 1 | Money and identity, Family verification, Phone number | A remote tool was installed, or it happens again (Tier 2) |
-| Someone lonely or recently bereaved | 1 | Money and identity, Family verification, Relationship and investment | Money has started moving to a new "friend" |
+| Someone living alone or recently bereaved | 1 | Money and identity, Family verification, Relationship and investment | Do not change tiers. If money has started moving, go to [If you were scammed](if-you-were-scammed.md) and call the bank together |
 | A child or teen | 1 | Children and teens | Not applicable. Use family controls, not Tier 2 |
-| A freelancer or one-person business | 1 | Money and identity, Small business payments | You hold client data or get paid by invoice (Tier 3) |
+| A freelancer or one-person business | 1 | Money and identity, Small business payments, Buying, selling, and jobs | You hold client data or get paid by invoice (Tier 3) |
 | A small business with staff | 3 | Small business payments | Regulated data or a targeted attack (Tier 4) |
 | A public figure, executive, activist, or anyone with a large balance | 1 | High-risk person, Phone number, Money and identity | You need someone watching alerts (Tier 4 services) |
 | A frequent traveler | 1 | Travel, Phone number | Not applicable |
@@ -23,12 +23,19 @@ Find the situation that sounds like yours, then add the packs it lists.
 **Covers:** identity theft, new accounts opened in your name, drained accounts, payment pressure. **Cost:** free. **Time:** about one hour.
 
 1. **Freeze your credit at all three bureaus** (US): [Equifax](https://www.equifax.com/personal/credit-report-services/credit-freeze/), [Experian](https://www.experian.com/freeze/center.html), [TransUnion](https://www.transunion.com/credit-freeze). It is free, it does not affect your score, and you can lift it in minutes when you apply for credit. The [FTC explains how](https://consumer.ftc.gov/articles/what-know-about-credit-freezes-fraud-alerts).
-2. **Turn on alerts for every transaction** in each bank and card app.
-3. **Lower the daily limits** for transfers, payment apps, and ATM withdrawals to what is normally needed. Ask the bank what limits it can set.
-4. **Add a trusted contact** to brokerage and retirement accounts. See [FINRA on trusted contacts](https://www.finra.org/investors/insights/trusted-contact).
-5. **Get an IRS Identity Protection PIN** so nobody can file a tax return in your name: [IRS IP PIN](https://www.irs.gov/identity-theft-fraud-scams/get-an-identity-protection-pin).
-6. **Check your credit reports** at [AnnualCreditReport.com](https://www.annualcreditreport.com/).
-7. **Learn the payment rule:** anyone who insists on gift cards, a wire, cryptocurrency, a payment app, or cash sent by courier is a scammer. Real agencies and companies do not demand those. See the FTC on [gift card scams](https://consumer.ftc.gov/articles/avoiding-and-reporting-gift-card-scams).
+2. **Turn on alerts for every transaction.** In the bank's app, look for Alerts or Notifications. If you cannot find it, call the number on your card and ask them to turn it on.
+3. **Lower the daily limits** for transfers, payment apps, and ATM withdrawals to what is normally needed. Call the number on your card and ask: "What are my daily limits for transfers and withdrawals, and can you lower them?"
+4. **Add a trusted contact (US)** to brokerage and retirement accounts. See [FINRA on trusted contacts](https://www.finra.org/investors/insights/trusted-contact).
+5. **Get an IRS Identity Protection PIN (US)** so nobody can file a tax return in your name: [IRS IP PIN](https://www.irs.gov/identity-theft-fraud-scams/get-an-identity-protection-pin).
+6. **Check your credit reports (US)** at [AnnualCreditReport.com](https://www.annualcreditreport.com/).
+7. **Learn the payment rule:** anyone who contacts you and insists on gift cards, a wire, cryptocurrency, a crypto ATM, a payment app, gold, or cash sent by courier is a scammer. So is anyone who tells you to keep it secret, to lie to the bank, or to stay on the phone while you pay. See the FTC on [gift card scams](https://consumer.ftc.gov/articles/avoiding-and-reporting-gift-card-scams).
+
+8. **Know the bank line:** your bank will never ask you to move money to a "safe account."
+9. **Go further on identity (US):** freeze your ChexSystems report (new bank accounts) and your NCTUE report (phone and utility accounts). Create your own online accounts at the IRS and Social Security before someone else does. Freeze a child's credit too.
+10. **Protect paper checks:** pay online where you can, and do not leave outgoing checks in an unlocked mailbox.
+11. **Buying a home:** confirm wiring instructions by calling your title company or lawyer on a number you already have. Emailed changes to wiring instructions are a known fraud.
+
+Outside the US: ask your bank about transaction alerts and transfer limits, which exist almost everywhere. Ask your national consumer agency whether a credit freeze or similar lock is available.
 
 For an older relative, the helper can offer to be added as a read-only viewer or alert recipient on accounts, if the relative wants that. Keep it their choice.
 
@@ -39,8 +46,8 @@ For an older relative, the helper can offer to be added as a read-only viewer or
 1. **Agree on a family code word.** Anyone calling with an emergency and asking for money must say it. Do not write it in a text or post it anywhere.
 2. **Adopt the call-back rule:** hang up, then call the person or company on a number you already have. A real emergency survives a two-minute call back.
 3. **Know that caller ID can be faked** and that a familiar voice can be copied from a short clip. A voice alone proves nothing.
-4. **Let unknown numbers go to voicemail.** Turn on call screening or "silence unknown callers" on the phone.
-5. **Practice once.** Have a family member call and play the scammer. The [prompts folder](../prompts/learner-prompts.md) has a practice script you can run with an AI assistant.
+4. **Let unknown numbers go to voicemail.** First add doctors, the pharmacy, the bank, and family to contacts. Then turn on call screening or "silence unknown callers." Check voicemail once a day.
+5. **Practice once.** Have a family member call and play the scammer. The [practice call prompt](../prompts/learner-prompts.md#practice-a-scam-phone-call) is a script you can run with an AI assistant.
 
 Read more: FTC on [family emergency scams](https://consumer.ftc.gov/articles/scammers-use-fake-emergencies-steal-your-money) and [impersonation scams](https://consumer.ftc.gov/articles/how-avoid-government-impersonation-scam).
 
@@ -50,7 +57,7 @@ Read more: FTC on [family emergency scams](https://consumer.ftc.gov/articles/sca
 
 1. **Turn on your carrier's number lock** (also called port-out protection or SIM protection). It is free. Search your carrier's support site for the exact name.
 2. **Set an account PIN** with the carrier that is not your birthday or the last digits of an ID number.
-3. **Move important accounts off text-message codes.** Use an authenticator app, a passkey, or a security key for email and banking where offered.
+3. **Move important accounts off text-message codes.** Use an authenticator app, a passkey, or a security key for email and banking where offered. Save the backup codes first.
 4. **If your phone suddenly shows "no service"** for no reason, call the carrier from another phone at once.
 
 Read more: [FCC on port-out fraud](https://www.fcc.gov/consumers/guides/port-out-fraud-targets-your-private-accounts).
@@ -61,29 +68,43 @@ Read more: [FCC on port-out fraud](https://www.fcc.gov/consumers/guides/port-out
 
 1. **Remove what is not used.** Fewer apps means fewer notifications that look like emergencies.
 2. **Turn on a simplified mode:** [Assistive Access](https://support.apple.com/guide/assistive-access-iphone/welcome/ios) on iPhone, or the maker's easy mode on Android.
-3. **Require approval for app installs** where the platform allows it, or move to [Tier 2](tier-2-managed-family.md) for approved apps only.
-4. **Turn off notifications from the browser.** Many "virus" warnings are website notifications. In the browser settings, block sites from asking to send notifications.
+3. **Block or approve app installs** if the person agrees. On iPhone, Screen Time has Content and Privacy Restrictions that can turn off installing apps, with the helper holding the Screen Time passcode. On Android, Google's Advanced Protection blocks apps from outside the Play Store. For approved apps only, move to [Tier 2](tier-2-managed-family.md).
+4. **Turn off notifications from the browser.** Many "virus" warnings are website notifications. In Chrome: Settings, Site settings, Notifications, then choose not to allow sites to send notifications. Other browsers have the same setting under Privacy or Websites.
 5. **Put the helper's number on the home screen** and print the [one-page guide](../training/one-page-guide.md).
 
 ## Relationship and investment pack
 
-**Covers:** romance scams, "pig butchering" investment scams, fake crypto platforms. **Cost:** free.
+**Covers:** romance scams, "pig butchering" investment scams, fake crypto platforms. **Cost:** free. **Time:** one conversation, repeated.
 
 These scams run for weeks or months and feel like a real relationship. Technical controls help very little. What works is an agreed rule and a person to talk to.
 
 1. **The rule:** never send money, gift cards, or cryptocurrency to someone you have not met in person, and never invest through a site or app a new online friend recommends.
-2. **Warning signs:** they cannot video call or meet, they move the chat to a private messaging app quickly, they talk about a sure investment, there is always a reason they need money.
-3. **A second opinion:** agree that any new online relationship that turns to money gets mentioned to the helper. No judgment.
-4. **Search before you trust.** Do a reverse image search on profile photos, and search the investment site's name with the word "scam."
-5. **The trusted contact and transfer limits** from the money pack slow things down if it goes wrong.
+2. **Warning signs:** they avoid meeting in person, they move the chat to a private messaging app quickly, they talk about a sure investment, there is always a reason they need money.
+4. **A second opinion:** agree that any new online relationship that turns to money gets mentioned to the helper. No judgment.
+3. **A video call is not proof.** Faces and voices can be faked live.
+5. **Search before you trust.** Save the profile photo and upload it to an image search such as images.google.com to see whether it appears under other names. Search the investment site's name with the word "scam."
+6. **The trusted contact and transfer limits** from the money and identity pack slow things down if it goes wrong.
 
 Read more: FTC on [romance scams](https://consumer.ftc.gov/articles/what-know-about-romance-scams) and [cryptocurrency scams](https://consumer.ftc.gov/articles/what-know-about-cryptocurrency-and-scams).
 
 If you are worried about someone else, lead with care, not proof. People defend a relationship they feel accused about.
 
+## Buying, selling, and jobs pack
+
+**Covers:** fake online shops, marketplace overpayment, fake checks, job and "task" scams, rental scams. **Cost:** free. **Time:** 10 minutes to read and agree.
+
+1. **Pay strangers and new shops by credit card,** not by debit card, payment app, or wire. A credit card lets you dispute the charge.
+2. **Never pay to get a job.** Never buy equipment or gift cards for a new employer. A job that pays you to like, rate, or click and then asks for a deposit is a scam.
+3. **If someone sends you a check and asks you to send part of it back, it is a scam.** The check will bounce later and the bank will take the money from you.
+4. **Selling online:** if a buyer overpays, sends a code to "verify" you, or wants to send a courier, stop. Never read out a code.
+5. **Renting:** never pay a deposit before you have seen the inside of the place with the owner or agent.
+6. **Treat a QR code like a link from a stranger,** especially on parking meters, stickers, and unexpected parcels.
+7. **Never search for a support phone number.** Use the number on your card, your bill, or inside the official app. Scammers buy adverts for fake support numbers.
+8. **Too cheap, too urgent, or too easy** is the common thread. Search the shop or employer name with the word "scam" before you pay or apply.
+
 ## Children and teens pack
 
-**Covers:** in-app purchase scams, sextortion, account theft in games, fake giveaways. **Cost:** free.
+**Covers:** in-app purchase scams, sextortion, account theft in games, fake giveaways. **Cost:** free. **Time:** about one hour, plus the talk.
 
 1. **Use the platform's family controls** with a child account: [Google Family Link](https://families.google/familylink/), [Apple Screen Time](https://support.apple.com/en-us/108806), or [Microsoft Family Safety](https://www.microsoft.com/en-us/microsoft-365/family-safety). Turn on "ask to buy" or purchase approval.
 2. **Filtering DNS with a family filter** on the home router (see [free tools](free-tools.md#filtering-dns-blocks-scam-sites-in-every-app)).
@@ -97,32 +118,33 @@ Read more: [FBI on sextortion](https://www.fbi.gov/how-we-can-help-you/scams-and
 
 **Covers:** fake invoices, "we changed our bank details" emails, payroll redirection, gift card requests "from the boss." **Cost:** free. **Time:** one hour to write, five minutes to teach.
 
-1. **Write a one-paragraph payment rule:** any new payee, or any change to bank details, is confirmed by phone on a number already on file. Never use a number from the email asking for the change.
+1. **Write a one-paragraph payment rule:** any new payee, or any change to bank details, is confirmed by phone on a number already on file. Never use a number from the email asking for the change. This rule matters most when the email is real: a vendor's own mailbox may be the one that was broken into.
 2. **Two people for large payments.** Set an amount above which a second person approves.
 3. **Publish SPF, DKIM, and DMARC** for your email domain so others cannot easily forge it. See [dmarc.org](https://dmarc.org/).
 4. **Turn on MFA for every mailbox.** Most invoice fraud starts with one stolen email password.
-5. **Ask the bank** about payee verification, dual approval, and same-day fraud reporting for business accounts.
-6. **If a bad payment goes out,** call the bank at once and file at [IC3.gov](https://www.ic3.gov/). Speed decides whether money comes back.
+5. **Ask the bank** about payee verification, dual approval, same-day fraud reporting, Positive Pay for checks, and ACH debit blocks or filters.
+6. **Payroll changes:** a change to an employee's pay deposit details is confirmed in person or by a call to a known number.
+7. **If a bad payment goes out,** call the bank at once and file at [IC3.gov](https://www.ic3.gov/). Speed decides whether money comes back.
 
 Read more: [FTC cybersecurity for small business](https://www.ftc.gov/business-guidance/small-businesses/cybersecurity). Tier 3 adds the technical side: see [Tier 3: Small business](tier-3-small-business.md).
 
 ## High-risk person pack
 
-**Covers:** targeted account takeover, device theft with a known passcode, sophisticated phishing. **Cost:** free, plus about $50 to $60 for two security keys.
+**Covers:** targeted account takeover, device theft with a known passcode, sophisticated phishing. **Cost:** free, plus about $50 to $60 for two security keys. **Time:** about two hours.
 
 1. **Buy two security keys** and register both on your main accounts. Keep one somewhere safe.
 2. **Enroll in the strongest account program:** [Google Advanced Protection](https://landing.google.com/intl/en/advancedprotection/) for Google accounts. Use passkeys or security keys for your Apple and Microsoft accounts.
 3. **Turn on theft protections:** [Stolen Device Protection](https://support.apple.com/en-us/120340) on iPhone, [theft protection](https://support.google.com/android/answer/15146908) on Android.
 4. **Consider the extreme modes** if you believe you are personally targeted: [Lockdown Mode](https://support.apple.com/en-us/105120) on Apple devices, Advanced Protection on Android.
-5. **Remove your phone number as a recovery method** where a stronger option exists, and add the phone number pack.
+5. **Remove your phone number as a recovery method** where a stronger option exists, and add the phone number pack. Do this only after both security keys are registered and you have tested signing in with each. If you lose every key and code, the account may be gone for good.
 6. **Reduce what is public** about you: home address, family names, and travel plans feed convincing scams.
 
 ## Travel pack
 
-**Covers:** lost or stolen devices, fake Wi-Fi portals, card skimming. **Cost:** free.
+**Covers:** lost or stolen devices, fake Wi-Fi portals, card skimming. **Cost:** free. **Time:** 20 minutes before each trip.
 
 1. **Before you go:** confirm backups, confirm "find my device" works, and note the card company's international number.
-2. **Use mobile data or your phone's hotspot** for anything involving money. If you use public Wi-Fi, never install an "update" or "certificate" it offers.
+2. **Public Wi-Fi is usually fine** on sites and apps that use a secure connection, which is nearly all of them now. Never install an "update," "certificate," or app that a Wi-Fi network offers. If in doubt, use mobile data.
 3. **Keep filtering DNS on.** It still works on hotel Wi-Fi once you are past the sign-in page.
 4. **Tell the helper** how to reach you, and agree that any "I lost my phone, send money" message gets the family code word.
 
@@ -131,3 +153,4 @@ Read more: [FTC cybersecurity for small business](https://www.ftc.gov/business-g
 Every pack here works best when the person being protected chooses it. Explain the worry, offer the option, and let them decide. If you believe an adult can no longer make these decisions safely, that is a medical and legal question, not a settings change. Talk to their doctor or an elder law attorney.
 
 If someone may be monitored or controlled by a partner or family member, do not change device settings first. Read the [Apple Personal Safety User Guide](https://support.apple.com/guide/personal-safety/welcome/web) or contact a local support organization.
+Back to the [README](../README.md).

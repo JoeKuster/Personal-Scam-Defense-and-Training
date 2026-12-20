@@ -17,13 +17,13 @@ This method protects non-technical people with layers that are cheap first and s
 | --- | --- | --- |
 | 1 | Phishing links | A text about a package, toll, bank alert or prize, with a link to a fake sign-in or payment page |
 | 2 | Malicious and adware apps | "Cleaner", "booster", flashlight, wallpaper or free VPN apps full of ads, or apps installed from outside the official store |
-| 3 | Fake virus pop-ups | A browser page that says the device is infected and shows a phone number to call |
+| 3 | Fake virus pop-ups | A browser page that says the device is infected, an email about a charge you did not make, or a search result, each showing a phone number to call |
 | 4 | Remote-access takeover | A "support agent" asks the user to install a remote tool, then takes over the device or bank account |
 | 5 | Account takeover | Reused or weak passwords, or codes read out to a scammer |
 | 6 | Unpatched operating system | An old phone or computer that no longer gets security updates |
 | 7 | Lost or stolen device | A phone left in a taxi with no lock and no way to wipe it |
 | 8 | Data loss and ransomware | Photos and documents gone with no backup |
-| 9 | Business email compromise | A fake invoice or "change our bank details" email (mostly small businesses) |
+| 9 | Business email compromise and invoice fraud | A fake invoice or "change our bank details" email (mostly small businesses) |
 | 10 | Unsafe networks | Rogue Wi-Fi, fake certificates, captive portals that phish |
 
 These ten reach a person through a device, so technology can block them. Six more happen mostly in conversation (impersonation calls, romance and investment scams, payment pressure, identity theft, phone number takeover, and fake shops or jobs). They are scored separately in [part 2 of the protection matrix](protection-matrix.md#part-2-scams-that-happen-in-conversation) and handled by the free [scenario packs](scenarios.md).
@@ -59,7 +59,25 @@ flowchart TD
 | Role | Does | Does not |
 | --- | --- | --- |
 | Trusted helper | Owns accounts and policies, approves apps, runs remote assist, reviews alerts, delivers training | Connect without being asked, read personal content |
-| Protected user | Uses devices normally, asks before installing, reports anything odd, completes one training item a month | Make technical decisions, share codes, install remote tools |
+| Protected user | Uses devices normally, asks before installing, reports anything odd, completes one training item a month | Have to make technical decisions alone, share codes, install remote tools |
+
+## Checks on the helper
+
+One person holding the keys to another adult's devices is a position of trust. Harm to older adults is often done by someone close to them. Build in checks from the start:
+
+- The helper never holds bank passwords or cards. Receiving alerts is enough.
+- The helper keeps device and recovery details, not the person's own passwords or codes, unless the person asks them to.
+- A second trusted person knows the arrangement and how to reach the helper.
+- The protected user can end the arrangement at any time. The helper then removes management within a week and hands back every account.
+- Review the arrangement together once a year.
+- At Tier 2, tell the person in advance that the phone will show a notice saying it is managed by an organization.
+
+## The two rules
+
+Every page in this repository leans on two short rules for the protected user:
+
+- **The contact-first rule:** nobody who contacts you first gets a code, a password, a payment, or access to your device.
+- **The trusted-helper rule:** only your named helper connects to your device, and only after you asked for help. Sharing your screen in a chat or video call counts as connecting.
 
 ## What this method does not cover
 
@@ -70,3 +88,5 @@ flowchart TD
 ## Not tied to one vendor
 
 The playbooks use Microsoft products as a [worked example](microsoft-tenant-example.md). The method is the tiers, the matrix, and the roles. Any platform that can do the same jobs fits. See [alternatives](alternatives.md).
+
+Back to the [README](../README.md).

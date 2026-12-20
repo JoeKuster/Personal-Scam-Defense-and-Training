@@ -2,6 +2,8 @@
 
 How the layers work together in everyday situations. "Helper" is the trusted helper. "User" is the protected user.
 
+Product names in these diagrams come from the Microsoft worked example. Other platforms use other names. See [alternatives](alternatives.md#translating-the-worked-example).
+
 ## 1. A scam link is tapped
 
 ```mermaid
@@ -20,10 +22,13 @@ sequenceDiagram
     alt Domain is on a block list
         DNS-->>Browser: Blocked
         Browser-->>User: Block page instead of the scam site
-    else Domain is brand new
+    else Web protection knows the site
         DNS-->>Browser: Address returned
         Browser->>Def: Page request checked
         Def-->>User: Warning page, site blocked
+    else Neither filter knows the site yet
+        Browser-->>User: The fake page loads
+        User->>User: Password manager does not offer to fill, so the user stops
     end
     User->>Helper: Screenshot of the message and the warning
     Helper-->>User: Thanks, it was a scam. Delete it and forward it to 7726
@@ -62,9 +67,13 @@ sequenceDiagram
     participant Helper
     Scammer->>User: "Your computer is infected, install this support tool"
     User->>User: Checks the one-page guide: only my helper connects
-    User-->>Scammer: Hangs up
-    Scammer->>Device: (If the user tries) install AnyDesk or similar
-    Device-->>User: Blocked: not an approved app, no admin rights
+    alt User follows the rule
+        User-->>Scammer: Hangs up
+    else User tries to install the tool
+        User->>Device: Tries to install a remote tool
+        Device-->>User: Blocked: not an approved app, no admin rights
+        User-->>Scammer: Hangs up
+    end
     User->>Helper: "Someone called about a virus"
     Helper-->>User: That was a scam. You did the right thing
 ```
@@ -92,9 +101,9 @@ sequenceDiagram
 
 ```mermaid
 flowchart TD
-    A["Device health check passes"] --> B["Back up photos, contacts, messages,<br/>passwords and 2FA tokens"]
+    A["Device health check passes"] --> B["Back up photos, contacts, messages,<br/>passwords and authenticator codes"]
     B --> C["Capture the app inventory<br/>and sort it into the allow-list"]
-    C --> D["Remove the Google and Samsung accounts<br/>to avoid factory reset protection locks"]
+    C --> D["Prove account sign-in works without this phone,<br/>then remove the Google and maker accounts"]
     D --> E["Factory reset"]
     E --> F["Scan the enrollment QR code<br/>at the welcome screen"]
     F --> G["Helper signs in with the background account,<br/>registers MFA, sets the PIN with the user"]
@@ -136,3 +145,5 @@ flowchart TB
     end
     People --> Apps --> Net --> Device --> Identity
 ```
+
+Back to the [README](../README.md).

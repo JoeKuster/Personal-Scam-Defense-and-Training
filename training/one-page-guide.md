@@ -1,23 +1,41 @@
 # Before you tap, check.
 
-*Print this page, fill in the blanks, and keep it by the phone or computer.*
-
 My trusted helper is: ______________________  Phone: ______________________
 
-1. **A message you were not expecting has a link?** Do not tap it. Take a screenshot and send it to your helper.
-2. **No real company asks for codes, passwords, gift cards, or remote access.** Hang up or delete.
-3. **A pop-up says your phone or computer is infected?** It is an ad. Close the page. Never call the number on it.
-4. **Want a new app?** Ask your helper. It will show up in your app store.
-5. **Someone wants to connect to your phone or computer to fix it?** Only your helper, only through the approved app, and only after you asked for help.
-6. **Your passwords live in your password manager.** If a site asks for one, the password manager fills it in. If it does not, the site may be fake.
-7. **A sign-in or approval prompt pops up?** Only approve it if your helper told you one is coming. If not, tap Deny and tell your helper.
-8. **Someone calls with an emergency and needs money?** Ask for the family code word. Hang up and call them back on the number you already have.
-9. **Money already moved?** Call your bank first, using the number on your card. Then call your helper.
+My bank's phone number (from the back of my card): ______________________
 
-## QR codes to print on this page (for the helper)
+1. **Money already moved, or someone is controlling your device?** Turn the device off. Call your bank on the number above. Then call your helper.
+2. **Nobody who calls or messages you first gets a code, a password, a gift card, a payment, or access to your device.** Hang up or delete.
+3. **Your bank will never ask you to move money to keep it safe.** It will never ask you to keep a secret from bank staff or family. Hang up. Call the number on your card.
+4. **A message you were not expecting has a link?** Do not tap it. Take a screenshot and send it to your helper.
+5. **A pop-up says your phone or computer is infected?** It is an ad. Close the page. Never call the number on it. If it will not close, turn the device off and call your helper.
+6. **Someone wants to connect to your device, or asks you to share your screen?** Say no and hang up. Only your helper connects, and only after you asked for help.
+7. **Someone calls with an emergency and needs money?** Hang up. Call them back on the number you already have.
+8. **Need a company's phone number?** Use the one on your card, your bill, or inside the official app. Never search for it.
+9. **Want a new app?** Ask your helper first.
+
+---
+
+## Helper notes (do not print below this line)
+
+The nine lines above are true at every tier. Before you print, fill in the blanks and add any of these that apply:
+
+| If you have set up | Add this line |
+| --- | --- |
+| A family code word ([family verification pack](../docs/scenarios.md#family-verification-pack)) | "Ask for the family code word. No word, no money." |
+| A password manager | "Your passwords live in your password manager. If it does not offer to fill one in, the site may be fake." |
+| Tier 2 approved apps | "New apps you asked for will show up in your app store." |
+| Tier 2 remote assist | "Your helper connects only through the approved app." |
+| Sign-in prompts on this device | "Approve a sign-in prompt only if you are signing in yourself right now. If not, tap Deny and tell your helper." |
+
+To print: use the browser's Print option and choose large text. Cut or fold at the line.
+
+Optional QR codes to add to the printed sheet:
 
 | QR code | Contents | What it does |
 | --- | --- | --- |
 | Text my helper | `sms:` link with the helper's number | Opens a new text to the helper |
 | Call my helper | `tel:` link with the helper's number | Calls the helper |
 | Get help on screen | A short page with screenshots of how to start a remote-assist session | Walks the user through it |
+
+Back to the [README](../README.md).

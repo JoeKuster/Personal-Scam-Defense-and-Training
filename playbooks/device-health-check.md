@@ -7,7 +7,7 @@ Run this before spending money on anything else. A device that no longer gets se
 **Android**
 
 1. Settings > About phone: write down the model number.
-2. Settings > About phone > Software information: write down the Android version and the security patch level.
+2. Settings > About phone > Software information: write down the Android version and the security patch level. The security patch level is the date of the last security update. Menu names differ by phone maker. If you cannot find it, search Settings for "security update."
 3. Look up the model on the maker's security update page (for Samsung: security.samsungmobile.com) and note whether it is still on a monthly, quarterly or biannual schedule.
 4. Confirm the official app store is present and at least 4 GB of storage is free.
 
@@ -16,6 +16,8 @@ Run this before spending money on anything else. A device that no longer gets se
 **Windows:** Settings > System > About: note the edition and version, then check that version is still in support.
 
 **Mac:** Apple menu > About This Mac: note the macOS version, then check that it still receives security updates.
+
+**Where to check support dates:** type the device or system name into [endoflife.date](https://endoflife.date/). More maker pages are in [free tools](../docs/free-tools.md#check-whether-a-device-is-still-supported).
 
 ## Decision
 
@@ -36,7 +38,9 @@ flowchart TD
 | Security patch level | Within the last 6 months | Older than 12 months |
 | Android version (for managed mode) | 12 or later preferred; 10 is the minimum for Microsoft Defender and Intune fully managed | Below 10 |
 
-## If the device is old but still on Android 10 or later
+A no-go result is not an emergency today. It means: plan a replacement, and until then do not use this device for banking or shopping. A refurbished phone that still gets updates is a low-cost option.
+
+## For helpers: buying time on an old Android phone
 
 These buy time while you budget for a replacement. None of them make an unpatched OS safe.
 
@@ -52,3 +56,6 @@ These buy time while you budget for a replacement. None of them make an unpatche
 - Prefer phones with long published update commitments. Recent Google Pixel models and many current Samsung models promise several years of OS and security updates. Check the exact window for the model you buy.
 - A certified refurbished previous-generation model keeps most of that window for less money.
 - Avoid custom operating systems for protected users. They are often not supported by device management and change the day-to-day experience.
+
+Passed? Go on to [Tier 0](../docs/tier-0-foundation.md).
+Back to the [README](../README.md).

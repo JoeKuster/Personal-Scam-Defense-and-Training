@@ -1,5 +1,7 @@
 # Protection matrix
 
+New here? You do not need this page yet. Go to [Start here](start-here.md). This page is for the helper who is planning what to add next.
+
 The protection matrix is the core of this method. It is a table with **threats down the side** and **protection levels across the top**. Each cell holds a score from 0 to 3 for how well that level covers that threat. Every tier includes the controls of the tiers below it.
 
 You use it to answer three questions:
@@ -23,36 +25,40 @@ New to the terms? See the [glossary](glossary.md).
 | --- | --- | --- | --- | --- | --- | --- |
 | 1 | Phishing links | 1 | 2 | 2 | 3 | 3 |
 | 2 | Malicious and adware apps | 1 | 1 | 3 | 3 | 3 |
-| 3 | Fake virus pop-ups (tech support scams) | 0 | 2 | 2 | 3 | 3 |
-| 4 | Remote-access takeover | 0 | 1 | 3 | 3 | 3 |
+| 3 | Fake virus pop-ups | 0 | 2 | 2 | 3 | 3 |
+| 4 | Remote-access takeover | 0 | 1 | 2 | 2 | 3 |
 | 5 | Account takeover | 1 | 2 | 2 | 3 | 3 |
 | 6 | Unpatched operating system | 2 | 2 | 3 | 3 | 3 |
-| 7 | Lost or stolen device | 1 | 1 | 3 | 3 | 3 |
+| 7 | Lost or stolen device | 2 | 2 | 3 | 3 | 3 |
 | 8 | Data loss and ransomware | 1 | 2 | 2 | 3 | 3 |
 | 9 | Business email compromise and invoice fraud | 0 | 1 | 1 | 2 | 3 |
-| 10 | Unsafe networks | 0 | 1 | 2 | 2 | 3 |
-| | **Total (out of 30)** | **7** | **15** | **23** | **28** | **30** |
+| 10 | Unsafe networks | 1 | 1 | 2 | 2 | 3 |
+| | **Total (out of 30)** | **9** | **16** | **22** | **27** | **30** |
 
 ## The controls behind each score
+
+Product names in this table come from the Microsoft worked example. Other platforms use other names. See [alternatives](alternatives.md#translating-the-worked-example).
 
 | # | Threat | Tier 0 | Tier 1 adds | Tier 2 adds | Tier 3 adds | Tier 4 adds |
 | --- | --- | --- | --- | --- | --- | --- |
 | 1 | Phishing links | Browser safe browsing | Filtering DNS, password manager fills only real sites, training | Defender web protection on phones, DNS locked by policy | Safe Links in email, Conditional Access limits what a stolen sign-in can reach | Phishing simulation, secure web gateway |
 | 2 | Malicious and adware apps | Official store, Play Protect or Gatekeeper | Training, one browser | Approved apps only, sideloading blocked, Defender malware scanning | EDR on computers | Advanced hunting |
-| 3 | Fake virus pop-ups | None | Filtering DNS and ad blocking, the trusted-helper rule, printed guide | SmartScreen with no override, standard user | EDR flags follow-on installs | MDR team responds |
-| 4 | Remote-access takeover | None | Trusted-helper rule, standard user | Remote tools not on the allow-list cannot be installed, approved remote tool only | Conditional Access blocks the attacker's own devices | MDR team responds |
-| 5 | Account takeover | Account recovery set | Password manager, MFA on key accounts | Background tenant account with MFA | Conditional Access, phishing-resistant MFA for admins | Identity risk policies, privileged identity management |
+| 3 | Fake virus pop-ups | None | Filtering DNS and ad blocking, website notifications blocked, the trusted-helper rule, printed guide | SmartScreen with no override, standard user | EDR flags follow-on installs | MDR team responds |
+| 4 | Remote-access takeover | None | Trusted-helper rule, standard user | Phones: remote tools not on the allow-list cannot be installed. Computers: known scammer tools blocked, Quick Assist removed. Screen sharing inside approved chat apps is still possible | EDR can alert on remote tools if someone watches the alerts | MDR team watches and responds |
+| 5 | Account takeover | Account recovery set | Password manager, MFA on key accounts, backup codes printed | Same as Tier 1 | Conditional Access, phishing-resistant MFA for admins | Identity risk policies, privileged identity management |
 | 6 | Unpatched operating system | Device health check, automatic updates | Same | Compliance policy with minimum OS, update rings, alerts | Access blocked when non-compliant | Vulnerability management |
-| 7 | Lost or stolen device | Screen lock, find my device | Same | Remote lock, passcode reset, wipe, encryption required | Conditional Access cuts access | Same |
+| 7 | Lost or stolen device | Screen lock, built-in encryption, find my device with remote lock and erase, built-in theft protection | Same | The helper can lock, reset the passcode, and wipe without the user's account. Encryption enforced | Conditional Access cuts access | Same |
 | 8 | Data loss and ransomware | Cloud backup | Verified backups, standard user | Defender ransomware protections on Windows | EDR, OneDrive versioning | MDR, advanced hunting |
-| 9 | Business email compromise | None | Training | Same | Impersonation protection, DMARC, payment call-back rule | Simulation training for finance staff, automated email investigation |
-| 10 | Unsafe networks | None | Encrypted filtering DNS | Defender network protection (rogue Wi-Fi and certificates) | Same | Secure web gateway for all traffic |
+| 9 | Business email compromise and invoice fraud | None | Training. The free payment call-back rule from the [small business payments pack](scenarios.md#small-business-payments-pack) raises this to 2 | Same | Impersonation protection, DMARC, passkeys for people who approve payments | Simulation training for finance staff, automated email investigation |
+| 10 | Unsafe networks | Encrypted websites by default, built-in warnings | Encrypted filtering DNS | Defender network protection (rogue Wi-Fi and certificates) | Same | Secure web gateway for all traffic |
 
 ## How to read it
 
-- The biggest jump for a family is Tier 0 to Tier 1: it doubles coverage for little or no cash.
-- Tier 2 is where malicious apps and remote-access takeover go from "hope they notice" to "blocked by policy."
+- The biggest jump for a family is Tier 0 to Tier 1: it raises the most rows for little or no cash.
+- Tier 2 is where malicious apps go from "hope they notice" to "blocked by policy." It makes remote-access takeover much harder, but it cannot stop someone sharing their screen in an ordinary chat app, so the trusted-helper rule still matters.
 - Tiers 3 and 4 mostly add business email protection, access control that depends on device health, and people who watch alerts.
+- Scores for Tiers 3 and 4 assume business accounts inside the tenant. A personal email or bank account stays at its Tier 2 score.
+- The totals add ten rows as if they were equally important. They are not. Use the totals to compare tiers, and use your own weights to decide.
 
 Charts built from these scores: [protection charts](protection-charts.md).
 
@@ -62,17 +68,23 @@ The ten threats above reach a person through a device, so technology can block t
 
 For these rows, a 2 means an agreed rule plus a safeguard at the bank or carrier that still works when the person has been convinced. A 3 means the safeguard blocks the fraud outright.
 
-| # | Threat | Tier 0 | Tier 1 | Tier 1 plus packs | Pack that raises the score |
+| # | Threat | Tier 0 | Tier 1 | Tier 1 plus packs | Packs that help |
 | --- | --- | --- | --- | --- | --- |
-| A | Impersonation calls (bank, government, "grandchild in trouble," cloned voices) | 0 | 1 | 2 | [Family verification](scenarios.md#family-verification-pack) |
-| B | Romance and investment scams | 0 | 1 | 2 | [Relationship and investment](scenarios.md#relationship-and-investment-pack), [Money and identity](scenarios.md#money-and-identity-pack) |
+| A | Impersonation calls (bank, government, "grandchild in trouble," cloned voices) | 0 | 1 | 2 | [Family verification](scenarios.md#family-verification-pack), [Money and identity](scenarios.md#money-and-identity-pack) |
+| B | Romance and investment scams | 0 | 1 | 1 | [Relationship and investment](scenarios.md#relationship-and-investment-pack), [Money and identity](scenarios.md#money-and-identity-pack) |
 | C | Payment pressure (gift cards, wires, crypto, payment apps) | 0 | 1 | 2 | [Money and identity](scenarios.md#money-and-identity-pack) |
-| D | Identity theft and accounts opened in your name | 0 | 0 | 3 | [Money and identity](scenarios.md#money-and-identity-pack) |
+| D | Identity theft and new accounts in your name | 0 | 0 | 2 | [Money and identity](scenarios.md#money-and-identity-pack) |
 | E | Phone number takeover (SIM swap, port-out) | 0 | 1 | 3 | [Phone number](scenarios.md#phone-number-pack) |
-| F | Fake shops, jobs, rentals, and marketplace deals | 0 | 2 | 2 | [Money and identity](scenarios.md#money-and-identity-pack) |
-| | **Total (out of 18)** | **0** | **6** | **14** | |
+| F | Fake shops, jobs, rentals, and marketplace deals | 0 | 1 | 2 | [Buying, selling, and jobs](scenarios.md#buying-selling-and-jobs-pack) |
+| | **Total (out of 18)** | **0** | **5** | **12** | |
 
-The packs cost nothing. For most households they are the best use of the next hour after Tier 1.
+Notes on these scores:
+
+- **Row B stays at 1.** A person who has been convinced over weeks will raise their own limits. It reaches 2 only if a second person receives the account alerts, or the bank requires a second approver for large transfers.
+- **Row D is 2, not 3.** A credit freeze blocks most new credit. It does not stop misuse of accounts you already have.
+- **Row E is 3 only when email and bank no longer use text-message codes.** With the carrier lock alone, score 2.
+
+The packs in this table cost nothing. For most households they are the best use of the next hour after Tier 1.
 
 ## Build your own matrix
 
@@ -81,13 +93,13 @@ The scores above describe a typical household. Yours will differ. Building your 
 1. **List the people and their devices.** One row per device in [templates/device-inventory.csv](../templates/device-inventory.csv).
 2. **Pick the threats that apply.** Start from the 16 rows on this page. Strike the ones that do not apply (a retiree has no business email). Add any of your own.
 3. **Weigh each threat: low, medium, or high.** Ask two things. How likely is it for this person? How bad would it be? A threat that has already happened once is high.
-4. **Score today honestly, 0 to 3,** using the scale at the top of this page. Score what is switched on and working, not what is planned. If the person could turn the control off, it cannot score above 2.
-5. **Find the gaps.** A high-weight threat with a score of 0 or 1 is a gap. Rank the gaps.
+4. **Score today honestly, 0 to 3,** using the scale at the top of this page. For the conversation rows A to F, use the part 2 meanings of 2 and 3. Score what is switched on and working, not what is planned. If the person could turn the control off, it cannot score above 2. If two people score a row differently, use the lower number.
+5. **Find the gaps.** A high-weight threat with a score of 0 or 1 is a gap. So is a medium-weight threat with a score of 0. Rank the gaps.
 6. **Choose the cheapest control that raises each gap by one point.** Use the controls table, the [scenario packs](scenarios.md), and [free tools](free-tools.md). Prefer controls that also help other rows.
 7. **Write down the owner and the date** for each control. Then do them.
 8. **Re-score every three months,** and after any scam attempt that got further than it should have.
 
-Use [templates/protection-matrix-worksheet.csv](../templates/protection-matrix-worksheet.csv), or ask an AI assistant to interview you with the [matrix builder prompt](../prompts/helper-prompts.md#build-my-protection-matrix).
+Use [templates/protection-matrix-worksheet.csv](../templates/protection-matrix-worksheet.csv), or ask an AI assistant to interview you with the [Build my protection matrix prompt](../prompts/helper-prompts.md#build-my-protection-matrix).
 
 ### A filled-in example
 
@@ -98,7 +110,7 @@ A retired parent with an Android phone and a Windows laptop, at Tier 1, who was 
 | A. Impersonation calls | High | 1 | Yes | Family code word, call-back rule, call screening | Free |
 | C. Payment pressure | High | 1 | Yes | Transaction alerts, lower transfer limits | Free |
 | 4. Remote-access takeover | High | 1 | Yes | Tier 2 approved apps only | About $132 per year |
-| D. Identity theft | Medium | 0 | Yes | Credit freeze at three bureaus | Free |
+| D. Identity theft and new accounts | Medium | 0 | Yes | Credit freeze at three bureaus | Free |
 | 1. Phishing links | Medium | 2 | No | Keep training | Free |
 | 9. Business email compromise | Not applicable | | | | |
 
@@ -110,3 +122,5 @@ Reading it: three free controls close three of the four gaps this week. Tier 2 i
 - **Test it.** The [dry run](../playbooks/dry-run.md) and the exit checks in each tier exist to prove a control works.
 - **A score of 3 needs three things:** more than one layer, enforcement the person cannot switch off, and someone who is told when it triggers.
 - **These numbers are judgment, not measurement.** They are for comparing options, not for promising safety.
+
+Back to the [README](../README.md).

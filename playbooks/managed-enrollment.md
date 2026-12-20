@@ -47,16 +47,19 @@ Step-by-step setup for one protected user with an Android phone and a Windows la
 3. Export text messages separately with a backup app and keep a copy off the phone. Fully managed QR setup skips the platform's restore step.
 4. Make sure contacts are saved to the cloud account, not the SIM or phone.
 5. Move saved passwords into the password manager. List every authenticator app and account that texts codes to this phone, and move or record recovery codes.
-6. Right before the reset, remove the Google and maker accounts so factory reset protection does not lock the phone. Confirm the user knows their Google password.
+6. **Prove you can get back in before you erase.** On a second device, sign in to the user's Google account using a method that does not need this phone: printed backup codes, a security key, or another signed-in device. Do not reset until this works.
+7. Back up chat apps from inside each app (for example WhatsApp and Signal). Note which bank apps will need to be registered again. Empty any secure or private folder. Check for passkeys stored only on this phone.
+8. If the phone uses an eSIM, check the reset screen for an option to keep it, and do not erase it. Have the carrier account PIN ready in case the number must be re-issued. Test how a remote wipe treats the eSIM during the [dry run](dry-run.md).
+9. Right before the reset, remove the Google and maker accounts so factory reset protection does not lock the phone. Confirm the user knows their Google password.
 
 ## Phase 5: Enrollment day (phone)
 
-1. **Consent.** Explain what the helper can and cannot see, and get the user's OK.
+1. **Consent.** Go through [what the helper can and cannot see](../docs/microsoft-tenant-example.md#what-the-helper-can-and-cannot-see), explain that the phone will show a notice saying it is managed by an organization, and that they can end the arrangement at any time. Get a clear yes.
 2. **Reset.** Factory data reset.
-3. **Enroll.** At the welcome screen, tap the same spot 6 times, scan the QR code, join Wi-Fi, sign in with the background account (the helper types it), register Microsoft Authenticator with number matching, and set the PIN together.
+3. **Enroll.** At the welcome screen, tap the same spot 6 times, scan the QR code, join Wi-Fi, sign in with the background account (the helper types it), and set the PIN together. Register the background account's sign-in method on a device the helper holds (a security key or the helper's own authenticator), not on the protected user's phone, where your enrollment flow allows it. Tell the user that this phone should never ask them to approve a sign-in they did not start.
 4. **Apps.** Wait for required apps, then open Defender, finish onboarding and grant permissions.
 5. **Restore.** Add the user's Google account, let photos and contacts sync, restore messages, set the default messaging app.
-6. **Setup.** Password manager with autofill, browser set as default, remote-assist app with permissions granted and a test session.
+6. **Setup.** Password manager with autofill, browser set as default, remote-assist app (see the [remote assist playbook](remote-assist.md)) with permissions granted and a test session.
 
 **Verify before handing the phone back**
 
@@ -79,9 +82,23 @@ Afterward, revoke or replace the enrollment token and shred the printed QR code.
 3. Signed in as the user: Settings > Accounts > Access work or school > Enroll only in device management, then sign in with the background account.
 4. Confirm the device in Intune (it shows as personal; switch to corporate if needed) and onboarding in Defender.
 5. Confirm the filtering DNS, browser policies, and remote-assist app.
-6. Try to install a scammer remote tool as the user. It should fail.
+6. Remove Quick Assist unless it is your chosen remote tool. Scammers ask victims to open it.
+7. Try to install a scammer remote tool as the user. It should fail. A block list of known tools is weaker than an allow-list. Use application control on Windows where your license allows it.
 
 ## Phase 7: Hand-off
 
 1. Do training month 1 together and leave the printed [one-page guide](../training/one-page-guide.md).
 2. Start [ongoing operations](ongoing-operations.md).
+
+## Ending management
+
+The protected user can stop at any time. When they do:
+
+1. Back up the phone the same way as in Phase 4.
+2. Retire and delete the devices in Intune, and offboard them in Defender.
+3. Factory reset the phone, set it up with the user's own account, and restore their data.
+4. On the laptop, disconnect the work account, make the user's account an administrator again if they want that, and remove the helper's local admin account.
+5. Remove the licenses and delete the background account.
+6. Hand back anything the helper held: recovery details, device PINs, and vault entries.
+
+Back to the [README](../README.md).

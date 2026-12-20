@@ -16,7 +16,7 @@ Start here. These are built in, and most people have never opened them.
 | Backup | Google One backup, Google Photos | iCloud Backup | OneDrive folder backup, File History | Time Machine, iCloud |
 | Scam call and text filtering | Phone and Messages app spam protection | Silence Unknown Callers, message filtering | Not applicable | Not applicable |
 | Account security review | [Google Security Checkup](https://myaccount.google.com/security-checkup) | Settings > your name > Sign-In and Security | [Microsoft account security](https://account.microsoft.com/security) | Same as iPhone |
-| Simplified mode for people who find phones confusing | Maker-specific "easy mode" | [Assistive Access](https://support.apple.com/guide/assistive-access-iphone/welcome/ios) | Not applicable | Not applicable |
+| Simplified home screen with fewer buttons | Maker-specific "easy mode" | [Assistive Access](https://support.apple.com/guide/assistive-access-iphone/welcome/ios) | Not applicable | Not applicable |
 
 ## Check whether a device is still supported
 
@@ -52,7 +52,7 @@ Start here. These are built in, and most people have never opened them.
 | [Control D](https://controld.com/free-dns) | Yes (preset public resolvers) | Malware, ads, and other presets | Custom profiles are paid |
 | [CleanBrowsing](https://cleanbrowsing.org/filters/) | Yes (three free filters) | Malware, adult content | Popular for families with children |
 
-How to set it: on Android, Settings > Network and internet > Private DNS, and enter the provider's hostname. On iPhone, install the provider's profile or app. On a home router, set the DNS addresses once and every device on the Wi-Fi is covered.
+How to set it: on Android, Settings > Network and internet > Private DNS, and enter the provider's hostname (for Quad9, `dns.quad9.net`). On iPhone, install the provider's profile or app. On a home router, set the DNS addresses once and every device on the Wi-Fi is covered.
 
 ## Safer browsing
 
@@ -68,7 +68,7 @@ Never open the link to check it. Copy it, or take a screenshot.
 
 | Tool | What it checks |
 | --- | --- |
-| [VirusTotal](https://www.virustotal.com/) | Links and files against many security scanners |
+| [VirusTotal](https://www.virustotal.com/) | Links and files against many security scanners. Do not upload personal documents: uploaded files can be seen by other subscribers |
 | [Google Safe Browsing site status](https://transparencyreport.google.com/safe-browsing/search) | Whether Google currently flags a site |
 | [Bitdefender Scamio](https://www.bitdefender.com/en-us/consumer/scamio) | A free chatbot that reviews a message, link, or screenshot |
 | [Malwarebytes Scam Guard](https://www.malwarebytes.com/solutions/scam-guard) | A scam-checking assistant in the Malwarebytes mobile app |
@@ -81,9 +81,9 @@ A clean result does not prove a link is safe. Brand-new scam sites are often not
 | Tool | Notes |
 | --- | --- |
 | Forward spam texts to 7726 | Free with most carriers in the US, UK, and Canada |
-| Your carrier's free scam blocking | AT&T ActiveArmor, T-Mobile Scam Shield, and Verizon Call Filter all have free tiers |
+| Your carrier's free scam blocking (US) | AT&T ActiveArmor, T-Mobile Scam Shield, and Verizon Call Filter all have free tiers |
 | [National Do Not Call Registry](https://www.donotcall.gov/) (US) | Stops lawful telemarketers, which makes the remaining calls easier to recognize as scams |
-| Phone number lock | Free from US carriers. Stops your number being moved without your approval. Search your carrier's site for "number lock" or "port-out protection" |
+| Phone number lock (US) | Free from US carriers. Stops your number being moved without your approval. Search your carrier's site for "number lock" or "port-out protection" |
 
 ## Money and identity (US)
 
@@ -96,11 +96,11 @@ A clean result does not prove a link is safe. Brand-new scam sites are often not
 | [Trusted contact](https://www.finra.org/investors/insights/trusted-contact) | A person your brokerage can call if it suspects you are being exploited |
 | [IdentityTheft.gov](https://www.identitytheft.gov/) | Recovery plans if your identity is misused |
 
-## Remote help
+## Remote assist
 
 | Tool | Notes |
 | --- | --- |
-| Quick Assist (built into Windows) | Free, Windows to Windows. Scammers also ask victims to open it, so teach the trusted-helper rule first |
+| Quick Assist (built into Windows) | Free, Windows to Windows. Scammers also ask victims to open it. Use it only if it is your one chosen tool, and teach the trusted-helper rule first |
 | Screen sharing in FaceTime and Messages (Apple) | Free between Apple devices |
 | [RustDesk](https://rustdesk.com/) | Free and open source. Can be self-hosted. See the [remote assist playbook](../playbooks/remote-assist.md) |
 | TeamViewer free | Free for personal use only |
@@ -138,3 +138,4 @@ These are designed for children's accounts. For protecting an adult, see [altern
 | DMARC, SPF, DKIM | Free to publish. See [dmarc.org](https://dmarc.org/) and your email provider's setup guide |
 | Security defaults in Microsoft Entra | Free baseline MFA for every Microsoft 365 tenant. See [Microsoft Learn](https://learn.microsoft.com/en-us/entra/fundamentals/security-defaults) |
 | 2-Step Verification enforcement in Google Workspace | Included in every Workspace edition. See [Google Workspace Admin Help](https://support.google.com/a/answer/9176657) |
+Back to the [README](../README.md).

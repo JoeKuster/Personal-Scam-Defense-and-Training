@@ -48,3 +48,7 @@ See [alternatives](alternatives.md#the-same-tiers-on-each-ecosystem) for the equ
 - [Microsoft Entra ID Protection](https://learn.microsoft.com/en-us/entra/id-protection/overview-identity-protection)
 - [Global Secure Access](https://learn.microsoft.com/en-us/entra/global-secure-access/overview-what-is-global-secure-access)
 - [Remote Help on Android](https://learn.microsoft.com/en-us/intune/intune-service/fundamentals/remote-help-android)
+
+**Ask your AI assistant:** "Help me decide whether my business needs an MDR service. Ask me about our size, our data, and who reads alerts today." More in the [small business prompts](../prompts/small-business-prompts.md).
+
+Previous: [Tier 3](tier-3-small-business.md). Back to the [README](../README.md).

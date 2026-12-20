@@ -16,17 +16,24 @@ Use this tier for a business with staff, customer data, invoices, or payments. B
 
 ## Recommended baseline
 
-1. **Identity:** phishing-resistant MFA (passkeys or Windows Hello) for admins, MFA for everyone, legacy authentication blocked, separate admin accounts.
+1. **Identity:** phishing-resistant MFA (passkeys or Windows Hello) for admins and for anyone who approves payments, MFA for everyone, legacy authentication blocked, separate admin accounts.
 2. **Conditional Access:** require a compliant device for email and files, require MFA for all cloud apps, block sign-ins from countries the business never works in.
 3. **Devices:** everything from Tier 2, plus Windows Autopilot or Entra join for company laptops, BitLocker, local admin rights removed.
 4. **Email:** Defender for Office 365 Safe Links and Safe Attachments on, impersonation protection for owners and finance staff, SPF, DKIM and DMARC on every domain the business owns (including parked ones).
-5. **Payments:** a written rule that any change to bank details is confirmed by a phone call to a known number, never by replying to the email.
+5. **Payments:** a written rule that any change to bank details is confirmed by a phone call to a known number, never by replying to the email. This is free and belongs in place before you buy anything. Email filtering does not help when a vendor's real mailbox has been broken into.
 6. **Backups:** OneDrive known folder move for laptops, plus a separate backup of Microsoft 365 data if the business cannot afford to lose it.
 7. **Training:** the [six-month curriculum](../training/curriculum.md) for everyone, plus a 15-minute session on invoice and payment fraud for anyone who pays bills.
 
 ## Licensing trap
 
-Defender for Business does not support mixed licensing with Defender for Endpoint Plan 2. Pick one endpoint product per tenant, or plan to license everyone for Plan 2 and ask Microsoft Support to switch the experience.
+Defender for Business does not support mixed licensing with Defender for Endpoint Plan 2. Pick one endpoint product per tenant. The details are in the [Tier 2 licensing traps](tier-2-managed-family.md#licensing-traps).
+
+## Exit check
+
+- [ ] MFA is on for every mailbox.
+- [ ] A sign-in from an unmanaged device is blocked.
+- [ ] The payment rule is written and staff can repeat it.
+- [ ] A file was restored from backup.
 
 ## Free steps to take before you buy anything
 
@@ -52,3 +59,5 @@ Business Premium is the worked example. The same tier on Google Workspace, Apple
 - [CISA free cyber hygiene services](https://www.cisa.gov/cyber-hygiene-services)
 
 **Ask your AI assistant:** "Write a one-paragraph payment verification rule for my [type of business] that staff can follow without asking me." More in the [small business prompts](../prompts/small-business-prompts.md).
+
+Previous: [Tier 2](tier-2-managed-family.md). Next: [Tier 4](tier-4-enterprise.md). Back to the [README](../README.md).

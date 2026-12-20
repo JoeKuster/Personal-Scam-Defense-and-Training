@@ -99,3 +99,5 @@ In this method, the protected user sends anything odd to the trusted helper, and
 An AI assistant can help you write a clear report from your notes. See the [learner prompts](../prompts/learner-prompts.md#help-me-write-a-scam-report).
 
 *General guidance, not legal advice. Reporting sites change. If a link here fails, search for the agency by name and check that the address ends in the official domain.*
+
+Back to the [README](../README.md).

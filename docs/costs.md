@@ -42,3 +42,5 @@ All prices are US list prices per user, checked in December 2026. They exclude t
 | 4 | Microsoft 365 E5 | $720 |
 
 **Example, one protected user at Tier 2:** $132 for licenses plus $19.90 for NextDNS Pro comes to about $152 a year paid upfront, or about $159 with monthly billing on the Microsoft licenses. Add cloud backup storage if the user's photos outgrow the free tier.
+
+Back to the [README](../README.md).

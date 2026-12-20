@@ -7,7 +7,7 @@ For the trusted helper. Paste the [context pack](context-pack.md) first. Read th
 ```text
 Help me build a personal protection matrix using the method in the context pack.
 Interview me one question at a time about: the people I am protecting, each device and how old it is, what has already gone wrong, and what is already switched on.
-Then produce a table with these columns: threat, weight (low, medium, high), score today (0 to 3), gap (yes or no), next control, cost per year, owner, target date.
+Then produce a table with these columns: threat, applies (yes or no), weight (low, medium, high), score today (0 to 3), gap (yes or no), next control, pack or tier, cost per year, owner, target date, notes.
 Use the 16 threats from the context pack. Drop any that do not apply and say why.
 Score only what I tell you is switched on and working. If I am unsure, score it lower and add "verify" to the notes.
 Finish with the three actions that close the most high-weight gaps for the least money.
@@ -116,3 +116,13 @@ Tell me which facts I should confirm on the vendors' own sites because they chan
 ```
 
 The comparison questions come from [alternatives](../docs/alternatives.md#how-to-compare-two-tools-for-the-same-job).
+
+## Quarterly re-score
+
+```text
+Here is my protection matrix from three months ago, with personal details removed: [paste the table].
+Ask me what changed for each row, one at a time. Update the scores, list the gaps that remain, and tell me the one control to add this quarter.
+If a score went down, ask me why.
+```
+
+Back to the [prompts page](README.md).

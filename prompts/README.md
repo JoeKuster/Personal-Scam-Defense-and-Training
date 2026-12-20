@@ -4,10 +4,9 @@ If you use an AI chat assistant (Claude, ChatGPT, Copilot, Gemini, or another), 
 
 ## How to use them
 
-1. **Give the assistant the material.** Pick one:
-   - Paste the [context pack](context-pack.md) as your first message. It is a one-page summary of the whole method.
-   - If your assistant can read web pages or files, give it this repository's address, or upload the files you care about.
-   - If your assistant has projects or custom instructions, add the context pack there so every chat starts with it.
+1. **Give the assistant the material.** The simplest way: open the [context pack](context-pack.md), copy everything in the gray box, and paste it as your first message. It is a one-page summary of the whole method.
+   - Optional: if your assistant can read web pages or files, give it this repository's address, or upload the files you care about.
+   - Optional: if your assistant has projects or custom instructions, add the context pack there so every chat starts with it.
 2. **Paste a prompt** from one of the pages below.
 3. **Replace anything in [square brackets]** with your own details.
 4. **Talk back.** Say "simpler," "give me an example," or "I do not understand step 3." That is what it is for.
@@ -24,7 +23,7 @@ If you use an AI chat assistant (Claude, ChatGPT, Copilot, Gemini, or another), 
 Read these once. They matter.
 
 1. **Never paste passwords, sign-in codes, full card or account numbers, Social Security numbers, or recovery codes** into any chat. No prompt here needs them. If an assistant asks for one, say no.
-2. **Remove personal details before pasting a suspicious message.** Replace names, addresses, and account numbers with placeholders such as [NAME].
+2. **Remove personal details before pasting a suspicious message.** Replace names, addresses, and account numbers with placeholders such as [NAME]. The same goes for screenshots. Crop or cover names, account numbers, and addresses before you share one.
 3. **Do not click links to "show" them to the assistant.** Copy the text or take a screenshot.
 4. **An AI answer is a second opinion, not a verdict.** Assistants can be wrong in both directions. If the assistant says a message looks fine and you still feel uneasy, trust the unease and check through a path you already know: the number on your card, the app you already have, or your trusted helper.
 5. **If money is moving or someone is on the phone pressuring you, do not stop to ask an AI.** Hang up and call your bank. See [If you were scammed](../docs/if-you-were-scammed.md).
@@ -39,3 +38,5 @@ Good prompts for this topic have four parts:
 - **What you want.** "Make a one-week plan." "Quiz me." "Explain this."
 - **How you want it.** "Plain words. Short steps. One question at a time."
 - **A request to stay honest.** "Tell me when you are not sure, and point me to the official source."
+
+Back to the [README](../README.md).

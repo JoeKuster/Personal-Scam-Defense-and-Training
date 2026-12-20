@@ -1,6 +1,6 @@
 # Alternatives: other platforms and tools
 
-This repository's worked example uses Microsoft products because that is what its author runs. The method does not depend on Microsoft. Every job in the [protection matrix](protection-matrix.md) can be done with Google, Apple, or independent tools.
+This repository's worked example uses Microsoft products because that is the setup this guide was tested on. The method does not depend on Microsoft. Every job in the [protection matrix](protection-matrix.md) can be done with Google, Apple, or independent tools.
 
 Choose by **job**, not by brand. For each job you need one tool that does it well, and the best choice is usually the one that matches the devices and accounts the family or business already has.
 
@@ -28,7 +28,7 @@ Nothing here is sponsored. Features, free plans, and prices change. Follow the l
 | Email protection | Defender for Office 365 | Gmail's built-in protection and Workspace security settings | Not applicable (iCloud Mail has basic filtering only) | Proofpoint Essentials, Check Point Harmony Email, Sublime Security | SPF, DKIM, and DMARC on your domain |
 | Sign-in depends on a healthy device | Conditional Access (Entra ID P1) | Context-Aware Access | Managed device attestation through an MDM and identity provider | Okta or JumpCloud device trust | Not available free |
 | Password manager | Any (none is built into the license) | Google Password Manager | Apple Passwords | 1Password, Bitwarden, Dashlane, Keeper, Proton Pass | Bitwarden free, Proton Pass free, KeePassXC |
-| Remote help | TeamViewer or RustDesk; Quick Assist on Windows | Chrome Remote Desktop | Screen sharing in FaceTime and Messages, macOS Screen Sharing | Splashtop, Zoho Assist, AnyDesk | RustDesk, Quick Assist, Chrome Remote Desktop |
+| Remote assist | TeamViewer or RustDesk; Quick Assist on Windows | Chrome Remote Desktop | Screen sharing in FaceTime and Messages, macOS Screen Sharing | Splashtop, Zoho Assist, AnyDesk | RustDesk, Quick Assist, Chrome Remote Desktop |
 | Backup | OneDrive | Google Drive and Google One | iCloud | Backblaze, IDrive | An external drive, rotated |
 | Training and phishing practice | Attack Simulation Training (Tier 4) | Workspace has no built-in simulator | Not applicable | KnowBe4, Hoxhunt, Proofpoint | [The free curriculum](../training/curriculum.md), GoPhish |
 | Someone watching alerts (MDR) | Microsoft Defender Experts | Not applicable | Not applicable | Huntress, Arctic Wolf, Sophos MDR, Red Canary | Not available free |
@@ -49,7 +49,7 @@ Edition names and what each includes change often. Confirm on the vendor's compa
 
 ## What about family safety apps?
 
-Google Family Link, Apple Screen Time with Family Sharing, and Microsoft Family Safety are free and good. They are built for **children's accounts**.
+Google Family Link, Apple Screen Time with Family Sharing, and Microsoft Family Safety are free. They are built for **children's accounts**.
 
 | Question | Family safety apps | Managed devices (Tier 2) |
 | --- | --- | --- |
@@ -61,13 +61,15 @@ Google Family Link, Apple Screen Time with Family Sharing, and Microsoft Family 
 | Cost | Free | A monthly license |
 | Needs a factory reset | No | Yes on phones |
 
-For a child, use the family app. For an adult who wants app installs approved, Tier 2 is the honest tool. For an adult who mainly finds the phone confusing, try the [simple device pack](scenarios.md#simple-device-pack) first.
+For a child, use the family app. For an adult, try the free no-reset options in the [simple device pack](scenarios.md#simple-device-pack) first: Screen Time restrictions on iPhone, or Advanced Protection on Android. For an adult who wants every app install approved by the helper, Tier 2 is the honest tool. For an adult who mainly finds the phone confusing, try the [simple device pack](scenarios.md#simple-device-pack) first.
 
 ## iPhone households
 
 An iPhone is harder to fill with junk than an Android phone or a Windows PC, because apps can only come from the App Store in most countries. For many iPhone users, Tier 1 plus the scenario packs is enough, and the remaining risk is phone calls, texts, and fake websites rather than apps.
 
-If you do need Tier 2 on iPhone:
+Apple Business Manager is for registered organizations. Most families cannot use it, so the Screen Time method in the [simple device pack](scenarios.md#simple-device-pack) is the practical choice at home.
+
+If you are an organization and need Tier 2 on iPhone:
 
 1. Create an Apple Business Manager account (free; Apple verifies that you are an organization).
 2. Add the devices, either bought through a business channel or added by hand with Apple Configurator (this erases the device).
@@ -105,3 +107,4 @@ The [helper prompts](../prompts/helper-prompts.md) include one that asks an AI a
 5. **What can the helper see?** Prefer tools that show device health, not personal content.
 6. **Total cost per person per year,** including the minimum number of licenses and any annual commitment.
 7. **How do you leave?** Check how to remove management and export data before you start.
+Back to the [README](../README.md).

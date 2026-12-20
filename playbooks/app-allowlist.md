@@ -20,6 +20,8 @@ No computer handy? Screenshots of Settings > Apps are enough.
 
 ## Baseline decisions
 
+These are starting suggestions. It is the user's device, and they decide.
+
 | App or category | Decision | Notes |
 | --- | --- | --- |
 | Microsoft Defender | Sanctioned | Required |
@@ -48,3 +50,5 @@ No computer handy? Screenshots of Settings > Apps are enough.
 ## Handling requests later
 
 See [interaction diagram 2](../docs/interaction-diagrams.md#2-the-user-wants-a-new-app). Aim to answer the same day. Check the publisher, recent reviews, requested permissions and whether the app is ad-supported before approving.
+
+Back to the [README](../README.md).

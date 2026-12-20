@@ -9,9 +9,16 @@ Plain-language meanings for the words used in this repository. Listed A to Z.
 | Allow-list | A list of approved apps. Anything not on the list cannot be installed. The opposite of trying to list everything bad. |
 | Antivirus | Software that looks for and blocks known malicious programs. Windows, Mac, Android, and iPhone all have protection built in. |
 | Authenticator app | An app that shows a short, changing code or an approval prompt as your second step when signing in. |
+| Background account | In the worked example, an account the helper creates and runs for a protected user so that devices can be managed. The protected user never needs its password. |
+| Backup | A second copy of your photos, contacts, and files, kept somewhere other than the device. |
 | BEC (business email compromise) | A scam where a criminal pretends to be a boss, vendor, or customer by email to redirect a payment. |
+| Browser | The app you use to open websites, such as Chrome, Safari, Edge, or Firefox. |
+| Carrier | The company that provides your mobile phone service. |
+| Code word | A word your family agrees on in private. A caller claiming an emergency must say it. |
 | Compliance policy | A set of minimum rules for a managed device, such as "has a PIN" or "is updated." The helper is alerted when a device falls below them. |
 | Conditional Access | A Microsoft feature that decides whether a sign-in is allowed based on conditions, such as "only from a healthy, managed device." Other platforms call this context-aware access. |
+| Contact-first rule | Nobody who contacts you first gets a code, a password, a payment, or access to your device. |
+| Control | Any setting, tool, or habit that lowers a risk. A screen lock is a control. So is a call-back rule. |
 | Credit freeze | A free lock on your credit file (US) that stops anyone opening new credit in your name. You can lift it whenever you need to. |
 | DMARC, SPF, DKIM | Three settings a business publishes so other mail systems can tell real email from its domain apart from forgeries. |
 | DNS | The internet's phone book. It turns a name like example.com into the address a device connects to. |
@@ -21,19 +28,31 @@ Plain-language meanings for the words used in this repository. Listed A to Z.
 | Factory reset | Erasing a device back to the state it was in when new. |
 | Filtering DNS | A DNS service that refuses to look up known scam, malware, or ad sites, so they fail to load in any app. |
 | Fully managed (Android) | A setup where the whole phone is controlled by a management service. It requires a factory reset to start. |
+| Malware | Any software made to harm you or steal from you. Viruses and ransomware are kinds of malware. |
 | MDM (mobile device management) | A service that lets a helper or company set rules on devices from a distance: required PIN, approved apps, remote lock, and remote erase. |
 | MDR (managed detection and response) | A paid team that watches your security alerts around the clock and responds for you. |
-| MFA or 2FA (multi-factor or two-factor authentication) | Signing in with two things: something you know (a password) plus something you have (a phone prompt, code, or security key). Also called two-step verification. |
+| MFA, 2FA, or two-step sign-in (multi-factor or two-factor authentication) | Signing in with two things: something you know (a password) plus something you have (a phone prompt, code, or security key). Also called two-step verification. |
+| Operating system (OS) | The main software that runs a device, such as Android, iOS, Windows, or macOS. |
 | Passkey | A newer way to sign in with your fingerprint, face, or device PIN in place of a password. A passkey cannot be typed into a fake site. |
 | Password manager | An app that creates and remembers a different strong password for every site and fills it in only on the real site. |
 | Phishing | A message that pretends to be from a company or person you trust to get you to click a link, share a code, or pay. |
 | Phishing-resistant MFA | A second step that cannot be handed to a fake website, such as a passkey or security key. |
+| Pop-up | A small window or message that appears on top of what you were doing. Many fake virus warnings are pop-ups. |
 | Port-out or SIM swap | A scam where a criminal convinces your phone carrier to move your number to their SIM, so they receive your calls and text codes. |
+| Private DNS | The Android setting where you enter a filtering DNS provider's name. |
 | Protected user | In this repository, the person being looked after. No technical skill is expected. |
 | Protection matrix | A table of threats (rows) against protection levels (columns), with a score in each cell. It shows where you are weak and what to add next. |
+| QR code | A square barcode you scan with a phone camera. It opens a link, so treat it like a link from whoever put it there. |
 | Ransomware | Malicious software that locks or scrambles your files and demands payment. |
+| Recovery phone and recovery email | The phone number and second email address an account uses to let you back in if you forget the password. |
+| Recovery scam | A second scam where someone offers to get your lost money back for a fee. |
 | Remote access tool | An app that lets someone see or control a device from elsewhere. Useful for a trusted helper, dangerous in a stranger's hands. |
+| Router | The box that provides Wi-Fi at home. |
+| Scenario pack | A small set of mostly free controls for one specific worry, such as an aging parent or a business that pays invoices. Works at any tier. |
+| Secure web gateway | A business service that checks all web traffic from a device, not only site names. |
 | Security key | A small physical device (USB or tap) used as a very strong second sign-in step. |
+| Security patch | An update that fixes a security hole. |
+| Sextortion | A threat to share a private picture unless the victim pays or sends more. |
 | Sideloading | Installing an app from outside the official app store. A common way junk and malware arrive. |
 | Smishing | Phishing by text message. |
 | SOC (security operations center) | A team that monitors security alerts. |
@@ -41,5 +60,10 @@ Plain-language meanings for the words used in this repository. Listed A to Z.
 | Tenant | An organization's private space in a cloud service such as Microsoft 365 or Google Workspace. It holds the organization's accounts, devices, and rules. |
 | Tier | A level of protection in this repository, from 0 (free basics) to 4 (enterprise grade). Each tier includes the ones below it. |
 | Trusted helper | The one named person who handles the technical side for a protected user. |
+| Trusted-helper rule | Only your named helper connects to your device, and only after you asked for help. |
+| Two-step sign-in | See MFA. |
 | Vishing | Phishing by voice call. |
+| Work profile | An Android setup that manages only a separate work area of the phone and leaves the personal side alone. |
 | XDR (extended detection and response) | EDR that also covers email, sign-ins, and cloud apps in one place. |
+
+Back to the [README](../README.md).

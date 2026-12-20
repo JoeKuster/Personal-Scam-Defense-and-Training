@@ -76,3 +76,5 @@ Make me an offboarding checklist for when a staff member leaves a business that 
 Cover: accounts and sign-in sessions, shared passwords, devices, email forwarding, files they owned, payment and banking access, and third-party services they could sign in to.
 Order it by what must happen in the first hour, the first day, and the first week.
 ```
+
+Back to the [prompts page](README.md).

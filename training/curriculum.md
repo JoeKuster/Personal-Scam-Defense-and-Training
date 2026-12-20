@@ -6,19 +6,22 @@ Celebrate every scam the protected user reports. Never shame a click.
 
 | Month | Item | Why |
 | --- | --- | --- |
-| 1 | [Phishing Quiz by Google Jigsaw](https://phishingquiz.withgoogle.com/), done together | Interactive baseline. Note the score |
+| 1 | [Phishing Quiz by Google Jigsaw](https://phishingquiz.withgoogle.com/), done together. Made-up name and email are fine | Interactive starting point. Write down the score to compare in month 6. It is not a grade |
 | 2 | [FTC: How To Recognize and Avoid Phishing Scams](https://consumer.ftc.gov/articles/how-recognize-and-avoid-phishing-scams) | The core warning signs in emails and texts |
-| 3 | [FTC: Spam text messages and phishing](https://www.consumer.ftc.gov/articles/0350-text-message-spam) | Text scams, and forwarding spam texts to 7726 |
+| 3 | [FTC: family emergency scams](https://consumer.ftc.gov/articles/scammers-use-fake-emergencies-steal-your-money) and [government impersonation scams](https://consumer.ftc.gov/articles/how-avoid-government-impersonation-scam). Then agree on a family code word | Impersonation calls: fake banks, agencies, and relatives in trouble |
 | 4 | [FTC: How To Spot, Avoid, and Report Tech Support Scams](https://consumer.ftc.gov/articles/how-spot-avoid-and-report-tech-support-scams) | Fake virus pop-ups and remote-access tricks |
-| 5 | [Global Cyber Alliance: Cybersecurity for Individuals](https://edu.globalcyberalliance.org/bundles/cybersecurity-for-individuals), course "Protect Against Phishing and Malware" | Free course (needs a free sign-up); a few lessons at a time |
-| 6 | Retake the [Phishing Quiz](https://phishingquiz.withgoogle.com/) | Compare with month 1 |
+| 5 | [FTC: gift card scams](https://consumer.ftc.gov/articles/avoiding-and-reporting-gift-card-scams) and [romance scams](https://consumer.ftc.gov/articles/what-know-about-romance-scams) | Payment pressure, and scams that build a relationship first |
+| 6 | Retake the [Phishing Quiz](https://phishingquiz.withgoogle.com/), then do one practice scam call together using the [practice call prompt](../prompts/learner-prompts.md#practice-a-scam-phone-call) or a family member | Compare with month 1, and rehearse hanging up |
+
+Most items are from US agencies. The warning signs apply everywhere. Phone numbers and reporting sites in them are for the US.
 
 ## Keep handy after month 6
 
 - [CISA Secure Our World](https://www.cisa.gov/secure-our-world): recognize and report phishing, strong passwords, MFA, software updates.
 - [National Cybersecurity Alliance online safety basics](https://staysafeonline.org/resources/online-safety-basics): short webinars and guides.
-- The other free Global Cyber Alliance courses in the same bundle: passwords and 2FA, software updates, backups.
 - FTC consumer alerts: pick one new scam alert a month to share.
+- [FTC: spam text messages](https://consumer.ftc.gov/articles/how-recognize-and-report-spam-text-messages) and forwarding them to 7726.
+- [Global Cyber Alliance: Cybersecurity for Individuals](https://edu.globalcyberalliance.org/bundles/cybersecurity-for-individuals), a free course (needs a free sign-up).
 - Report real scams: see [how to report a scam](../docs/reporting.md).
 
 ## Learn with an AI assistant
@@ -29,7 +32,9 @@ The [learner prompts](../prompts/learner-prompts.md) add practice between monthl
 
 Add a 15-minute session on invoice and payment fraud for anyone who pays bills, and a written rule that any change to bank details is confirmed by a phone call to a known number.
 
-## Phishing simulation (optional, later)
+## For helpers: phishing simulation (optional, later)
+
+Most families do not need this.
 
 Free simulation tools exist (GoPhish is the best-known open-source one), but sending realistic phishing to a personal email address or phone runs into mail filtering, sending-service rules, and trust issues. Start with the curriculum. If you add simulation later:
 
@@ -39,3 +44,4 @@ Free simulation tools exist (GoPhish is the best-known open-source one), but sen
 - Every click lands on a short, kind teaching page.
 
 Businesses at Tier 4 can use Microsoft Defender for Office 365 Plan 2 Attack Simulation Training for tenant mailboxes instead.
+Back to the [README](../README.md).

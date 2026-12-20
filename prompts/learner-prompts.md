@@ -1,6 +1,10 @@
 # Learner prompts
 
-For anyone who wants to get better at spotting scams. No technical skill needed. Paste the [context pack](context-pack.md) first, then copy any prompt below. Read the [safety rules](README.md#safety-rules-for-using-ai-with-this-topic) once before you start.
+For anyone who wants to get better at spotting scams. No technical skill needed. Read the [safety rules](README.md#safety-rules-for-using-ai-with-this-topic) once before you start.
+
+These prompts work on their own. For answers that match this guide, paste the [context pack](context-pack.md) as your first message.
+
+To copy a prompt, select the text in the gray box, or use the copy button at its top right corner, then paste it into your assistant. Replace anything in [square brackets] with your own words. Where a prompt lists choices separated by a slash, keep one.
 
 ## Explain it simply
 
@@ -14,7 +18,7 @@ End by telling me where the official instructions are so I can check your steps.
 
 ```text
 Interview me to find out where I should start. Ask one question at a time, no more than eight questions.
-Find out what devices I use, how old they are, how I sign in to email and my bank, whether I have been targeted before, and who I could call for help.
+Find out what devices I use, how old they are, how I sign in to email and my bank (the method only, never the password), whether I have been targeted before, and who I could call for help.
 Then give me a list of the five most useful free things to do this week, in order, with about how long each takes.
 ```
 
@@ -32,18 +36,20 @@ Do not use real company phone numbers or real links.
 
 ```text
 Let us role-play so I can practice. You play a scam caller. I play myself.
+Before we start, remind me to use made-up details only. Never accept a real code, password, or account number from me, even in character.
 Choose one of these without telling me which: a bank fraud department, a tech support agent who says my computer has a virus, a government agency, or a grandchild in trouble.
 Use the pressure real scammers use: hurry, fear, secrecy, and a request for a code, a payment, or remote access.
 Stay in character until I say "pause" or I clearly end the call the right way.
 Then step out of character, tell me what I did well, the exact moment I should have hung up, and one sentence I can use next time.
 Keep it realistic but never give instructions that would help someone run a scam.
+Then start the call with your first line.
 ```
 
 Tip: do this out loud with a family member listening. Then swap roles.
 
 ## Is this a scam?
 
-Remove names, addresses, and account numbers first. Do not click the link to copy it. Type it or screenshot it.
+Remove names, addresses, and account numbers first. Do not tap the link. Copy the message text, or take a screenshot and cover any personal details.
 
 ```text
 I received the message below and I am not sure about it. I have removed my personal details.
@@ -54,12 +60,14 @@ Tell me:
 Do not tell me it is safe. If it could go either way, say so.
 
 Message:
-[paste the message text here]
+[paste the message text here, or attach a screenshot]
 ```
 
 Remember: this is a second opinion. If you still feel uneasy, check through a path you already know.
 
 ## What should I have done?
+
+If this happened in the last few days, do the steps in [If you were scammed](../docs/if-you-were-scammed.md) first. Call your bank before you open a chat.
 
 ```text
 Something happened and I want to understand it without being judged.
@@ -97,7 +105,7 @@ Compare what you get with this repository's [one-page guide](../training/one-pag
 
 ```text
 Be my monthly scam-awareness coach. Each time I say "lesson," give me a ten-minute session:
-1. One scam that is common right now, in two short paragraphs.
+1. One common scam, in two short paragraphs. If your information may be out of date, say so and tell me where to check current alerts.
 2. One real-looking example, with the clues marked.
 3. One small thing to check or switch on this month.
 4. Three quick questions to see if it stuck.
@@ -124,3 +132,31 @@ Give us rules for choosing a good one, how to share it safely, and what to do wh
 Then write a short practice script: one person calls pretending to be in trouble, the other asks for the word.
 Do not suggest a specific code word for us to use.
 ```
+
+## Pick my scenario packs
+
+```text
+Ask me up to six questions, one at a time, about who I am protecting and what worries me most.
+Then name the scenario packs from the context pack that fit, in the order I should do them, with about how long each takes.
+Say which packs I can skip and why.
+```
+
+The packs are in [scenario packs](../docs/scenarios.md).
+
+## Adapt this to my country
+
+```text
+I live in [country]. For each US-specific step in the context pack (credit freeze, tax identity PIN, reporting sites, the 7726 text service, carrier number lock), tell me the nearest equivalent here, or say plainly that none exists.
+Name the official agency for each so I can look it up myself. Do not guess web addresses.
+```
+
+## The talk with a child or teen
+
+```text
+Help me plan a ten-minute talk with my [age]-year-old about online scams and threats to share pictures.
+Keep it calm and blame-free. Give me words I can say, two questions to ask, and the one promise I should make: they will not be in trouble for telling me.
+```
+
+See the [children and teens pack](../docs/scenarios.md#children-and-teens-pack).
+
+Back to the [prompts page](README.md).
