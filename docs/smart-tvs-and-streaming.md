@@ -31,7 +31,7 @@ The fix is the same for all of them: do not let these devices share a network wi
 | **App and viewing history** | The TV's own system records which apps you open and what you search for | Collected by the platform owner even with ACR off |
 | **Advertising ID** | A number that ties your viewing to advert profiles | Can usually be reset or limited in settings |
 | **Voice** | Remotes and some TVs have microphones for voice search | Some TVs have an always-listening microphone with a physical switch. Check the manual for your model |
-| **Camera** | Built-in cameras are now uncommon | If yours has one, cover or disable it when not in use |
+| **Camera** | Built-in cameras are now uncommon | If yours has one, cover or disable it when not in use. See [a note on cameras](#a-note-on-cameras) |
 | **Other devices** | A TV on your network can see what else is on it | One more reason for a separate network |
 
 How serious is the on-screen tracking? Three things are on the record:
@@ -41,6 +41,12 @@ How serious is the on-screen tracking? Three things are on the record:
 - A 2024 academic study of Samsung and LG TVs found the tracking ran even when the TV was used only as a screen for another device. A larger 2026 study of twelve TVs found that turning the setting off worked fully on some brands, and that on others some tracking-like traffic continued. [2024 study](https://arxiv.org/abs/2409.06203), [2026 study](https://watchingthewatchers.github.io/watchingthewatchers/).
 
 So: turning the setting off is worth doing, and it is not a guarantee. The only complete answer is a TV that is not online.
+
+### A note on cameras
+
+A TV camera being turned on by an attacker is not a theory. At the Black Hat security conference in 2013, researchers from iSEC Partners showed that flaws in the web browser and apps on Samsung's 2012 smart TVs let them take full control of the TV and switch on its built-in camera, with nothing on screen to show it was recording. Samsung fixed the flaws with a software update before the talk. [SlashGear report](https://www.slashgear.com/samsung-smart-tv-a-spy-in-the-living-room-as-webcam-hack-revealed-02292655/), [Black Hat 2013 talk listing](https://blackhat.com/us-13/briefings.html#Grattafiori).
+
+Three things follow. It needed a TV with a real camera, which few TVs have today. It was fixed, but only on TVs that installed the update. And the way in was an ordinary app: as one of the researchers put it, a flaw in any app was a flaw in the whole TV. If your TV has a camera, cover it or push it back into the frame when you are not using it.
 
 ### A note on light sensors
 
