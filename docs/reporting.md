@@ -89,7 +89,8 @@ See the [small business payments pack](scenarios.md#small-business-payments-pack
 
 - **You may not hear back.** Most agencies use reports to build cases and spot patterns. No reply does not mean the report was wasted.
 - **Keep your report numbers** with your notes. Your bank may ask for them.
-- **Expect "recovery" offers.** Anyone who contacts you offering to get your money back for a fee is running a second scam. Agencies do not charge and do not ask for remote access.
+- **Expect "recovery" offers.** Anyone who contacts you first about getting your money back is running a second scam, with or without a fee, even if they know your report number or the amount. That includes callers claiming to be your bank's fraud team, the police, or the agency you reported to. See [the second scam](if-you-were-scammed.md#watch-out-for-the-second-scam).
+- **A reporting site never asks for a password, a sign-in code, or a payment.**
 - **Reporting is not the same as disputing a charge.** Only your bank or card company can reverse a payment. Do both.
 
 ## Make reporting a habit
@@ -98,6 +99,6 @@ In this method, the protected user sends anything odd to the trusted helper, and
 
 An AI assistant can help you write a clear report from your notes. See the [learner prompts](../prompts/learner-prompts.md#help-me-write-a-scam-report).
 
-*General guidance, not legal advice. Reporting sites change. If a link here fails, search for the agency by name and check that the address ends in the official domain.*
+*General guidance, not legal advice. Reporting sites change. If a link here fails, do not click an advert or the first search result. US government sites end in .gov, and UK ones in .gov.uk or .police.uk, with nothing after that ending. If you are not sure, ask your bank or your local police station for the right place to report.*
 
 Back to the [README](../README.md).

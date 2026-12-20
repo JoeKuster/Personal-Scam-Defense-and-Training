@@ -130,8 +130,9 @@ Give me words I can actually say.
 Help my family set up a code word for emergency phone calls.
 Explain in five sentences why we need one now that voices can be faked.
 Give us rules for choosing a good one, how to share it safely, and what to do when a caller cannot say it.
+Include these rules: it is for family and our helper only, never a bank. It can only rule a caller out, never in, so we still hang up and call back on the number we already had. It changes only face to face.
 Then write a short practice script: one person calls pretending to be in trouble, the other asks for the word.
-Do not suggest a specific code word for us to use.
+Do not suggest a specific code word for us to use, and do not ask us to tell you ours. We must never type it into a chat.
 ```
 
 ## Pick my scenario packs

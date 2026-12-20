@@ -68,7 +68,7 @@ Charts built from these scores: [protection charts](protection-charts.md).
 
 The ten threats above reach a person through a device, so technology can block them. Many of the costliest scams never touch a technical control. They happen in a phone call or a long chat, and the victim sends the money willingly. Higher tiers barely help here. The free [scenario packs](scenarios.md) do.
 
-For these rows, a 2 means an agreed rule plus a safeguard at the bank or carrier that still works when the person has been convinced. A 3 means the safeguard blocks the fraud outright.
+For these rows, a 2 means an agreed rule plus a safeguard at the bank or carrier that still works when the person has been convinced. A 3 means the safeguard stops most attempts. No score means safe.
 
 | # | Threat | Tier 0 | Tier 1 | Tier 1 plus packs | Packs that help |
 | --- | --- | --- | --- | --- | --- |

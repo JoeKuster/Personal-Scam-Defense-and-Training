@@ -8,14 +8,14 @@ Steps 1 to 10 work in any country. Phone numbers and reporting sites marked (US)
 
 1. **Stop talking to the scammer.** Hang up. Do not reply. Do not send "one more payment to release your money." That is the same scam again.
 2. **If someone is connected to your device, turn it off now.** Hold the power button until it shuts down. On a phone you can also turn on airplane mode. On a computer you can also unplug the internet cable. Do not turn it back on to bank or shop until a helper has checked it.
-3. **Call your bank or card company.** Use the number printed on your card, not a number from a message or a search result. If you have no card, use the number on a statement or go to a branch. Say: "I am reporting fraud. Please stop or reverse this payment." Ask them to block the card and watch the account. Tell the bank everything, including if the caller told you what to say to the bank.
+3. **Call your bank or card company.** Use a different phone from the one the scammer called or touched, if you can. Use the number printed on your card, not a number from a message, a voicemail, or a search result. If you have no card, use the number on a statement or go to a branch. Say: "I am reporting fraud. Please stop or reverse this payment." Ask them to block the card and watch the account. Tell the bank everything, including if the caller told you what to say to the bank.
 4. **If you paid another way,** act on that now:
    - Wire or bank transfer: call your bank's fraud line and ask for a recall. Then file a report with the national cybercrime agency the same day (US: [IC3.gov](https://www.ic3.gov/)). Banks and police can sometimes freeze a transfer in the first one to three days. After that the chance drops fast.
    - Gift card: call the gift card company on the number on the back of the card. Keep the card and the receipt.
    - Payment app: report it in the app and to the bank or card linked to it.
    - Cryptocurrency, including a crypto ATM: it usually cannot be reversed. Report it to the exchange or ATM operator and to the cybercrime agency today anyway.
    - Cash or gold handed to a courier, or cash sent by mail: call the police now. If it was mailed, call the shipping company and ask to stop the package.
-5. **Change the password on your main email account.** Use a different device from the one the scammer touched, such as a family member's phone. Then change your bank password. Turn on two-step sign-in if it is off.
+5. **Change the password on your main email account.** Use a different device from the one the scammer touched, such as a family member's phone. Then change your bank password. Turn on two-step sign-in if it is off. While you do this, expect emails and texts that look like part of it: "confirm your reset," "secure your account here." Do not use them. Open each site by typing its address, or use the app you already had.
 
 ## Today
 
@@ -46,7 +46,11 @@ The FTC has a plain-language walkthrough: [What to do if you were scammed](https
 
 ## Watch out for the second scam
 
-After a loss, people often get a call or message from a "recovery agent," "investigator," or "lawyer" who can get the money back for a fee. That is a recovery scam. Real agencies do not charge to recover money and do not ask for remote access.
+After a loss, expect a second wave. **Anyone who contacts you first about getting your money back is part of the scam,** with or without a fee, even if they know your case number, the amount, or the scammer's name. They know because they are often the same people.
+
+That includes callers who say they are your bank's fraud team, the police, the FBI, a lawyer, or a court. Real agencies do not phone to say money was recovered. They do not ask you to verify a bank sign-in, to move the money you have left, or to help catch a criminal by sending money.
+
+Recovery happens only through the bank you called yourself and the reports you filed yourself. If someone calls about your case, take their name, hang up, and call the number on your card.
 
 ## Talk to someone
 

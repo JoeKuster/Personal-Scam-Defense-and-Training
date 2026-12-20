@@ -16,9 +16,13 @@ These pages go deeper than [Tier 0](../tier-0-foundation.md) and [Tier 1](../tie
 
 1. **Stay on a version that still gets security updates,** and let updates install themselves. Check dates at [endoflife.date](https://endoflife.date/).
 2. **Install software only from the official store or the maker's own site.** Never from a link in a message, an advert, or a pop-up.
-3. **Never paste or type a command because a web page, a caller, or a chat told you to.** Not into a Run box, a terminal, or the browser's address bar. See [fake "prove you are human" pages](../scenarios.md#fake-captcha-and-paste-this-command-pages).
-4. **Never install a remote access app unless your trusted helper asked for it, by name, after you contacted them.**
-5. **Use an everyday account that is not an administrator** on computers, and a screen lock on everything.
+3. **Never paste or type a command because a web page, a caller, or a chat told you to.** Not into a Run box, a terminal, Script Editor, a file manager's address bar, or the browser's address bar. See [fake "prove you are human" pages](../scenarios.md#fake-captcha-and-paste-this-command-pages).
+4. **Never install anything, or share your screen, unless you called your trusted helper first,** on the number you already had. A text or an incoming call is never enough.
+5. **Use an everyday account that is not an administrator** on computers (or, on Windows 11, turn on Administrator protection), and a screen lock on everything.
+
+## Do the risky steps with your helper
+
+A few steps can lock you out if done in the wrong order: changing account types, turning on encryption, and setting a SIM PIN. Each guide marks them. Do those with your helper, and write down any password or recovery key on paper first.
 
 ## A note on menu names
 

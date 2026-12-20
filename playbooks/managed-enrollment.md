@@ -54,7 +54,7 @@ Step-by-step setup for one protected user with an Android phone and a Windows la
 
 ## Phase 5: Enrollment day (phone)
 
-1. **Consent.** Go through [what the helper can and cannot see](../docs/microsoft-tenant-example.md#what-the-helper-can-and-cannot-see), explain that the phone will show a notice saying it is managed by an organization, and that they can end the arrangement at any time. Get a clear yes.
+1. **Consent.** Go through [what the helper can and cannot see](../docs/microsoft-tenant-example.md#what-the-helper-can-and-cannot-see), explain that the phone will show a notice saying it is managed by an organization, and that they can end the arrangement at any time. Say plainly: the "organization" on that notice is me and nobody else. There is no IT department, and nobody will ever call from it. Name the tenant so that is obvious, for example with the helper's own name. Get a clear yes.
 2. **Reset.** Factory data reset.
 3. **Enroll.** At the welcome screen, tap the same spot 6 times, scan the QR code, join Wi-Fi, sign in with the background account (the helper types it), and set the PIN together. Register the background account's sign-in method on a device the helper holds (a security key or the helper's own authenticator), not on the protected user's phone, where your enrollment flow allows it. Tell the user that this phone should never ask them to approve a sign-in they did not start.
 4. **Apps.** Wait for required apps, then open Defender, finish onboarding and grant permissions.

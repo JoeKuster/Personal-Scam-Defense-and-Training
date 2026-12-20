@@ -133,10 +133,18 @@ That is an example, not a requirement. The [alternatives](docs/alternatives.md) 
 - **Consent first.** Only manage devices with the owner's clear agreement. Explain what you will see by default, what you could see as an administrator, and what you promise not to look at. They can end it at any time.
 - **Least privilege.** The protected user gets a standard account, approved apps only, and no admin rights they do not need.
 - **Two rules for the protected user.** The contact-first rule: nobody who contacts you first gets a code, a password, a payment, or access to your device. The trusted-helper rule: only your named helper connects to your device, and only after you asked for help.
-- **Three habits behind the rules.** Fall back to the number or address you already had. Use a passphrase that was never written down. Never paste a command a web page gave you.
+- **Three habits behind the rules.** Fall back to the number or address you already had. Use a passphrase that never appears in a message or on a device. Never do what a web page tells you to do outside the page.
 - **Checks on the helper.** The helper never holds bank passwords, and a second trusted person knows the arrangement. See [methodology](docs/methodology.md#checks-on-the-helper).
 - **Prefer prevention over cleanup.** Stopping an app or a link at the door is cheaper than removing adware later.
 - **Never shame a click.** People who fear blame stop reporting. Reports are the best early warning you have.
+
+## What this project will never do
+
+This project has no phone line, no app, no chat assistant, no browser add-on, and no staff. Nobody from this guide will ever call, text, or email you. It never asks for money. There is no official AI advisor for it.
+
+If a copy of this guide lists a number for "the guide" or "the project," that copy is fake. The original lives at `github.com/JoeKuster/Personal-Scam-Defense-and-Training`.
+
+Phone numbers and web addresses here can go out of date, or be altered in a copy. Before you print or rely on one, check it against a second source you already trust, such as your card, a paper bill, or the agency's own site.
 
 ## Disclaimer
 

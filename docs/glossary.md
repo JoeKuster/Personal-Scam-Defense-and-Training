@@ -9,6 +9,7 @@ Plain-language meanings for the words used in this repository. Listed A to Z.
 | AI agent | An AI tool that can take actions for you, such as browsing, clicking, sending, or running commands, not only answer questions. |
 | Allow-list | A list of approved apps. Anything not on the list cannot be installed. The opposite of trying to list everything bad. |
 | Antivirus | Software that looks for and blocks known malicious programs. Windows, Mac, Android, and iPhone all have protection built in. |
+| API key | A long secret code that lets a program use a paid service on your account. Treat it like a password. |
 | Authenticator app | An app that shows a short, changing code or an approval prompt as your second step when signing in. |
 | Background account | In the worked example, an account the helper creates and runs for a protected user so that devices can be managed. The protected user never needs its password. |
 | Backup | A second copy of your photos, contacts, and files, kept somewhere other than the device. |
@@ -16,9 +17,11 @@ Plain-language meanings for the words used in this repository. Listed A to Z.
 | Browser | The app you use to open websites, such as Chrome, Safari, Edge, or Firefox. |
 | Carrier | The company that provides your mobile phone service. |
 | ClickFix | The security industry's name for the fake CAPTCHA trick. See Fake CAPTCHA. |
-| Code word or passphrase | A word or short phrase your family and helper agree on in private and never write down. A caller asking for money, a code, or access must say it. |
+| Clipboard | Where your device holds what you last copied, until you paste it. |
+| Code word or passphrase | A word or short phrase your family and helper agree on in private and never put in a message or on a device. It can only say no: a caller who knows it still gets a call back. A caller asking for money, a code, or access must say it. |
 | Compliance policy | A set of minimum rules for a managed device, such as "has a PIN" or "is updated." The helper is alerted when a device falls below them. |
 | Conditional Access | A Microsoft feature that decides whether a sign-in is allowed based on conditions, such as "only from a healthy, managed device." Other platforms call this context-aware access. |
+| Connector | A link that lets an AI assistant read or act in another account, such as email or files. |
 | Contact-first rule | Nobody who contacts you first gets a code, a password, a payment, or access to your device. |
 | Control | Any setting, tool, or habit that lowers a risk. A screen lock is a control. So is a call-back rule. |
 | Credit freeze | A free lock on your credit file (US) that stops anyone opening new credit in your name. You can lift it whenever you need to. |
@@ -26,11 +29,14 @@ Plain-language meanings for the words used in this repository. Listed A to Z.
 | DMARC, SPF, DKIM | Three settings a business publishes so other mail systems can tell real email from its domain apart from forgeries. |
 | DNS | The internet's phone book. It turns a name like example.com into the address a device connects to. |
 | EDR (endpoint detection and response) | Security software that watches a computer's behavior, not only known bad files, and helps investigate and undo an attack. |
+| Encryption | Scrambling a device's storage so a thief cannot read it without your password or recovery key. BitLocker (Windows) and FileVault (Mac) do this. |
 | End-of-life (EOL) | A device or system the maker no longer updates. New security holes stay open forever. |
 | Endpoint | Any device a person uses: phone, tablet, laptop, desktop. |
+| Extension or add-on | A small program installed in a browser. It can read the pages you open. |
 | Factory reset | Erasing a device back to the state it was in when new. |
 | Fake CAPTCHA | A fake "prove you are human" page that tells you to press keys and paste a command. Doing so installs malicious software. |
 | Filtering DNS | A DNS service that refuses to look up known scam, malware, or ad sites, so they fail to load in any app. |
+| Firewall | Built-in protection that refuses unwanted incoming connections. |
 | Fully managed (Android) | A setup where the whole phone is controlled by a management service. It requires a factory reset to start. |
 | Infostealer | Malware that copies saved passwords, sign-in sessions, and wallet files and sends them to a criminal. |
 | Malware | Any software made to harm you or steal from you. Viruses and ransomware are kinds of malware. |
@@ -46,21 +52,25 @@ Plain-language meanings for the words used in this repository. Listed A to Z.
 | Pop-up | A small window or message that appears on top of what you were doing. Many fake virus warnings are pop-ups. |
 | Port-out or SIM swap | A scam where a criminal convinces your phone carrier to move your number to their SIM, so they receive your calls and text codes. |
 | Private DNS | The Android setting where you enter a filtering DNS provider's name. |
+| Project, skill, custom assistant | Names different AI assistants use for a saved helper with its own instructions and files. The names change often. |
 | Prompt injection | Hidden instructions inside a web page, email, or document that try to steer an AI assistant reading it. |
 | Protected user | In this repository, the person being looked after. No technical skill is expected. |
 | Protection matrix | A table of threats (rows) against protection levels (columns), with a score in each cell. It shows where you are weak and what to add next. |
 | QR code | A square barcode you scan with a phone camera. It opens a link, so treat it like a link from whoever put it there. |
 | Ransomware | Malicious software that locks or scrambles your files and demands payment. |
+| Recovery key | A long code that unlocks an encrypted device if the password is lost. Keep a paper copy away from the device. |
 | Recovery phone and recovery email | The phone number and second email address an account uses to let you back in if you forget the password. |
 | Recovery scam | A second scam where someone offers to get your lost money back for a fee. |
 | Remote access tool | An app that lets someone see or control a device from elsewhere. Useful for a trusted helper, dangerous in a stranger's hands. |
 | Router | The box that provides Wi-Fi at home. |
 | Scenario pack | A small set of mostly free controls for one specific worry, such as an aging parent or a business that pays invoices. Works at any tier. |
+| Second person | Someone other than the helper, named on the printed sheet, whom the protected user calls if the helper ever asks for money or secrets, or if something feels wrong. |
 | Secure web gateway | A business service that checks all web traffic from a device, not only site names. |
 | Security key | A small physical device (USB or tap) used as a very strong second sign-in step. |
 | Security patch | An update that fixes a security hole. |
 | Sextortion | A threat to share a private picture unless the victim pays or sends more. |
 | Sideloading | Installing an app from outside the official app store. A common way junk and malware arrive. |
+| Sign-in session | The "stay signed in" state a browser keeps. A thief who copies it is signed in as you without the password. |
 | Smishing | Phishing by text message. |
 | SOC (security operations center) | A team that monitors security alerts. |
 | Standard user | A computer account that cannot install most software or change system settings without an admin's password. |

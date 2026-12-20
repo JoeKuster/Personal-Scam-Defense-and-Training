@@ -2,6 +2,10 @@
 
 Corrections, price updates, and new playbooks are welcome.
 
+## Changes to phone numbers and links
+
+A changed digit in a helpline is the easiest way to turn this guide into a weapon. Any change to a phone number or web address must cite the official source it was checked against, and is reviewed by a second person before it is merged.
+
 ## Guidelines
 
 - **Cite prices.** Every price needs a source link and the month you checked it. Update [docs/costs.md](docs/costs.md) and any chart that uses the number.

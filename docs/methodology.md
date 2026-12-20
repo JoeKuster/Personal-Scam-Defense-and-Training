@@ -21,9 +21,11 @@ There is almost always something of value:
 - **Your money,** in any amount.
 - **Your identity,** for opening accounts and filing false claims.
 - **Your email and social accounts,** which are trusted by everyone who knows you. A stolen account is used to scam your contacts in your name.
-- **Your device,** which can live rent free in a criminal network: sending spam, hiding their traffic, or attacking others.
+- **Your device,** where a criminal can live rent free: sending spam, hiding their traffic, or attacking others.
 - **Your saved passwords and sign-in sessions,** which are sold in bulk.
 - **Your access to someone else:** your employer, a relative with savings, a business you buy from.
+
+The good news is that automated attacks move on quickly from anyone who is a little harder than average. The next section explains how little that takes.
 
 ## The locksmith's advice
 
@@ -33,7 +35,7 @@ That still holds, and the free steps in [Tier 0](tier-0-foundation.md) and [Tier
 
 Two things have changed since the locksmith's day:
 
-- **AI lets attackers try every door on every street at once.** "Better than the neighbors" now means better than the automated attack, not better than the house next door.
+- **AI lets attackers try every door on every street at once.** So everyone gets tried, including you. The good lock still works: the automated attack moves on when the door does not open.
 - **Many scams do not pick the lock at all.** They ring the bell and talk their way in. Habits, a passphrase, and safeguards at the bank cover that. See the [scenario packs](scenarios.md).
 
 So: no single fix, no perfect safety, and no reason for despair. A handful of layers puts you well ahead, and reviewing them a few times a year keeps you there.
@@ -94,26 +96,42 @@ One person holding the keys to another adult's devices is a position of trust. H
 
 - The helper never holds bank passwords or cards. Receiving alerts is enough.
 - The helper keeps device and recovery details, not the person's own passwords or codes, unless the person asks them to.
-- A second trusted person knows the arrangement and how to reach the helper.
+- A second trusted person knows the arrangement and how to reach the helper. Their name and number are on the [printed sheet](../training/one-page-guide.md), not only in the helper's head.
+- The helper never asks the protected user for money, gift cards, bank passwords, or codes, and never asks them to keep something from the family. If "the helper" does, the user calls the second person.
+- The helper never sends someone else to help, and never asks the user to call a different number.
 - The protected user can end the arrangement at any time. The helper then removes management within a week and hands back every account.
 - Review the arrangement together once a year.
 - At Tier 2, tell the person in advance that the phone will show a notice saying it is managed by an organization.
+
+## The helper's own locks
+
+The helper holds the keys for everyone they protect, which makes the helper the best target. A scammer who takes over the helper's account can reach every protected user.
+
+- Use a separate admin account that reads no email.
+- Protect it with a passkey or security key, not a text code. Keep a printed way back in.
+- Never approve a sign-in you did not start.
+- If you think your own account or phone was taken over, tell every protected user's second person by voice that nothing from you counts until you have met in person. Then remove remote access and reset your sign-ins.
 
 ## The two rules
 
 Every page in this repository leans on two short rules for the protected user:
 
 - **The contact-first rule:** nobody who contacts you first gets a code, a password, a payment, or access to your device.
-- **The trusted-helper rule:** only your named helper connects to your device, and only after you asked for help. Sharing your screen in a chat or video call counts as connecting. Never install a remote access app unless your helper asked for it, by name, on a call you started.
+- **The trusted-helper rule:** only your named helper sees or controls your screen, and only after you called them. Never install anything, share your screen, or read out numbers from an app unless you called your helper first, on the number you already had. A text, an email, or a call that comes to you is never enough, even if it shows your helper's name or sounds like them.
 
-Three habits back them up:
+Connecting means anything that lets another person see your screen or move your pointer, even when nothing is installed: a website that asks for a code, a meeting link, a Share or Give control button, a browser add-on, or a tool already on the device.
 
-- **Fall back to what you already had.** The number on your card, the contact already saved, the old email address. A "new number" or "new email" is confirmed on the old one first.
-- **Use a passphrase** with family and with your helper, shared only in a way that leaves no record. See the [family verification pack](scenarios.md#family-verification-pack).
-- **Never paste a command** because a page, a caller, or a chat told you to. See [fake CAPTCHA pages](scenarios.md#fake-captcha-and-paste-this-command-pages).
+If a problem appears and help arrives by itself a few minutes later, the "help" caused the problem. A flood of emails or sign-in prompts followed by a call offering to fix it is one scam, not two events.
+
+Three habits back them up (the same ones appear in [start here](start-here.md#five-habits-to-agree-on-free)):
+
+- **Fall back to what you already had.** The number on your card, the contact already saved, a paper bill. A "new number" or "new email" is confirmed on the old one first. See [when the call back does not settle it](scenarios.md#when-the-call-back-does-not-settle-it).
+- **Use a passphrase** with family and with your helper. Share it in person, or on an ordinary phone call you started to a number you already had. Never in a text, email, chat, voicemail, or recorded call. The passphrase can only say no. It can never say yes. See the [family verification pack](scenarios.md#family-verification-pack).
+- **Never do what a page tells you to do outside the page.** No pasting commands, opening files, or installing add-ons because a page, a caller, or a chat said to. See [fake CAPTCHA pages](scenarios.md#fake-captcha-and-paste-this-command-pages).
 
 ## What this method does not cover
 
+- Someone who is in the room, or who already knows your family's rules. A passphrase and a call back do nothing there. What helps: low transfer limits, bank alerts that also go to the second person, a trusted contact at the bank, and a rule that no single family member, including the helper, moves the person's money alone.
 - Physical safety, stalking, or abusive situations. If a device may be monitored by someone harmful, contact a local support organization before changing anything.
 - Legal advice about managing another adult's device. Get clear consent and keep it simple.
 - Full incident response for an active compromise. If money has moved, call the bank first, then follow [If you were scammed](if-you-were-scammed.md).

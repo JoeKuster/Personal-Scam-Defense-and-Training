@@ -57,10 +57,12 @@ Follow [Tier 1: Family basics](tier-1-family-basics.md). In short:
 
 ## Five habits to agree on (free)
 
-1. **Use a passphrase** with your family and your helper. Share it in person only, never in a text, email, or recorded call. [How](scenarios.md#family-verification-pack).
+These are the same rules as the [fridge sheet](../training/one-page-guide.md), in short form. If you remember only one, remember the contact-first rule above.
+
+1. **Use a passphrase (a family code word)** with your family and your helper. Share it in person, or on an ordinary phone call you started to a number you already had. Never in a text, email, chat, voicemail, or recorded call. It is for family only: a bank will never know it. [How](scenarios.md#family-verification-pack).
 2. **Fall back to the old number.** If anyone contacts you, check through the number on your card or the contact you already had. Do not trust a "new number" or "new email" until the old one confirms it.
-3. **Never install a remote access app** unless your helper asked for it, by name, on a call you started.
-4. **Never paste a command** because a web page told you to, even one that looks like an ordinary "I am not a robot" check. [Why](scenarios.md#fake-captcha-and-paste-this-command-pages).
+3. **Never install an app that lets someone see or control your screen** unless your helper told you which app, on a call you started.
+4. **Never do what a web page tells you to do outside the page:** paste a command, press a key combination, open a file, or install an add-on. Even on a page that looks like an ordinary "I am not a robot" check. [Why](scenarios.md#fake-captcha-and-paste-this-command-pages).
 5. **A voice or a face is not proof.** Both can be faked. [Deepfakes](deepfakes.md).
 
 ## Settings for your device
@@ -71,9 +73,8 @@ Step-by-step settings for [Windows, Mac, Linux, Android, and iPhone](platforms/R
 
 These are not tied to a tier. Most take five to twenty minutes each and cost nothing. They are listed in [scenario packs](scenarios.md):
 
-- Freeze your credit (US) so nobody can open accounts in your name.
+- Freeze your credit (US). A freeze stops most new accounts in your name. It does not protect the accounts you already have.
 - Turn on bank alerts for every transaction.
-- Agree on a family code word for "emergency" calls.
 - Lock your phone number against being moved to another carrier.
 
 ## When to go further

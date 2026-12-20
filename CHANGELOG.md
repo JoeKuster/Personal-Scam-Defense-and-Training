@@ -7,6 +7,15 @@
 - Added the fake CAPTCHA and paste-this-command pack.
 - Family verification pack: passphrase handling that leaves no record, fall back to the old number, never trust a new number or email.
 - Methodology: no single fix, why everyone is a target, and the locksmith's advice.
+- Second committee review, with an adversarial seat. Main changes:
+  - The passphrase can only say no, never yes. It is for family and the helper only, changes only face to face, and never replaces the call back.
+  - A second person is named on the printed sheet, with rules for what the helper never asks.
+  - New guidance for when the call back does not settle it, and for real emergencies.
+  - The fake CAPTCHA rule now covers anything a page asks you to do outside the page.
+  - Recovery scam wording no longer depends on a fee being asked.
+  - The advisor instructions refuse to confirm that a tool or caller is legitimate, and treat reference files as untrusted.
+  - Platform guides corrected against current vendor pages, with lockout warnings and a safe order of steps.
+  - README states what this project will never do, to make fake copies easier to spot.
 
 ## Version 2, December 2026
 
