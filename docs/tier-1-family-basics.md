@@ -42,7 +42,7 @@
 4. Pick one browser, set it as the default, and remove or disable the others where the platform allows. In its settings, block websites from asking to send notifications. Many fake virus warnings arrive that way.
 5. Turn on spam and scam protection in the messaging app.
 6. On computers, create a separate admin account for the helper and make the everyday account a standard user. Before you change anything, write down the admin account's password and test that it signs in. Without it, nobody can install or fix anything.
-7. Teach the two rules (the contact-first rule and the trusted-helper rule), plus three habits: never search for a support phone number, treat a QR code like a link from a stranger, and never paste a command a web page gave you. Agree on a passphrase in person (see the [family verification pack](scenarios.md#family-verification-pack)). Print the one-page guide, and do training month 1 together.
+7. Teach the two rules (the contact-first rule and the trusted-helper rule), plus the [five habits](start-here.md#five-habits-to-agree-on-free) behind them. Also teach: never search for a support phone number, and treat a QR code like a link from a stranger. Agree on a passphrase in person (see the [family verification pack](scenarios.md#family-verification-pack)). Print the one-page guide, and do training month 1 together.
 
 ## Exit check
 

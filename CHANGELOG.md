@@ -13,6 +13,8 @@
 - Tier 1 now includes router hardening, one unplugged backup copy, and a passkey on the main email account, in its controls, steps, and exit check. Its time and cost are updated to match.
 - All graphics redrawn narrower with larger text so they can be read on a phone. The bar charts and the cost and impact chart are now images in the same style.
 - Page header strips now show a one-line purpose in place of the repeated title.
+- The guide now says "two rules and five habits" everywhere.
+- Issue templates and the code of conduct warn against posting personal details, and state that nobody from this project will contact anyone privately.
 - Added a statement that this is a personal project and does not represent any organization the author works for or is associated with.
 - Added [software I like](docs/software-i-like.md), the author's own toolkit as one example.
 - Added [home network, smart devices, and updates](docs/home-network.md): separate networks, end-of-life devices, update routines, and zero trust links.

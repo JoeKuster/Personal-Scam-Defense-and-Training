@@ -18,4 +18,4 @@ This project exists to help people who are being targeted by criminals. Many rea
 
 ## Reporting
 
-Report a problem by opening an issue, or contact the repository owner through their GitHub profile. Maintainers may edit or remove content and block accounts that break these rules.
+Report a problem by opening an issue, or contact the repository owner through their GitHub profile. Do not put personal details, account numbers, or the story of a loss in a public issue. Nobody from this project will contact you privately to offer help, a call, or money recovery. Anyone who does is a scammer. Maintainers may edit or remove content and block accounts that break these rules.

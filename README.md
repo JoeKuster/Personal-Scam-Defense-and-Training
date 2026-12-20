@@ -200,7 +200,7 @@ That is an example, not a requirement. The [alternatives](docs/alternatives.md) 
 - **Consent first.** Only manage devices with the owner's clear agreement. Explain what you will see by default, what you could see as an administrator, and what you promise not to look at. They can end it at any time.
 - **Least privilege.** The protected user gets a standard account, approved apps only, and no admin rights they do not need.
 - **Two rules for the protected user.** The contact-first rule: nobody who contacts you first gets a code, a password, a payment, or access to your device. The trusted-helper rule: only your named helper connects to your device, and only after you asked for help.
-- **Three habits behind the rules.** Fall back to the number or address you already had. Use a passphrase that never appears in a message or on a device. Never do what a web page tells you to do outside the page.
+- **Five habits behind the rules.** Fall back to the number or address you already had. Use a passphrase that never appears in a message or on a device. Never do what a web page tells you to do outside the page. Never install an app that lets someone see or control your screen unless your helper named it on a call you started. Treat a voice or a face as no proof, because both can be faked.
 - **Checks on the helper.** The helper never holds bank passwords, and a second trusted person knows the arrangement. See [methodology](docs/methodology.md#checks-on-the-helper).
 - **Prefer prevention over cleanup.** Stopping an app or a link at the door is cheaper than removing adware later.
 - **Never shame a click.** People who fear blame stop reporting. Reports are the best early warning you have.

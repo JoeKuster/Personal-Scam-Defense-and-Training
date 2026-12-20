@@ -130,11 +130,13 @@ Connecting means anything that lets another person see your screen or move your 
 
 If a problem appears and help arrives by itself a few minutes later, the "help" caused the problem. A flood of emails or sign-in prompts followed by a call offering to fix it is one scam, not two events.
 
-Three habits back them up (the same ones appear in [start here](start-here.md#five-habits-to-agree-on-free)):
+Five habits back them up (the same ones appear in [start here](start-here.md#five-habits-to-agree-on-free)):
 
 - **Fall back to what you already had.** The number on your card, the contact already saved, a paper bill. A "new number" or "new email" is confirmed on the old one first. See [when the call back does not settle it](scenarios.md#when-the-call-back-does-not-settle-it).
 - **Use a passphrase** with family and with your helper. Share it in person, or on an ordinary phone call you started to a number you already had. Never in a text, email, chat, voicemail, or recorded call. The passphrase can only say no. It can never say yes. See the [family verification pack](scenarios.md#family-verification-pack).
 - **Never do what a page tells you to do outside the page.** No pasting commands, opening files, or installing add-ons because a page, a caller, or a chat said to. See [fake CAPTCHA pages](scenarios.md#fake-captcha-and-paste-this-command-pages).
+- **Never install an app that lets someone see or control your screen** unless your helper told you which app, on a call you started. See the [trusted-helper rule](#the-two-rules).
+- **A voice or a face is not proof.** Both can be faked. See [deepfakes](deepfakes.md).
 
 ## What this method does not cover
 
