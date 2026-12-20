@@ -7,6 +7,7 @@ Plain-language meanings for the words used in this repository. Listed A to Z.
 | Term | What it means |
 | --- | --- |
 | 3-2-1 backup | Three copies, on two kinds of storage, with one somewhere else. See [backups](backups.md). |
+| ACR (automatic content recognition) | A smart TV feature that samples what is on screen to work out what you are watching, for advertising. See [smart TVs and streaming devices](smart-tvs-and-streaming.md). |
 | Admin (administrator) account | A computer account that is allowed to install software and change system settings. Everyday use is safer from a standard account. |
 | Adware | An app whose real job is to show ads, often full-screen and hard to close. Usually arrives disguised as a "cleaner" or "booster." |
 | After-action review | A short meeting after an exercise or incident to list what went well, what to fix, and who fixes it. See [tabletop exercises](tabletop-exercises.md). |
@@ -124,6 +125,7 @@ Plain-language meanings for the words used in this repository. Listed A to Z.
 | VLAN | A way for one router or switch to run several separate networks. See [home network](home-network.md). |
 | VPN | A service that hides your traffic from the network you are on. It does not stop phishing, scam calls, or malware. |
 | Windows Hello | The face, fingerprint, or PIN sign-in on a Windows PC. The PIN works only on that PC. |
+| Winget | The Windows Package Manager, a free Microsoft tool that installs and updates programs from a command. See [home network](home-network.md). |
 | Work profile | An Android setup that manages only a separate work area of the phone and leaves the personal side alone. |
 | WPA2 and WPA3 | The current locks for Wi-Fi. WPA3 is the newest. Older ones (WEP, or "open") are not safe. |
 | WPS | A push-button way to join Wi-Fi that is easy to attack. Safer switched off. |

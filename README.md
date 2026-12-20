@@ -33,6 +33,7 @@ It starts with basics that cost nothing and take 15 minutes. It climbs, one leve
 | Wanting to lock down phones and computers | [Hardening devices, with and without a management tool](docs/device-hardening.md) | [Platform guides](docs/platforms/README.md) |
 | Worried about ransomware or losing photos | [Backups](docs/backups.md) | [Home network](docs/home-network.md) |
 | Setting up smart home devices or a home network | [Home network, smart devices, and updates](docs/home-network.md) | [Physical security](docs/physical-security.md) |
+| Wondering what my TV knows about me | [Smart TVs and streaming devices](docs/smart-tvs-and-streaming.md) | [Home network](docs/home-network.md) |
 | Tired of passwords and codes | [Passkeys and phishing-resistant sign-in](docs/passkeys.md) | [Tier 1](docs/tier-1-family-basics.md) |
 | Wondering whether to pay for credit monitoring | [Credit freezes, and the limits of monitoring](docs/credit-freeze.md) | [Myths and marketing tricks](docs/myths.md) |
 | Traveling abroad | [International travel and border crossings](docs/travel-and-borders.md) | [Phone number pack](docs/scenarios.md#phone-number-pack) |
@@ -157,6 +158,7 @@ That is an example, not a requirement. The [alternatives](docs/alternatives.md) 
 | [docs/passkeys.md](docs/passkeys.md) | Passkeys, security keys, Windows Hello, and passwordless sign-in | Beginner to helper |
 | [docs/backups.md](docs/backups.md) | Backup strategy for ransomware, lost devices, and cloud account problems | Beginner |
 | [docs/home-network.md](docs/home-network.md) | Separate networks for smart devices, end-of-life devices, updates, and zero trust basics | Beginner to helper |
+| [docs/smart-tvs-and-streaming.md](docs/smart-tvs-and-streaming.md) | What TVs and streaming devices collect, a tier list of ways to watch, and why they need their own network | Beginner |
 | [docs/device-hardening.md](docs/device-hardening.md) | Security baselines, hardening by hand, and what device management and Conditional Access add | Beginner to helper |
 | [docs/platforms/](docs/platforms/README.md) | Settings for Windows, macOS, Linux, Android, and iPhone | Beginner |
 | [docs/credit-freeze.md](docs/credit-freeze.md) | How to freeze credit, and what monitoring cannot do | Beginner |

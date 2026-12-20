@@ -58,6 +58,7 @@ Almost every home router has a "guest network" setting. It creates a second Wi-F
 2. Turn on the guest network. Give it its own long password.
 3. Look for a setting called "client isolation," "AP isolation," or "allow guests to see each other." Turn isolation on.
 4. Move every smart device to it: TVs, speakers, cameras, plugs, bulbs, thermostats, robot vacuums, game consoles, and anything you cannot update yourself.
+   Why TVs in particular: see [smart TVs and streaming devices](smart-tvs-and-streaming.md#why-an-untrusted-device-on-your-network-matters).
 5. Keep phones, computers, and tablets on the main network.
 
 That is most of the benefit for almost no effort.
@@ -135,7 +136,52 @@ Most successful attacks on devices use flaws that already had a fix available. U
 
 **For a small business:** updates should be enforced and reported, not left to each person. Device management (such as Microsoft Intune) installs system updates on a schedule. A third-party patching tool covers the other programs. A vulnerability scanner shows what is still missing, ranked by risk. Fix what is exposed to the internet first, then what is being actively exploited, then the rest. See [Tier 3](tier-3-small-business.md).
 
+### Winget for helpers: update most Windows programs with one command
+
+Winget is the Windows Package Manager. It is free, made by Microsoft, and already on Windows 11 and up-to-date Windows 10. It knows thousands of common programs (browsers, PDF readers, video players, chat apps) and can update them all in one go. For a helper who looks after several family PCs, it turns an hour of clicking into two commands.
+
+1. Right-click the Start button and choose **Terminal (Admin)**.
+2. See what is out of date, without changing anything:
+
+   ```text
+   winget upgrade
+   ```
+
+3. Read the list. Then update everything on it:
+
+   ```text
+   winget upgrade --all
+   ```
+
+4. Restart the PC when it finishes.
+
+Useful extras:
+
+| Command | What it does |
+| --- | --- |
+| `winget upgrade --id Mozilla.Firefox` | Updates one program, by the ID shown in the list |
+| `winget upgrade --all --include-unknown` | Also updates programs whose installed version winget cannot read |
+| `winget upgrade --all --accept-package-agreements --accept-source-agreements` | Skips the license prompts, for a round you have done before |
+| `winget pin add --id Some.Program` | Holds one program back, for when a new version breaks something |
+| `winget list` | Shows everything installed, which is a quick inventory |
+| `winget export -o apps.json` | Saves the list of installed programs. `winget import -i apps.json` reinstalls them on a new PC |
+
+What to know before you rely on it:
+
+- **Preview first.** Run `winget upgrade` on its own and read the list before you add `--all`.
+- **It does not cover everything.** Windows itself, drivers, and programs winget does not recognize still update their own way. Keep Windows Update on.
+- **Programs may close** while they update. Save work first, and do not run it in the middle of someone's video call.
+- **Try it on your own PC first,** then on a relative's.
+- **Do it with the person, not behind their back.** Run it while you are visiting, or in a remote session they started with you. See the [trusted-helper rule](methodology.md#the-two-rules).
+- **Type the commands yourself.** Never paste a winget command, or any command, that a web page, pop-up, or caller gave you. See [fake CAPTCHA pages](scenarios.md#fake-captcha-and-paste-this-command-pages).
+
+Prefer buttons to commands? [Patch My PC Home Updater](https://patchmypc.com/product/home-updater/) does a similar job with a window and tick boxes.
+
+Read more: [Microsoft: the winget upgrade command](https://learn.microsoft.com/windows/package-manager/winget/upgrade).
+
 ## Smart home safety basics
+
+TVs and streaming boxes get their own page: [smart TVs and streaming devices](smart-tvs-and-streaming.md), with a ranked list of ways to watch and the settings to turn off.
 
 - **Change the default password** on every device and on the router, and use a unique one for each device's account.
 - **Turn on two-step sign-in** for camera, doorbell, and lock accounts. A stolen camera account shows a thief when you are out.

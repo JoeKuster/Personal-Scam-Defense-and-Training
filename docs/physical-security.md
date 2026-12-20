@@ -8,6 +8,8 @@ The locksmith's advice applies here in its original form: you do not need the be
 
 Not sure what a word means? See the [glossary](glossary.md).
 
+For TVs, streaming boxes, and what they collect, see [smart TVs and streaming devices](smart-tvs-and-streaming.md).
+
 ## The basics (mostly free)
 
 1. **Lock doors and windows,** including when you are home, and the door between the garage and the house.

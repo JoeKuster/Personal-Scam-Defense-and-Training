@@ -58,6 +58,8 @@ How to set it: on Android, Settings > Network and internet > Private DNS, and en
 
 ## Home network and router (free)
 
+Updating many Windows programs at once: see [winget for helpers](home-network.md#winget-for-helpers-update-most-windows-programs-with-one-command). Turning off TV tracking: see [smart TVs and streaming devices](smart-tvs-and-streaming.md#turn-off-the-tracking).
+
 | Step | Notes |
 | --- | --- |
 | Update the router and turn on its automatic updates | The most neglected device in most homes |

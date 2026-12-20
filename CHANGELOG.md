@@ -17,6 +17,8 @@
 - Issue templates and the code of conduct warn against posting personal details, and state that nobody from this project will contact anyone privately.
 - Added [tabletop exercises](docs/tabletop-exercises.md): a six-step framework, a coordinator prompt, ten scenarios each for yourself, family, small business, and enterprise, sample conversations, a plan template, an after-action review, and how to build a practice agent.
 - Added Keeper, AdGuard, and KnowBe4 to [software I like](docs/software-i-like.md).
+- Added [smart TVs and streaming devices](docs/smart-tvs-and-streaming.md): the risks of untrusted devices on a home network, what TVs collect, a tier list of ways to watch, tracking settings, and why these devices need their own network.
+- Added a winget introduction for helpers to the home network page.
 - Added a statement that this is a personal project and does not represent any organization the author works for or is associated with.
 - Added [software I like](docs/software-i-like.md), the author's own toolkit as one example.
 - Added [home network, smart devices, and updates](docs/home-network.md): separate networks, end-of-life devices, update routines, and zero trust links.
