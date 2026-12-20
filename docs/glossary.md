@@ -9,6 +9,7 @@ Plain-language meanings for the words used in this repository. Listed A to Z.
 | 3-2-1 backup | Three copies, on two kinds of storage, with one somewhere else. See [backups](backups.md). |
 | Admin (administrator) account | A computer account that is allowed to install software and change system settings. Everyday use is safer from a standard account. |
 | Adware | An app whose real job is to show ads, often full-screen and hard to close. Usually arrives disguised as a "cleaner" or "booster." |
+| After-action review | A short meeting after an exercise or incident to list what went well, what to fix, and who fixes it. See [tabletop exercises](tabletop-exercises.md). |
 | AI agent | An AI tool that can take actions for you, such as browsing, clicking, sending, or running commands, not only answer questions. |
 | Allow-list | A list of approved apps. Anything not on the list cannot be installed. The opposite of trying to list everything bad. |
 | Antivirus | Software that looks for and blocks known malicious programs. Windows, Mac, Android, and iPhone all have protection built in. |
@@ -58,6 +59,7 @@ Plain-language meanings for the words used in this repository. Listed A to Z.
 | Home lab | Spare or virtual computers set up at home for safe practice. See [learning labs](learning-labs.md). |
 | Immutable storage | Backup storage that cannot be changed or deleted for a set time, even by an administrator. |
 | Infostealer | Malware that copies saved passwords, sign-in sessions, and wallet files and sends them to a criminal. |
+| Inject | A new fact dropped into a practice exercise to make it harder. |
 | IoT (Internet of Things) | Everyday devices that connect to the internet: TVs, cameras, speakers, plugs, thermostats. |
 | IP address | The number that identifies an internet connection or a device on a network. |
 | ISO file | A single file that holds an installer disc, used to install an operating system in a virtual machine. |
@@ -109,6 +111,7 @@ Plain-language meanings for the words used in this repository. Listed A to Z.
 | SOC (security operations center) | A team that monitors security alerts. |
 | Standard user | A computer account that cannot install most software or change system settings without an admin's password. |
 | Sync | Keeps the same files on every device, and copies deletions and damage too. Not a backup. See [backups](backups.md). |
+| Tabletop exercise | A talk-through of a made-up incident, to find gaps in a plan without touching real systems. See [tabletop exercises](tabletop-exercises.md). |
 | Tenant | An organization's private space in a cloud service such as Microsoft 365 or Google Workspace. It holds the organization's accounts, devices, and rules. |
 | Terminal, Run box, PowerShell | Places on a computer where typed commands run. No website needs you to open one. |
 | Tier | A level of protection in this repository, from 0 (free basics) to 4 (enterprise grade). Each tier includes the ones below it. |

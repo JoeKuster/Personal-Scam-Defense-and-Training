@@ -27,6 +27,7 @@ Most items are from US agencies. The warning signs apply everywhere. Phone numbe
 | D | Freeze credit (US), and read what monitoring cannot do. [Credit freezes](../docs/credit-freeze.md) | Free, and blocks a whole type of fraud |
 | E | Read [myths and marketing tricks](../docs/myths.md) and [using AI tools safely](../docs/ai-safety.md) | Fear sells, and AI gets things wrong |
 | F | Skim [what attackers are doing now](../docs/current-tactics.md), then re-score your matrix | Tactics change |
+| G | Run one 20-minute [tabletop exercise](../docs/tabletop-exercises.md) and write down the gaps | Practice beats reading |
 
 ## Keep handy after month 6
 

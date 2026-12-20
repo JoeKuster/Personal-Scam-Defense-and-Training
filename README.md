@@ -45,6 +45,7 @@ It starts with basics that cost nothing and take 15 minutes. It climbs, one leve
 | Using AI tools and want to stay safe | [Using AI tools safely](docs/ai-safety.md) | [Build your own security advisor](prompts/build-your-own-advisor.md) |
 | Learning with an AI assistant | [AI prompts](prompts/README.md) | Paste the [context pack](prompts/context-pack.md) and go |
 | Wanting to practice hands-on | [Learning labs and a home lab](docs/learning-labs.md) | [Getting started in cybersecurity](docs/careers.md) |
+| Wanting to rehearse a bad day before it happens | [Tabletop exercises](docs/tabletop-exercises.md) | [If you were scammed](docs/if-you-were-scammed.md) |
 | Thinking about a security career | [Getting started in cybersecurity](docs/careers.md) | [Public threat reports](docs/threat-reports.md) |
 | Curious what the author actually uses | [Software I like](docs/software-i-like.md) | [Alternatives](docs/alternatives.md) |
 
@@ -190,6 +191,7 @@ That is an example, not a requirement. The [alternatives](docs/alternatives.md) 
 | --- | --- | --- |
 | [prompts/](prompts/README.md) | Copy-and-paste prompts for learning with an AI assistant | Beginner to helper |
 | [docs/learning-labs.md](docs/learning-labs.md) | Free practice accounts, virtual machines, and a staged home lab | Learner |
+| [docs/tabletop-exercises.md](docs/tabletop-exercises.md) | Practice incidents for yourself, family, a small business, and an enterprise, with 40 AI prompts | Beginner to advanced |
 | [docs/careers.md](docs/careers.md) | Blue-team and red-team career paths, training, and a certificate tier list | Career starter |
 | [CHANGELOG.md](CHANGELOG.md) | What changed in each version | Everyone |
 

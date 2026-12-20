@@ -14,6 +14,7 @@ About 30 minutes a week and an hour a month per protected user at Tier 2.
 | Quarterly | Re-score the [protection matrix](../docs/protection-matrix.md#build-your-own-matrix) |
 | Quarterly | Check the router for updates and look over its list of connected devices (see [home network](../docs/home-network.md)) |
 | Twice a year | Restore one file from each backup (see [backups](../docs/backups.md)) |
+| Twice a year | Run one [tabletop exercise](../docs/tabletop-exercises.md) and fix the top three gaps |
 | Yearly | Renew or cancel licenses and services, re-run the device health check, decide whether to move up or down a tier, and review the arrangement with the protected user (see [checks on the helper](../docs/methodology.md#checks-on-the-helper)) |
 
 Back to the [README](../README.md).

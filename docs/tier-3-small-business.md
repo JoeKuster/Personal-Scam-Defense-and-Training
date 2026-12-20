@@ -26,6 +26,7 @@ Use this tier for a business with staff, customer data, invoices, or payments. B
 6. **Backups:** OneDrive known folder move for laptops, plus a separate backup of Microsoft 365 data if the business cannot afford to lose it.
 7. **Training:** the [six-month curriculum](../training/curriculum.md) for everyone, plus a 15-minute session on invoice and payment fraud for anyone who pays bills.
 8. **Read alongside:** [passkeys for a small business](passkeys.md#for-a-small-business), [backups for a small business](backups.md#for-a-small-business), [how Conditional Access decides](device-hardening.md#linking-the-tools-together-conditional-access), [AI rules](ai-safety.md#for-a-small-business), and [physical security](physical-security.md#for-a-small-business).
+9. **Practice:** run a [tabletop exercise](tabletop-exercises.md#level-3-your-small-business-60-to-90-minutes) twice a year, and write up the gaps.
 
 ## Licensing trap
 

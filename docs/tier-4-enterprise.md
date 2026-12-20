@@ -41,6 +41,7 @@ Ask these before spending:
 For one high-risk person, as opposed to a whole organization, start with the free [high-risk person pack](scenarios.md#high-risk-person-pack).
 
 Want to learn these tools before you buy them? See [learning labs](learning-labs.md). To see what attackers do at this level, see [public threat reports](threat-reports.md).
+Rehearse the response before you need it: see [tabletop exercises](tabletop-exercises.md#level-4-enterprise-2-to-4-hours).
 
 ## On another platform
 
