@@ -32,4 +32,6 @@ Menus move between versions and between phone makers. Each step names the settin
 
 No platform is immune. A locked-down iPhone still rings when a scammer calls, and a fully patched PC still opens a fake bank page. Settings are one layer. The [two rules](../methodology.md#the-two-rules) and the [scenario packs](../scenarios.md) are the others.
 
+See also [hardening devices, with and without a management tool](../device-hardening.md), which explains security baselines, configuration drift, and Conditional Access, with a candid note on what running the Microsoft security stack is like.
+
 Back to the [README](../../README.md).

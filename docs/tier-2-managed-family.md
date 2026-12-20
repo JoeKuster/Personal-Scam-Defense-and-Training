@@ -77,4 +77,6 @@ Full steps: [managed enrollment playbook](../playbooks/managed-enrollment.md). B
 
 **Ask your AI assistant:** "Help me plan a respectful conversation with my [relative] about managing their phone. Cover what changes for them, what I can and cannot see, and that it is their choice." More in the [helper prompts](../prompts/helper-prompts.md).
 
-Previous: [Tier 1](tier-1-family-basics.md). Next: [Tier 3](tier-3-small-business.md). Back to the [README](../README.md).
+Previous: [Tier 1](tier-1-family-basics.md). Next: [Tier 3](tier-3-small-business.md). See also [hardening devices, with and without a management tool](device-hardening.md), which explains security baselines, configuration drift, and Conditional Access, with a candid note on what running the Microsoft security stack is like.
+
+Back to the [README](../README.md).

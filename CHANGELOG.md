@@ -10,6 +10,7 @@
 - Added router updates and a free hardening checklist to the home network page and the free tools list.
 - Added [backups](docs/backups.md): 3-2-1, offline copies, cloud account problems, and what to do if ransomware hits.
 - Added [learning labs](docs/learning-labs.md): free practice accounts, virtual machines, Hyper-V basics, and a staged home lab.
+- Added [hardening devices, with and without a management tool](docs/device-hardening.md): security baselines, manual hardening, configuration drift, and Conditional Access.
 - Added a visual style: page banners, charts, and labeled example images of common scams, in the assets folder.
 
 ## Version 2.2, December 2026

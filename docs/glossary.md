@@ -24,7 +24,9 @@ Plain-language meanings for the words used in this repository. Listed A to Z.
 | Clipboard | Where your device holds what you last copied, until you paste it. |
 | Code word or passphrase | A word or short phrase your family and helper agree on in private and never put in a message or on a device. It can only say no: a caller who knows it still gets a call back. A caller asking for money, a code, or access must say it. |
 | Compliance policy | A set of minimum rules for a managed device, such as "has a PIN" or "is updated." The helper is alerted when a device falls below them. |
+| Compliant device | A device that a management tool has checked and found to meet the rules: encrypted, updated, and protected. |
 | Conditional Access | A Microsoft feature that decides whether a sign-in is allowed based on conditions, such as "only from a healthy, managed device." Other platforms call this context-aware access. |
+| Configuration drift | Settings slowly moving away from how they were set, through changes, updates, or fixes that were never undone. |
 | Connector | A link that lets an AI assistant read or act in another account, such as email or files. |
 | Contact-first rule | Nobody who contacts you first gets a code, a password, a payment, or access to your device. |
 | Control | Any setting, tool, or habit that lowers a risk. A screen lock is a control. So is a call-back rule. |
@@ -46,6 +48,7 @@ Plain-language meanings for the words used in this repository. Listed A to Z.
 | Firmware | The built-in software of a device such as a router, camera, or TV. It needs updates like any other software. |
 | Fully managed (Android) | A setup where the whole phone is controlled by a management service. It requires a factory reset to start. |
 | Guest network | A second Wi-Fi name on your router whose devices can reach the internet and cannot reach your main devices. |
+| Hardening | Changing a device's settings so there are fewer ways in. |
 | Hardware security key | A small USB or tap-to-phone device that holds a passkey and cannot be copied. YubiKey is a well-known brand. |
 | Infostealer | Malware that copies saved passwords, sign-in sessions, and wallet files and sends them to a criminal. |
 | IoT (Internet of Things) | Everyday devices that connect to the internet: TVs, cameras, speakers, plugs, thermostats. |
@@ -79,6 +82,7 @@ Plain-language meanings for the words used in this repository. Listed A to Z.
 | Scenario pack | A small set of mostly free controls for one specific worry, such as an aging parent or a business that pays invoices. Works at any tier. |
 | Second person | Someone other than the helper, named on the printed sheet, whom the protected user calls if the helper ever asks for money or secrets, or if something feels wrong. |
 | Secure web gateway | A business service that checks all web traffic from a device, not only site names. |
+| Security baseline | A published list of recommended settings for a device or program. See [hardening devices](device-hardening.md). |
 | Security key | A small physical device (USB or tap) used as a very strong second sign-in step. |
 | Security patch | An update that fixes a security hole. |
 | Sextortion | A threat to share a private picture unless the victim pays or sends more. |

@@ -29,6 +29,7 @@ It starts with basics that cost nothing and take 15 minutes. It climbs, one leve
 | Thinking about a security career | [Getting started in cybersecurity](docs/careers.md) | [Public threat reports](docs/threat-reports.md) |
 | Setting up smart home devices or a home network | [Home network, smart devices, and updates](docs/home-network.md) | [Physical security](docs/physical-security.md) |
 | Wondering whether to pay for credit monitoring | [Credit freezes, and the limits of monitoring](docs/credit-freeze.md) | [Myths and marketing tricks](docs/myths.md) |
+| Wanting to lock down phones and computers | [Hardening devices, with and without a management tool](docs/device-hardening.md) | [Platform guides](docs/platforms/README.md) |
 | Worried about ransomware or losing photos | [Backups](docs/backups.md) | [Home network](docs/home-network.md) |
 | Wanting to practice hands-on | [Learning labs and a home lab](docs/learning-labs.md) | [Getting started in cybersecurity](docs/careers.md) |
 | Curious what the author actually uses | [Software I like](docs/software-i-like.md) | [Alternatives](docs/alternatives.md) |
@@ -133,6 +134,7 @@ That is an example, not a requirement. The [alternatives](docs/alternatives.md) 
 | [docs/home-network.md](docs/home-network.md) | Separate networks for smart devices, end-of-life devices, updates, and zero trust basics | Beginner to helper |
 | [docs/physical-security.md](docs/physical-security.md) | Physical security basics and smart home tools that help | Beginner |
 | [docs/credit-freeze.md](docs/credit-freeze.md) | How to freeze credit, and what monitoring cannot do | Beginner |
+| [docs/device-hardening.md](docs/device-hardening.md) | Security baselines, hardening by hand, and what device management and Conditional Access add | Beginner to helper |
 | [docs/backups.md](docs/backups.md) | Backup strategy for ransomware, lost devices, and cloud account problems | Beginner |
 | [docs/learning-labs.md](docs/learning-labs.md) | Free practice accounts, virtual machines, and a staged home lab | Learner |
 | [docs/software-i-like.md](docs/software-i-like.md) | The author's own toolkit, as one example | Any |

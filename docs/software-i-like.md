@@ -36,6 +36,8 @@ The worked example in this guide uses a Microsoft tenant. See [the Microsoft ten
 | [Microsoft Zero Trust guidance](https://learn.microsoft.com/security/zero-trust/zero-trust-overview) | Free documentation and deployment plans | A clear order of work for identity, devices, network, and data | Free |
 | [Zero Trust Assessment](https://learn.microsoft.com/security/zero-trust/assessment/overview) | A free tool that reads a Microsoft 365 tenant's settings and reports what to fix | A concrete, prioritized list in place of guesswork. It is a community project maintained by Microsoft staff, not a supported product, and it only reads settings | Free |
 
+A candid note on what this stack is like to live with is in [hardening devices](device-hardening.md#a-candid-remark-about-the-microsoft-security-stack).
+
 ## Cloud and patching (for organizations)
 
 | Tool | What it is | Why it is here | Free option |
