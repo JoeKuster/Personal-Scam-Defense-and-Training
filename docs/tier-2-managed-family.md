@@ -14,7 +14,7 @@ Use this tier when Tier 1 is in place and the protected user still ends up with 
 | --- | --- | --- |
 | Identity | A member account for the protected user in the helper's Microsoft Entra tenant | Ties devices to management. Runs as a background account: the helper handles every sign-in |
 | Device management | Microsoft Intune Plan 1 (list $8 per user per month) | Approved-app store, policies, compliance, lock and wipe |
-| Endpoint protection | Microsoft Defender for Endpoint Plan 1 (list about $2.50 to $3.00 per user per month) | Antivirus, web protection on phones, attack surface reduction on Windows. One user license covers up to 5 devices |
+| Endpoint protection | Microsoft Defender for Endpoint Plan 1 (list about $3.00 per user per month) | Antivirus, web protection on phones, attack surface reduction on Windows. One user license covers up to 5 devices |
 | Filtering DNS | Carried over from Tier 1, now locked by policy | Users cannot change it |
 | Remote assist | TeamViewer (free personal-use tier) or self-hosted RustDesk | The helper connects only when the protected user asks |
 
@@ -26,7 +26,7 @@ Any comparable MDM and endpoint product can follow the same pattern. Microsoft i
 2. **Approved apps only.** Fully managed devices show only apps the helper approves in Managed Google Play. The protected user asks, and the helper approves. Sideloading stays blocked.
 3. **Windows: MDM-only enrollment.** The protected user keeps their existing local or Microsoft account and profile. The helper becomes a separate local admin, and the protected user becomes a standard user.
 4. **Background account.** The protected user never needs to know the tenant password. The helper signs in once at enrollment, and apps renew tokens silently after that.
-5. **Skip simple-sign-in methods meant for frontline workers.** QR code sign-in needs an Entra ID P1 or frontline license, works only on shared mobile devices, and is single-factor. SMS sign-in needs the same licenses and is being retired. Neither fits a personal device.
+5. **Skip simple-sign-in methods meant for frontline workers.** QR code sign-in needs an Entra ID P1 or frontline license, works only on shared mobile devices, and is single-factor. SMS sign-in needs the same licenses, and Microsoft retires its SMS and voice sign-in methods starting 1 February 2027. Neither fits a personal device.
 
 ## Licensing traps
 

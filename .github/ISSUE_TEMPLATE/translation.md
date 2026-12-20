@@ -5,7 +5,7 @@ about: "Platform translation of a playbook"
 
 **Playbook:**
 
-**Platform (for example Google Workspace, Apple Business Manager with an MDM):**
+**Platform (for example Google Workspace, Apple Business with an MDM):**
 
 **Steps tested on real devices? (yes or no):**
 

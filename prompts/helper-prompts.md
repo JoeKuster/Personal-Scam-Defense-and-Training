@@ -42,7 +42,7 @@ See [what the helper can and cannot see](../docs/microsoft-tenant-example.md#wha
 ## Translate the worked example to my platform
 
 ```text
-This repository's worked example uses Microsoft Intune and Defender. I use [Google Workspace / Apple Business Manager with (MDM name) / (other tool)].
+This repository's worked example uses Microsoft Intune and Defender. I use [Google Workspace / Apple Business with (MDM name) / (other tool)].
 Here is the playbook section I want to translate: [paste the section].
 For each step, give me the equivalent feature and where to find it in my platform, or tell me plainly if there is no equivalent.
 Mark any step where you are not certain, and give me the name of the official documentation page to check.

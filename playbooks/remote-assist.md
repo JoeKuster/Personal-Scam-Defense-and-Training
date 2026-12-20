@@ -6,7 +6,7 @@ The protected user learns one rule: **only the trusted helper connects, only thr
 
 | | TeamViewer (free) | RustDesk on a small cloud VM | RustDesk on a home lab VM |
 | --- | --- | --- | --- |
-| Cash cost per year | $0 (personal, non-commercial use only) | About $46 to $60 for the VM | $0 |
+| Cash cost per year | $0 (personal, non-commercial use only) | About $48 to $72 for the VM | $0 |
 | Setup effort | Lowest | Low: one VM, a firewall, two services | Medium: DMZ network segment, port forwards, dynamic DNS |
 | Exposes the helper's home network | No | No | Yes, inbound ports |
 | Works during a home internet outage | Yes | Yes | No |

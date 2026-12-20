@@ -68,7 +68,7 @@ Steps 1 to 10 above apply everywhere. Report here:
 | --- | --- |
 | United Kingdom | [Report Fraud](https://www.reportfraud.police.uk/) (formerly Action Fraud). Forward scam texts to 7726 and scam emails to report@phishing.gov.uk |
 | Canada | [Canadian Anti-Fraud Centre](https://antifraudcentre-centreantifraude.ca/) |
-| Australia | [Scamwatch](https://www.scamwatch.gov.au/) and [ReportCyber](https://www.cyber.gov.au/report-and-recover/report) |
+| Australia | [Scamwatch](https://www.scamwatch.gov.au/) and [ReportCyber](https://www.cyber.gov.au/submit-a-report) |
 | New Zealand | [Netsafe](https://netsafe.org.nz/) |
 | European Union | [Europol's list of national reporting sites](https://www.europol.europa.eu/report-a-crime/report-cybercrime-online) |
 | Elsewhere | Your bank first, then your national police or consumer protection agency |

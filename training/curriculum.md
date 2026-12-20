@@ -17,7 +17,7 @@ Most items are from US agencies. The warning signs apply everywhere. Phone numbe
 
 ## Keep handy after month 6
 
-- [CISA Secure Our World](https://www.cisa.gov/secure-our-world): recognize and report phishing, strong passwords, MFA, software updates.
+- [CISA advice for individuals and families](https://www.cisa.gov/audiences/individuals-and-families): recognize and report phishing, strong passwords, MFA, software updates.
 - [National Cybersecurity Alliance online safety basics](https://staysafeonline.org/resources/online-safety-basics): short webinars and guides.
 - FTC consumer alerts: pick one new scam alert a month to share.
 - [FTC: spam text messages](https://consumer.ftc.gov/articles/how-recognize-and-report-spam-text-messages) and forwarding them to 7726.

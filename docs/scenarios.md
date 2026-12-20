@@ -60,7 +60,7 @@ Read more: FTC on [family emergency scams](https://consumer.ftc.gov/articles/sca
 3. **Move important accounts off text-message codes.** Use an authenticator app, a passkey, or a security key for email and banking where offered. Save the backup codes first.
 4. **If your phone suddenly shows "no service"** for no reason, call the carrier from another phone at once.
 
-Read more: [FCC on port-out fraud](https://www.fcc.gov/consumers/guides/port-out-fraud-targets-your-private-accounts).
+Read more: [FCC on port-out fraud](https://www.fcc.gov/consumers/scam-alert/port-out-fraud-targets-your-private-accounts).
 
 ## Simple device pack
 

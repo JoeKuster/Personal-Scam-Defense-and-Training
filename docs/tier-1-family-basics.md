@@ -26,7 +26,7 @@
 ## Notes on filtering DNS (for helpers who want detail)
 
 - **Android:** use Private DNS (DNS-over-TLS) with the provider's hostname. Android's specified-hostname mode fails closed: if the resolver is unreachable, the phone has no DNS at all. A hosted service avoids tying the protected user's internet to the helper's home network.
-- **Self-hosting** (AdGuard Home, Pi-hole) is free in cash but not in practice. Doing it reliably means a small cloud VM (about $46 to $60 a year), a public port, certificates, and patching. For one family, a hosted filter is usually cheaper and more reliable.
+- **Self-hosting** (AdGuard Home, Pi-hole) is free in cash but not in practice. Doing it reliably means a small cloud VM (about $48 to $72 a year), a public port, certificates, and patching. For one family, a hosted filter is usually cheaper and more reliable.
 - **Free tiers** with query caps can stop filtering silently when the cap is hit. Pay for unlimited lookups if the device is used a lot. Busy devices reach the free limit sooner.
 
 ## Steps

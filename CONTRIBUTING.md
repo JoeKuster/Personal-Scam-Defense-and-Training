@@ -19,7 +19,7 @@ Corrections, price updates, and new playbooks are welcome.
 
 ## Good first contributions
 
-- A translation of a playbook to Google Workspace, Apple Business Manager, or another MDM.
+- A translation of a playbook to Google Workspace, Apple Business, or another MDM.
 - Reporting contacts and free services for a country that is not listed yet.
 - A fix for a broken link or an out-of-date menu path.
 

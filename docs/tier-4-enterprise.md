@@ -13,13 +13,14 @@ This tier is rarely worth it for a family. It fits regulated businesses, larger 
 | Identity risk | Microsoft Entra ID P2 | Risk-based Conditional Access, privileged identity management, access reviews |
 | Secure web gateway and private access | Microsoft Entra Internet Access and Private Access (Global Secure Access) | Web filtering and Conditional Access for all internet traffic, zero-trust access to private apps |
 | Premium vulnerability management | Defender Vulnerability Management add-on | Continuous assessment and prioritized remediation |
-| Remote help for managed devices | Intune Suite (Remote Help) | Helper sessions tied to Intune roles and audit logs. On Android it supports dedicated (kiosk) devices only |
+| Remote help for managed devices | Remote Help add-on or Intune Suite | Helper sessions tied to Intune roles and audit logs. On Android it supports only certain devices enrolled as dedicated (kiosk) devices |
 | Managed detection and response | Microsoft Defender Experts or a third-party MDR or SOC | People watching and responding to alerts 24 hours a day |
 
 ## Ways to buy
 
 - **Microsoft 365 E5:** everything in one license.
 - **Business Premium plus add-ons:** the Defender Suite or Purview Suite add-ons for Business Premium (each listed at $10 per user per month in the US).
+- Microsoft also sells an E7 plan above E5. It adds nothing this guide relies on.
 - **E3 plus add-ons:** Microsoft Defender Suite or Microsoft Entra Suite (each listed at $12 per user per month).
 
 ## Notes
@@ -47,7 +48,7 @@ See [alternatives](alternatives.md#the-same-tiers-on-each-ecosystem) for the equ
 - [Attack simulation training](https://learn.microsoft.com/en-us/defender-office-365/attack-simulation-training-get-started)
 - [Microsoft Entra ID Protection](https://learn.microsoft.com/en-us/entra/id-protection/overview-identity-protection)
 - [Global Secure Access](https://learn.microsoft.com/en-us/entra/global-secure-access/overview-what-is-global-secure-access)
-- [Remote Help on Android](https://learn.microsoft.com/en-us/intune/intune-service/fundamentals/remote-help-android)
+- [Remote Help on Android](https://learn.microsoft.com/intune/remote-help/plan#supported-platforms)
 
 **Ask your AI assistant:** "Help me decide whether my business needs an MDR service. Ask me about our size, our data, and who reads alerts today." More in the [small business prompts](../prompts/small-business-prompts.md).
 

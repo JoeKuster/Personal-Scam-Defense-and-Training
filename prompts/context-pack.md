@@ -41,7 +41,7 @@ Tiers (each includes the ones below):
 
 Two kinds of upgrade: up a tier (more control, more cost) or sideways into a free scenario pack. Most households should go sideways first.
 
-The worked example uses Microsoft products (Entra ID, Intune, Defender, Microsoft 365 Business Premium). The same jobs can be done with Google Workspace, Apple Business Manager with a device management service, or independent tools. Choose by job, not brand.
+The worked example uses Microsoft products (Entra ID, Intune, Defender, Microsoft 365 Business Premium). The same jobs can be done with Google Workspace, Apple Business with a device management service, or independent tools. Choose by job, not brand.
 
 Protection matrix: a table of threats (rows) against tiers (columns), each cell scored 0 to 3.
 0 = no real protection. 1 = relies on defaults or on the person noticing. 2 = a technical control blocks most cases. 3 = layered controls, enforced so the person cannot switch them off, with someone alerted.

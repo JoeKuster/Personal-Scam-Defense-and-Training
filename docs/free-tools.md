@@ -14,7 +14,7 @@ Start here. These are built in, and most people have never opened them.
 | Password manager | Google Password Manager | Apple Passwords app | Browser built-in | Apple Passwords app |
 | Find, lock, erase a lost device | [Find Hub](https://www.google.com/android/find) | [Find My](https://support.apple.com/find-my) | Find my device (Settings) | Find My |
 | Backup | Google One backup, Google Photos | iCloud Backup | OneDrive folder backup, File History | Time Machine, iCloud |
-| Scam call and text filtering | Phone and Messages app spam protection | Silence Unknown Callers, message filtering | Not applicable | Not applicable |
+| Scam call and text filtering | Phone and Messages app spam protection | Call screening or Silence Unknown Callers, message filtering | Not applicable | Not applicable |
 | Account security review | [Google Security Checkup](https://myaccount.google.com/security-checkup) | Settings > your name > Sign-In and Security | [Microsoft account security](https://account.microsoft.com/security) | Same as iPhone |
 | Simplified home screen with fewer buttons | Maker-specific "easy mode" | [Assistive Access](https://support.apple.com/guide/assistive-access-iphone/welcome/ios) | Not applicable | Not applicable |
 
@@ -48,7 +48,7 @@ Start here. These are built in, and most people have never opened them.
 | [Quad9](https://www.quad9.net/) | Yes, unlimited | Malware and phishing | Nonprofit. No account, nothing to manage. Does not block ads |
 | [Cloudflare 1.1.1.1 for Families](https://one.one.one.one/family/) | Yes, unlimited | Malware, and optionally adult content | No account needed. Does not block ads |
 | [AdGuard DNS](https://adguard-dns.io/) | Yes (public servers, or a personal plan with a monthly query cap) | Ads, trackers, malware | Public servers need no account |
-| [NextDNS](https://nextdns.io/) | Yes, with a monthly query cap | Malware, phishing, ads, trackers; fully customizable | Used in this repository's worked example. Filtering stops if the free cap is reached |
+| [NextDNS](https://nextdns.io/) | Yes, with a monthly query cap | Malware, phishing, ads, trackers; fully customizable | Used in this repository's worked example. Past the free cap the internet keeps working but nothing is blocked, with no warning on the device |
 | [Control D](https://controld.com/free-dns) | Yes (preset public resolvers) | Malware, ads, and other presets | Custom profiles are paid |
 | [CleanBrowsing](https://cleanbrowsing.org/filters/) | Yes (three free filters) | Malware, adult content | Popular for families with children |
 
@@ -123,7 +123,7 @@ These are designed for children's accounts. For protecting an adult, see [altern
 | [The six-month curriculum](../training/curriculum.md) | This repository, built from free government and nonprofit material |
 | [FTC consumer scam advice](https://consumer.ftc.gov/scams) | US Federal Trade Commission |
 | [Pass It On](https://consumer.ftc.gov/features/pass-it-on) | FTC material written for older adults to share |
-| [CISA Secure Our World](https://www.cisa.gov/secure-our-world) | US Cybersecurity and Infrastructure Security Agency |
+| [CISA advice for individuals and families](https://www.cisa.gov/audiences/individuals-and-families) | US Cybersecurity and Infrastructure Security Agency |
 | [NCSC Cyber Aware](https://www.ncsc.gov.uk/cyberaware/home) | UK National Cyber Security Centre |
 | [Global Cyber Alliance toolkits](https://gcatoolkit.org/) | Free toolkits for individuals and small businesses |
 | [FTC cybersecurity for small business](https://www.ftc.gov/business-guidance/small-businesses/cybersecurity) | Short guides and quizzes for owners and staff |

@@ -20,8 +20,8 @@ Nothing here is sponsored. Features, free plans, and prices change. Follow the l
 
 | Job | Worked example (Microsoft) | Google | Apple | Independent or cross-platform | Free or self-hosted |
 | --- | --- | --- | --- | --- | --- |
-| Accounts and sign-in rules (identity) | Microsoft Entra ID | Google Workspace or Cloud Identity | Managed Apple Accounts in Apple Business Manager | Okta, JumpCloud | Entra security defaults, Cloud Identity Free |
-| Device management (MDM) | Microsoft Intune | Google endpoint management | Apple's built-in device management, or an Apple-focused MDM such as Jamf, Mosyle, or Iru (formerly Kandji) | Hexnode, Scalefusion, NinjaOne, ManageEngine, Miradore | Free plans from Miradore, ManageEngine, and Mosyle for small counts; Headwind MDM (open source, Android) |
+| Accounts and sign-in rules (identity) | Microsoft Entra ID | Google Workspace or Cloud Identity | Managed Apple Accounts in Apple Business (formerly Apple Business Manager) | Okta, JumpCloud | Entra security defaults, Cloud Identity Free |
+| Device management (MDM) | Microsoft Intune | Google endpoint management | Apple's built-in device management, or an Apple-focused MDM such as Jamf, Mosyle, or Iru (formerly Kandji) | Hexnode, Scalefusion, NinjaOne, ManageEngine, Miradore | Apple Business built-in management (free, Apple devices); free plans from Miradore, Mosyle (Apple devices), and ManageEngine for small device counts; Headwind MDM (open source, Android) |
 | Approved apps only | Managed Google Play through Intune; Windows standard user plus app control | Managed Google Play through Workspace | Supervised devices with an app allow-list | Same MDM tools as above | Family controls for children (see below) |
 | Endpoint protection | Defender for Endpoint, Defender for Business | Built-in Play Protect and ChromeOS protections | Built-in XProtect and Gatekeeper | Bitdefender GravityZone, CrowdStrike Falcon Go, ESET, Sophos, SentinelOne, Malwarebytes ThreatDown | Built-in protection on every platform |
 | Web and DNS filtering | NextDNS plus Defender web protection | Chrome Enterprise policies, Safe Browsing | Content filter profiles through MDM | Cloudflare Zero Trust, Cisco Umbrella, DNSFilter, Control D, AdGuard DNS | Quad9, Cloudflare for Families, Pi-hole, AdGuard Home |
@@ -33,7 +33,7 @@ Nothing here is sponsored. Features, free plans, and prices change. Follow the l
 | Training and phishing practice | Attack Simulation Training (Tier 4) | Workspace has no built-in simulator | Not applicable | KnowBe4, Hoxhunt, Proofpoint | [The free curriculum](../training/curriculum.md), GoPhish |
 | Someone watching alerts (MDR) | Microsoft Defender Experts | Not applicable | Not applicable | Huntress, Arctic Wolf, Sophos MDR, Red Canary | Not available free |
 
-Official starting points: [Microsoft Intune](https://learn.microsoft.com/en-us/intune/), [Google endpoint management](https://support.google.com/a/answer/1734200), [Apple Business Manager](https://support.apple.com/guide/apple-business-manager/welcome/web), [Android Enterprise](https://www.android.com/enterprise/).
+Official starting points: [Microsoft Intune](https://learn.microsoft.com/en-us/intune/), [Google endpoint management](https://support.google.com/a/answer/1734200), [Apple Business](https://support.apple.com/guide/business/welcome/web), [Android Enterprise](https://www.android.com/enterprise/).
 
 ## The same tiers on each ecosystem
 
@@ -41,11 +41,11 @@ Tier 0 and Tier 1 are the same everywhere: they use built-in features and the [f
 
 | Tier | Microsoft (worked example) | Google | Apple | Independent mix |
 | --- | --- | --- | --- | --- |
-| 2: Managed family | Intune Plan 1 plus Defender for Endpoint Plan 1. Android fully managed, Windows MDM enrollment | A Google Workspace edition that includes advanced endpoint management. Android fully managed with Managed Google Play; ChromeOS managed with a Chrome Enterprise or Education upgrade | Apple Business Manager with device management. iPhones and iPads supervised, with an app allow-list. Devices not bought through a business channel can be added with Apple Configurator, which erases them | A cross-platform MDM plus a business antivirus plus filtering DNS |
-| 3: Small business | Microsoft 365 Business Premium | Google Workspace Business Plus or higher, with 2-Step Verification enforced, Context-Aware Access where the edition includes it, and an endpoint product for Windows and Mac | Apple devices under MDM, with email and identity from Microsoft 365 or Google Workspace. Apple does not sell a business email security suite | An MDM, an EDR product, an email security service, and an identity provider |
+| 2: Managed family | Intune Plan 1 plus Defender for Endpoint Plan 1. Android fully managed, Windows MDM enrollment | A Google Workspace edition that includes advanced endpoint management. Android fully managed with Managed Google Play; ChromeOS managed with a Chrome Enterprise or Education upgrade | Apple Business with its built-in device management, or another MDM. iPhones and iPads supervised, with an app allow-list. Devices not bought through a business channel can be added with Apple Configurator. This erases the device, and for the first 30 days the person using it can remove it from management | A cross-platform MDM plus a business antivirus plus filtering DNS |
+| 3: Small business | Microsoft 365 Business Premium | Google Workspace Business Plus or higher, with 2-Step Verification enforced and an endpoint product for Windows and Mac. Context-Aware Access (sign-in that depends on device health) needs an Enterprise edition or Cloud Identity Premium. Business editions do not include it | Apple devices under MDM, with email and identity from Microsoft 365 or Google Workspace. Apple does not sell a business email security suite | An MDM, an EDR product, an email security service, and an identity provider |
 | 4: Enterprise grade | Microsoft 365 E5 or add-on suites | Google Workspace Enterprise editions, with Google Security Operations or a third-party MDR | Enterprise MDM plus third-party EDR and MDR | Best-of-breed tools plus an MDR provider |
 
-Edition names and what each includes change often. Confirm on the vendor's comparison page: [Google Workspace editions](https://workspace.google.com/pricing), [Microsoft 365 business plans](https://www.microsoft.com/en-us/microsoft-365/business/compare-all-microsoft-365-business-products), [Apple Business](https://www.apple.com/business/).
+Edition names and what each includes change often. Confirm on the vendor's comparison page: [Google Workspace editions](https://workspace.google.com/pricing), [Microsoft 365 business plans](https://www.microsoft.com/en-us/microsoft-365/business/microsoft-365-plans-and-pricing), [Apple Business](https://www.apple.com/business/).
 
 ## What about family safety apps?
 
@@ -67,14 +67,14 @@ For a child, use the family app. For an adult, try the free no-reset options in 
 
 An iPhone is harder to fill with junk than an Android phone or a Windows PC, because apps can only come from the App Store in most countries. For many iPhone users, Tier 1 plus the scenario packs is enough, and the remaining risk is phone calls, texts, and fake websites rather than apps.
 
-Apple Business Manager is for registered organizations. Most families cannot use it, so the Screen Time method in the [simple device pack](scenarios.md#simple-device-pack) is the practical choice at home.
+Apple Business (formerly Apple Business Manager) is for registered organizations. Most families cannot use it, so the Screen Time method in the [simple device pack](scenarios.md#simple-device-pack) is the practical choice at home.
 
 If you are an organization and need Tier 2 on iPhone:
 
-1. Create an Apple Business Manager account (free; Apple verifies that you are an organization).
-2. Add the devices, either bought through a business channel or added by hand with Apple Configurator (this erases the device).
-3. Connect a device management service and supervise the devices.
-4. Apply an app allow-list, a content filter, and a required passcode.
+1. Create an Apple Business account (free). Apple verifies that you are an organization.
+2. Add the devices, either bought through a business channel or added by hand with Apple Configurator. This erases the device, and for the first 30 days the person using it can remove it from management, so agree on that up front.
+3. Use the built-in device management service (free), or connect another one, and supervise the devices.
+4. Apply an app allow-list, a content filter, and a required passcode. Check that your management service offers an allow-list. Apple's free built-in service covers the basics.
 
 Read Apple's own guide first: [Apple Platform Deployment](https://support.apple.com/guide/deployment/welcome/web).
 

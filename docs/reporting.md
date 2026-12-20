@@ -27,7 +27,7 @@ Never include your passwords or sign-in codes in a report. No real agency needs 
 
 | What you received | How to report it | What happens |
 | --- | --- | --- |
-| Scam text message | Forward it to **7726** (it spells SPAM). Free with most carriers in the US, UK, Canada, Australia, and New Zealand. Then use "Report junk" or "Block and report spam" in your messaging app | Your carrier can block the sender |
+| Scam text message | Forward it to **7726** (it spells SPAM). This works for ordinary texts, not for messages inside chat apps such as WhatsApp. Free with most carriers in the US, UK, Canada, Australia, and New Zealand. Then use "Report junk" or "Block and report spam" in your messaging app | Your carrier can block the sender |
 | Scam phone call | Hang up. Block the number in your phone app. In the US, report it at [ReportFraud.ftc.gov](https://reportfraud.ftc.gov/) | Feeds call-blocking lists |
 | Phishing email | Use the **Report phishing** or **Report junk** button in your email app. You can also forward it to reportphishing@apwg.org, an industry anti-phishing group | Trains the filter and gets the fake site taken down |
 | Fake or dangerous website | Report it to [Google Safe Browsing](https://safebrowsing.google.com/safebrowsing/report_phish/) and [Microsoft](https://www.microsoft.com/en-us/wdsi/support/report-unsafe-site) | Browsers start warning other people |
@@ -64,9 +64,9 @@ You do not have to pick only one. For a loss, the usual set is: bank, ReportFrau
 
 | Country | Report here |
 | --- | --- |
-| United Kingdom | [Report Fraud](https://www.reportfraud.police.uk/) (formerly Action Fraud), or call 0300 123 2040. Forward scam texts to 7726 and scam emails to report@phishing.gov.uk. In Scotland, call Police Scotland on 101 |
+| United Kingdom | [Report Fraud](https://www.reportfraud.police.uk/) (formerly Action Fraud), or call 0300 123 2040 (England, Wales, and Northern Ireland). Forward scam texts to 7726 and scam emails to report@phishing.gov.uk. In Scotland, call Police Scotland on 101 |
 | Canada | [Canadian Anti-Fraud Centre](https://antifraudcentre-centreantifraude.ca/), or call 1-888-495-8501. Forward scam texts to 7726 |
-| Australia | [Scamwatch](https://www.scamwatch.gov.au/) for scams, and [ReportCyber](https://www.cyber.gov.au/report-and-recover/report) for cybercrime |
+| Australia | [Scamwatch](https://www.scamwatch.gov.au/) for scams, and [ReportCyber](https://www.cyber.gov.au/submit-a-report) for cybercrime |
 | New Zealand | [Netsafe](https://netsafe.org.nz/). Forward scam texts to 7726 |
 | Ireland | Your local Garda station, and your bank |
 | European Union | [Europol's list of national reporting sites](https://www.europol.europa.eu/report-a-crime/report-cybercrime-online) |

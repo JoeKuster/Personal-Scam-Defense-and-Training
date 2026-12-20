@@ -71,7 +71,7 @@ A tenant that manages other people's devices is worth attacking. Before enrollin
 
 1. Use a **separate admin account** for administration, with a passkey or security key. Do not do daily email from it.
 2. Keep one **emergency access account** with a long random password stored offline. See [emergency access accounts](https://learn.microsoft.com/en-us/entra/identity/role-based-access-control/security-emergency-access).
-3. Turn on **security defaults**, or Conditional Access if you are licensed for it.
+3. Turn on **security defaults**, or Conditional Access if you are licensed for it. Do not plan on text-message codes for MFA: Microsoft retires its SMS and voice sign-in methods starting February 2027. Register an authenticator app or a passkey.
 4. Give the protected user's account **no admin roles**.
 5. Treat the enrollment QR code and any tokens like passwords.
 6. Write down how a second trusted person would take over if you could not. A tenant with one admin is a single point of failure for the whole family.
@@ -119,7 +119,7 @@ Start with Microsoft's own guided setup: [Microsoft 365 Business Premium securit
 - **A reset is required** to fully manage an Android phone. Back up first, using the [managed enrollment playbook](../playbooks/managed-enrollment.md).
 - **It does not stop a phone call.** A managed phone still rings. The [family verification pack](scenarios.md#family-verification-pack) and training matter at every tier.
 - **Stopping is possible.** See [ending management](../playbooks/managed-enrollment.md#ending-management).
-- **iPhones** can be enrolled in Intune too, but supervising a personal iPhone needs Apple Business Manager, which is for registered organizations. See [alternatives](alternatives.md#iphone-households).
+- **iPhones** can be enrolled in Intune too, but supervising a personal iPhone needs Apple Business (formerly Apple Business Manager), which is for registered organizations. See [alternatives](alternatives.md#iphone-households).
 
 ## Next steps
 
