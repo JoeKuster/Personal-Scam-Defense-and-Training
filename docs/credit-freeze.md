@@ -1,6 +1,6 @@
 # Credit freezes, and the limits of monitoring
 
-![](../assets/headers/docs-credit-freeze.svg)
+![How to freeze your credit for free, and what paid monitoring cannot do.](../assets/headers/docs-credit-freeze.svg)
 
 A credit freeze is one of the few security steps that is free, takes under an hour, and blocks a whole type of fraud. Credit monitoring is the product more often advertised. They are not the same thing, and neither covers as much as people assume.
 

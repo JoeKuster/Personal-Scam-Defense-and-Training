@@ -1,6 +1,6 @@
 # What attackers are doing now
 
-![](../assets/headers/docs-current-tactics.svg)
+![The most common scam tactics as of December 2026, with sources.](../assets/headers/docs-current-tactics.svg)
 
 **Snapshot date: 20 December 2026.** Tactics change every few months. This page is dated on purpose, and it will go stale. The defenses in the right-hand column change far more slowly than the tricks do.
 

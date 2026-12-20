@@ -1,6 +1,6 @@
 # Android
 
-![](../../assets/headers/docs-platforms-android.svg)
+![The Android settings that matter most, in order.](../../assets/headers/docs-platforms-android.svg)
 
 Android lets you install apps from outside the official store and lets apps ask for very powerful permissions. Scammers lean on both. Most Android harm comes from an app the user was talked into installing, or a permission the user was talked into granting.
 

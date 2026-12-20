@@ -1,6 +1,6 @@
 # Methodology
 
-![](../assets/headers/docs-methodology.svg)
+![The principles, the threat model, and how to choose a tier.](../assets/headers/docs-methodology.svg)
 
 This method protects non-technical people with layers that are cheap first and stronger later. It assumes one **trusted helper** (a family member, friend, or IT provider) looks after one or more **protected users**.
 ![Five tiers of protection, from a free foundation to an enterprise program. Most households need only the first two](../assets/diagram-tiers.svg)

@@ -1,6 +1,6 @@
 # Physical security and smart home tools
 
-![](../assets/headers/docs-physical-security.svg)
+![Doors, mail, paper, and smart home tools that help.](../assets/headers/docs-physical-security.svg)
 
 Scams and break-ins overlap more than people expect. A stolen phone, a letter taken from a mailbox, or a stranger at the door can start the same losses as a phishing email. This is a short page of basics, with pointers to smart home tools that help.
 

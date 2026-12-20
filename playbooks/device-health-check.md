@@ -1,6 +1,6 @@
 # Playbook: device health check (go / no-go)
 
-![](../assets/headers/playbooks-device-health-check.svg)
+![Decide whether a device is safe to keep, fix, or replace.](../assets/headers/playbooks-device-health-check.svg)
 
 Run this before spending money on anything else. A device that no longer gets security updates stays exploitable whatever you put on top of it.
 

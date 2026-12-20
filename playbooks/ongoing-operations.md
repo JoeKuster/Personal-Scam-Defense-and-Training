@@ -1,6 +1,6 @@
 # Playbook: ongoing operations
 
-![](../assets/headers/playbooks-ongoing-operations.svg)
+![The weekly, monthly, and quarterly routine.](../assets/headers/playbooks-ongoing-operations.svg)
 
 About 30 minutes a week and an hour a month per protected user at Tier 2.
 

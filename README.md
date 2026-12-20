@@ -93,13 +93,7 @@ Beside the ladder sit the free [scenario packs](docs/scenarios.md): small sets o
 
 The method is built on a **protection matrix**: threats down the side, tiers across the top, and a score from 0 (none) to 3 (strong) in each cell. It shows where you are weak and what the next dollar or hour should buy.
 
-```mermaid
-xychart-beta
-    title "Device threat coverage score by tier (out of 30)"
-    x-axis ["Tier 0", "Tier 1", "Tier 2", "Tier 3", "Tier 4"]
-    y-axis "Coverage score" 0 --> 30
-    bar [9, 16, 22, 27, 30]
-```
+![Bar chart of device threat coverage out of 30: Tier 0 scores 9, Tier 1 scores 16, Tier 2 scores 22, Tier 3 scores 27, Tier 4 scores 30](assets/chart-coverage-by-tier.svg)
 
 This chart covers 10 common device threats. It leaves out the scams that cost people the most money. Those happen in conversation (impersonation calls, romance and investment scams, payment pressure) and are scored in a second table, where free habits and bank safeguards matter more than any product. All scores are judgment calls for planning, not lab measurements.
 

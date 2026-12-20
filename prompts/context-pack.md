@@ -1,6 +1,6 @@
 # Context pack
 
-![](../assets/headers/prompts-context-pack.svg)
+![Paste this first, so the assistant knows the method.](../assets/headers/prompts-context-pack.svg)
 
 Paste everything in the box below as your first message to an AI assistant, or save it as the instructions for a project. It summarizes this repository so the assistant can teach from it. Then use any prompt from the other pages.
 

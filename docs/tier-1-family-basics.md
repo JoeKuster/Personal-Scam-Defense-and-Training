@@ -1,8 +1,8 @@
 # Tier 1: Family basics
 
-![](../assets/headers/docs-tier-1-family-basics.svg)
+![A password manager, filtering, passkeys, a hardened router, and a backup.](../assets/headers/docs-tier-1-family-basics.svg)
 
-**Cost:** $0 to about $60 per year (mostly a password manager and an optional paid DNS filter). **Time:** about 2 hours. **Goal:** block bad links before they load, stop password reuse, and give the protected user one simple rule for every scam call.
+**Cost:** $0 to about $60 per year (mostly a password manager and an optional paid DNS filter), plus one external backup drive (about $60 to $100, one time). **Time:** about 4 hours, spread over a weekend. **Goal:** block bad links before they load, stop password reuse, and give the protected user one simple rule for every scam call.
 
 ## Controls
 
@@ -17,6 +17,9 @@
 | The trusted-helper rule | Defeats remote-access and "tech support" scams | Only the named helper ever connects to the device, and only after the protected user asked for help |
 | Short monthly training | Builds the habit of stopping and asking | The [six-month curriculum](../training/curriculum.md) |
 | Printed one-page guide | Something to look at when panic sets in | [training/one-page-guide.md](../training/one-page-guide.md) |
+| Router updated and hardened | Every device sits behind it | Free. See [home network](home-network.md) |
+| One backup copy kept unplugged | Ransomware cannot reach a drive that is not connected | One external drive. See [backups](backups.md) |
+| Passkeys where offered | A fake website cannot capture one | Free. See [passkeys](passkeys.md) |
 
 ## Filtering DNS, the simplest way
 
@@ -48,6 +51,9 @@
 - [ ] The provider's test page shows the filtering DNS is active on every device.
 - [ ] The protected user is a standard user on every computer.
 - [ ] The one-page guide is printed and the protected user can repeat both rules.
+- [ ] The router is updated, its admin password is changed, and smart devices are on the guest network.
+- [ ] One backup copy is unplugged, and one file was restored as a test.
+- [ ] The main email account has a passkey.
 
 ## Free ways to do every control in this tier
 

@@ -1,6 +1,6 @@
 # Deepfakes and cloned voices
 
-![](../assets/headers/docs-deepfakes.svg)
+![Cloned voices and fake video, and the checks that still work.](../assets/headers/docs-deepfakes.svg)
 
 A deepfake is audio, video, or a picture made by a computer to look or sound like a real person. A few seconds of someone's voice from a video or a voicemail greeting is enough to copy it. Live video can be faked too.
 

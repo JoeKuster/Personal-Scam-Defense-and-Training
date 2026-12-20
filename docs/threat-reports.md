@@ -1,6 +1,6 @@
 # Public threat reports, and how to study them with AI
 
-![](../assets/headers/docs-threat-reports.svg)
+![Public threat reports worth reading, and how to study them with AI.](../assets/headers/docs-threat-reports.svg)
 
 Attackers change tactics every year. The organizations below publish free reports on what they are seeing. You do not need to read them cover to cover. You can give them to an AI assistant and ask questions.
 

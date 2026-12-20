@@ -1,6 +1,6 @@
 # Home network, smart devices, and updates
 
-![](../assets/headers/docs-home-network.svg)
+![Update the router, separate smart devices, and keep everything patched.](../assets/headers/docs-home-network.svg)
 
 Every device on your home network can see, and be seen by, the others. A cheap camera that never gets an update sits next to the laptop you bank on. This page shows how to separate them, how to keep everything updated without it becoming a chore, and what to do with devices that can no longer be updated.
 

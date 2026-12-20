@@ -1,6 +1,6 @@
 # Platform guides
 
-![](../../assets/headers/docs-platforms-readme.svg)
+![Settings for Windows, Mac, Linux, Android, and iPhone.](../../assets/headers/docs-platforms-readme.svg)
 
 Settings that matter for scam defense on each system, in the order worth doing. Everything here is built in and free.
 

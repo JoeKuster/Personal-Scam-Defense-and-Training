@@ -1,6 +1,6 @@
 # Worked example: extending a Microsoft tenant to family or a small business
 
-![](../assets/headers/docs-microsoft-tenant-example.svg)
+![A worked example: one Microsoft tenant protecting a family or a small business.](../assets/headers/docs-microsoft-tenant-example.svg)
 
 This page explains the design behind the Microsoft-based playbooks in this repository. It is one working example of the method, written for a helper who is comfortable in an admin portal. If you are on Apple or Google, read [alternatives](alternatives.md) alongside it.
 

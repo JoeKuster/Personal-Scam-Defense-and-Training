@@ -1,6 +1,6 @@
 # Backups: so ransomware is not the end of the world
 
-![](../assets/headers/docs-backups.svg)
+![Three copies, one unplugged, and a restore you have tested.](../assets/headers/docs-backups.svg)
 
 A good backup turns a disaster into an inconvenience. Ransomware, a stolen phone, a failed drive, a house fire, a mistaken delete, and a locked cloud account all have the same answer: a copy somewhere the problem cannot reach.
 

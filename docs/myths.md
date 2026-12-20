@@ -1,6 +1,6 @@
 # Security myths, and marketing tricks to watch for
 
-![](../assets/headers/docs-myths.svg)
+![What is true, what is marketing, and how to judge a security product.](../assets/headers/docs-myths.svg)
 
 Two things make people less safe than they think. One is old advice that is no longer true. The other is advertising from companies that sell security products. Both lead to money spent in the wrong place and risks left open.
 

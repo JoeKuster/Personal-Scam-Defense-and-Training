@@ -1,6 +1,6 @@
 # Scenario packs
 
-![](../assets/headers/docs-scenarios.svg)
+![Free add-on packs for money, phones, children, travel, and small business.](../assets/headers/docs-scenarios.svg)
 
 The tiers are a ladder. Scenario packs are side steps: small groups of controls aimed at one specific worry. Most are free, and most work at any tier.
 

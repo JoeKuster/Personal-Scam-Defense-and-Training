@@ -1,6 +1,6 @@
 # Helper prompts
 
-![](../assets/headers/prompts-helper-prompts.svg)
+![Prompts for the person helping a relative or friend.](../assets/headers/prompts-helper-prompts.svg)
 
 For the trusted helper. Paste the [context pack](context-pack.md) first. Read the [safety rules](README.md#safety-rules-for-using-ai-with-this-topic), and check anything technical against official documentation before you change a setting on someone else's device.
 

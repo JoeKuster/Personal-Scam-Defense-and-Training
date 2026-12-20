@@ -1,6 +1,6 @@
 # Playbook: managed enrollment (Tier 2)
 
-![](../assets/headers/playbooks-managed-enrollment.svg)
+![Bring a device under management, step by step.](../assets/headers/playbooks-managed-enrollment.svg)
 
 Step-by-step setup for one protected user with an Android phone and a Windows laptop, using Microsoft Intune Plan 1 and Defender for Endpoint Plan 1. Plan about one day of setup, a half-day [dry run](dry-run.md), and about 2 hours in person for enrollment.
 

@@ -1,6 +1,6 @@
 # Costs
 
-![](../assets/headers/docs-costs.svg)
+![Every price in this guide, with a source and an as-of date.](../assets/headers/docs-costs.svg)
 
 All prices are US list prices per user, checked in December 2026. They exclude tax, and your agreement or reseller may differ. Check current pricing before you buy.
 

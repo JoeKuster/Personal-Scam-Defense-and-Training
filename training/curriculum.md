@@ -1,6 +1,6 @@
 # Six-month training curriculum (free)
 
-![](../assets/headers/training-curriculum.svg)
+![Ten minutes a month for six months, plus optional extra sessions.](../assets/headers/training-curriculum.svg)
 
 One short item a month, about 10 to 15 minutes each, from government agencies and nonprofits. Do month 1 together. Afterward, send one link a month and talk about it for five minutes.
 

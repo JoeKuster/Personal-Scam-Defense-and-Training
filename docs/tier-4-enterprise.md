@@ -1,6 +1,6 @@
 # Tier 4: Enterprise grade
 
-![](../assets/headers/docs-tier-4-enterprise.svg)
+![Monitoring, response, and governance for a whole organization.](../assets/headers/docs-tier-4-enterprise.svg)
 
 **Cost:** about $60 per user per month at list price for Microsoft 365 E5 (about $720 per year), or add-on suites on top of Business Premium or E3. **Goal:** full detection and response across devices, identity, email and web, plus realistic phishing simulation and someone watching alerts around the clock.
 

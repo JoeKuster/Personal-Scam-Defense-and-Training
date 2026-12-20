@@ -1,6 +1,6 @@
 # Small business prompts
 
-![](../assets/headers/prompts-small-business-prompts.svg)
+![Prompts for an owner protecting a small team.](../assets/headers/prompts-small-business-prompts.svg)
 
 For owners, office managers, and whoever "does the IT." Paste the [context pack](context-pack.md) first and read the [safety rules](README.md#safety-rules-for-using-ai-with-this-topic). Do not paste customer data, real invoices, or bank details into a chat.
 

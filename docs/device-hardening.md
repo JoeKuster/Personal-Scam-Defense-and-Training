@@ -1,6 +1,6 @@
 # Hardening devices, with and without a management tool
 
-![](../assets/headers/docs-device-hardening.svg)
+![Lock down phones and computers by hand, and what a management tool adds.](../assets/headers/docs-device-hardening.svg)
 
 "Hardening" means changing a device's settings so there are fewer ways in. You can do a great deal of it by hand, for free, on the phones and computers you already own. A management tool does the same job across many devices at once, and keeps checking that the settings stay put.
 

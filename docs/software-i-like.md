@@ -1,6 +1,6 @@
 # Software I like
 
-![](../assets/headers/docs-software-i-like.svg)
+![The tools the author uses and likes, as one example.](../assets/headers/docs-software-i-like.svg)
 
 This is the software and hardware the author of this guide uses regularly. It is one person's toolkit, offered as an example, not as a shopping list.
 

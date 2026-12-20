@@ -1,6 +1,6 @@
 # International travel and border crossings
 
-![](../assets/headers/docs-travel-and-borders.svg)
+![Travel scams, and what to expect when a border officer asks for your phone.](../assets/headers/docs-travel-and-borders.svg)
 
 Travel changes your risks. You are tired, on unfamiliar networks, away from your helper, and carrying everything on one phone. Scammers know the travel calendar. And at a border, an officer may ask to look through your devices.
 

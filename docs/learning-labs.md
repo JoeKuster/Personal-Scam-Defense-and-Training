@@ -1,6 +1,6 @@
 # Learning labs: free accounts, trials, and a home lab
 
-![](../assets/headers/docs-learning-labs.svg)
+![Free practice accounts, virtual machines, and a staged home lab.](../assets/headers/docs-learning-labs.svg)
 
 This page is for people who want to learn security as a skill or a job. To protect a household you do not need it. Go to [Start here](start-here.md).
 

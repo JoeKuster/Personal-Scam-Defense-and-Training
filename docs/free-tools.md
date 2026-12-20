@@ -1,6 +1,6 @@
 # Free tools and services
 
-![](../assets/headers/docs-free-tools.svg)
+![Free tools and services, grouped by the job they do.](../assets/headers/docs-free-tools.svg)
 
 Everything on this page is free at the time of writing (December 2026), or has a free version that is good enough to start with. Free plans change. Check the provider's site before you rely on one.
 

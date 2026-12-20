@@ -1,6 +1,6 @@
 # Build your own security advisor
 
-![](../assets/headers/prompts-build-your-own-advisor.svg)
+![Set up a saved AI assistant with safe instructions built in.](../assets/headers/prompts-build-your-own-advisor.svg)
 
 Most AI assistants let you create a saved, reusable helper with its own instructions and reference files. The names differ: a Project (ChatGPT and Claude), a skill (Gemini), an agent (Microsoft 365 Copilot, for work accounts). These names changed during 2026 and will change again, so follow the vendor's own guide. The idea is the same.
 

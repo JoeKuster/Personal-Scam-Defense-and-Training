@@ -1,6 +1,6 @@
 # Tier 3: Small business
 
-![](../assets/headers/docs-tier-3-small-business.svg)
+![Device management, sign-in rules, and payment checks for a small team.](../assets/headers/docs-tier-3-small-business.svg)
 
 **Cost:** about $22 per user per month at list price for Microsoft 365 Business Premium (about $264 per year paid upfront). **Goal:** everything in Tier 2, plus access that depends on device health, endpoint detection and response, and protection for business email.
 

@@ -1,6 +1,6 @@
 # Playbook: dry run on the helper's own devices
 
-![](../assets/headers/playbooks-dry-run.svg)
+![Practice every step on your own devices first.](../assets/headers/playbooks-dry-run.svg)
 
 Run the whole Tier 2 setup against test devices about a week before the protected user's enrollment day. It needs no extra licenses: test devices enroll under the protected user's account and count toward their device limit (Defender for Endpoint covers up to 5 devices per user).
 

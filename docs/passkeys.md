@@ -1,6 +1,6 @@
 # Passkeys and phishing-resistant sign-in
 
-![](../assets/headers/docs-passkeys.svg)
+![Sign in without a password that a fake site can steal.](../assets/headers/docs-passkeys.svg)
 
 Most account break-ins start with a stolen password or a sign-in code that the owner was tricked into handing over. A passkey removes both. There is nothing to type, nothing to read out, and nothing a fake website can capture.
 

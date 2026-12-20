@@ -1,6 +1,6 @@
 # Interaction diagrams
 
-![](../assets/headers/docs-interaction-diagrams.svg)
+![Step-by-step pictures of how each layer stops a scam.](../assets/headers/docs-interaction-diagrams.svg)
 
 How the layers work together in everyday situations. "Helper" is the trusted helper. "User" is the protected user.
 

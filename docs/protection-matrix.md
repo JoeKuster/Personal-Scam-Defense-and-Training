@@ -1,6 +1,6 @@
 # Protection matrix
 
-![](../assets/headers/docs-protection-matrix.svg)
+![Ten device threats scored against five tiers, and how to build your own.](../assets/headers/docs-protection-matrix.svg)
 
 New here? You do not need this page yet. Go to [Start here](start-here.md). This page is for the helper who is planning what to add next.
 

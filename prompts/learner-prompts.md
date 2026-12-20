@@ -1,6 +1,6 @@
 # Learner prompts
 
-![](../assets/headers/prompts-learner-prompts.svg)
+![Prompts for learning the basics at your own pace.](../assets/headers/prompts-learner-prompts.svg)
 
 For anyone who wants to get better at spotting scams. No technical skill needed. Read the [safety rules](README.md#safety-rules-for-using-ai-with-this-topic) once before you start.
 

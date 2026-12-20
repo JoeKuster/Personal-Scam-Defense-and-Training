@@ -1,6 +1,6 @@
 # Tier 0: Foundation
 
-![](../assets/headers/docs-tier-0-foundation.svg)
+![Free. Updates, screen locks, and the two rules.](../assets/headers/docs-tier-0-foundation.svg)
 
 **Cost:** $0. **Time:** about 1 hour per device. **Goal:** a supported, updated, locked, backed-up device with a working way to recover accounts.
 

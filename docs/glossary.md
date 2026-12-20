@@ -1,6 +1,6 @@
 # Glossary
 
-![](../assets/headers/docs-glossary.svg)
+![Plain meanings for every technical word in this guide.](../assets/headers/docs-glossary.svg)
 
 Plain-language meanings for the words used in this repository. Listed A to Z.
 

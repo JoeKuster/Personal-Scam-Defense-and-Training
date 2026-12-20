@@ -1,6 +1,6 @@
 # Start here
 
-![](../assets/headers/docs-start-here.svg)
+![The first 15 minutes, the first hour, and the first weekend.](../assets/headers/docs-start-here.svg)
 
 New to all of this? Good. This page assumes no technical background. Everything on it is free.
 
@@ -58,6 +58,9 @@ Follow [Tier 1: Family basics](tier-1-family-basics.md). In short:
 4. Keep one browser and remove the rest.
 5. Print the [one-page guide](../training/one-page-guide.md) and put it by the phone.
 6. Do month 1 of the [training plan](../training/curriculum.md) together. It takes ten minutes.
+7. Update the router and change its admin password. See [start with the router](home-network.md#start-with-the-router-30-minutes-free).
+8. Add a passkey to your main email account. See [passkeys](passkeys.md#getting-started-in-20-minutes).
+9. Back up to one external drive, then unplug it. See [backups](backups.md).
 
 ## Five habits to agree on (free)
 

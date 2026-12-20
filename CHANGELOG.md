@@ -10,6 +10,9 @@
 - Graphics restyled to one palette (violet and sky-blue on near-black), with three new diagrams: the five tiers, 3-2-1 backups, and how Conditional Access decides.
 - Added 22 glossary terms, and a glossary pointer on the newer pages.
 - Review notes in this changelog now say plainly that review was AI-assisted, with no independent human audit.
+- Tier 1 now includes router hardening, one unplugged backup copy, and a passkey on the main email account, in its controls, steps, and exit check. Its time and cost are updated to match.
+- All graphics redrawn narrower with larger text so they can be read on a phone. The bar charts and the cost and impact chart are now images in the same style.
+- Page header strips now show a one-line purpose in place of the repeated title.
 - Added a statement that this is a personal project and does not represent any organization the author works for or is associated with.
 - Added [software I like](docs/software-i-like.md), the author's own toolkit as one example.
 - Added [home network, smart devices, and updates](docs/home-network.md): separate networks, end-of-life devices, update routines, and zero trust links.

@@ -1,6 +1,6 @@
 # macOS
 
-![](../../assets/headers/docs-platforms-macos.svg)
+![The Mac settings that matter most, in order.](../../assets/headers/docs-platforms-macos.svg)
 
 Macs have strong built-in protection, and they are targeted anyway. Password-stealing software for Mac is common, and it almost always arrives because the user was talked into bypassing the Mac's own warnings or pasting a command into Terminal.
 

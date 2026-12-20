@@ -1,6 +1,6 @@
 # Alternatives: other platforms and tools
 
-![](../assets/headers/docs-alternatives.svg)
+![The same protection jobs on Google, Apple, independent, and free tools.](../assets/headers/docs-alternatives.svg)
 
 This repository's worked example uses Microsoft products because that is the setup this guide was tested on. The method does not depend on Microsoft. Every job in the [protection matrix](protection-matrix.md) can be done with Google, Apple, or independent tools.
 

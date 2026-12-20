@@ -1,6 +1,6 @@
 # Getting started in cybersecurity
 
-![](../assets/headers/docs-careers.svg)
+![Blue team and red team paths, training worth the time, and a certificate tier list.](../assets/headers/docs-careers.svg)
 
 This page is for people who want to learn security as a skill or a job. To protect a household you do not need it. Go to [Start here](start-here.md).
 
