@@ -1,5 +1,7 @@
 # Playbook: device health check (go / no-go)
 
+![](../assets/headers/playbooks-device-health-check.svg)
+
 Run this before spending money on anything else. A device that no longer gets security updates stays exploitable whatever you put on top of it.
 
 ## Steps
@@ -22,6 +24,7 @@ Run this before spending money on anything else. A device that no longer gets se
 ## Decision
 
 ```mermaid
+%%{init: {'theme':'base','themeVariables':{'primaryColor':'#111a2e','primaryTextColor':'#e6f1ff','primaryBorderColor':'#00e5ff','lineColor':'#ff2bd6','secondaryColor':'#16213a','tertiaryColor':'#0a0e17','edgeLabelBackground':'#111a2e','clusterBkg':'#0a0e17','clusterBorder':'#ff2bd6','titleColor':'#00e5ff','fontFamily':'monospace'}}}%%
 flowchart TD
     A["Device found"] --> B{"Still on the maker's<br/>security update list?"}
     B -- No --> X["No-go: replace or retire"]

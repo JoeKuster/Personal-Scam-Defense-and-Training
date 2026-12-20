@@ -1,5 +1,7 @@
 # How to report a scam
 
+![](../assets/headers/docs-reporting.svg)
+
 Reporting takes a few minutes and it matters. Reports get scam sites and phone numbers shut down, help banks and police connect cases, and sometimes help you get money back. You can report a scam even if you did not lose anything.
 
 > Lost money or gave someone access? Do the urgent steps in [If you were scammed](if-you-were-scammed.md) first. Call your bank before you fill in any form.

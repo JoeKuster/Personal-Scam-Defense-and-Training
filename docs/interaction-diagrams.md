@@ -1,5 +1,7 @@
 # Interaction diagrams
 
+![](../assets/headers/docs-interaction-diagrams.svg)
+
 How the layers work together in everyday situations. "Helper" is the trusted helper. "User" is the protected user.
 
 Product names in these diagrams come from the Microsoft worked example. Other platforms use other names. See [alternatives](alternatives.md#translating-the-worked-example).
@@ -100,6 +102,7 @@ sequenceDiagram
 ## 5. Enrolling a phone in managed mode
 
 ```mermaid
+%%{init: {'theme':'base','themeVariables':{'primaryColor':'#111a2e','primaryTextColor':'#e6f1ff','primaryBorderColor':'#00e5ff','lineColor':'#ff2bd6','secondaryColor':'#16213a','tertiaryColor':'#0a0e17','edgeLabelBackground':'#111a2e','clusterBkg':'#0a0e17','clusterBorder':'#ff2bd6','titleColor':'#00e5ff','fontFamily':'monospace'}}}%%
 flowchart TD
     A["Device health check passes"] --> B["Back up photos, contacts, messages,<br/>passwords and authenticator codes"]
     B --> C["Capture the app inventory<br/>and sort it into the allow-list"]
@@ -119,6 +122,7 @@ flowchart TD
 ## 6. How the layers stack on one device
 
 ```mermaid
+%%{init: {'theme':'base','themeVariables':{'primaryColor':'#111a2e','primaryTextColor':'#e6f1ff','primaryBorderColor':'#00e5ff','lineColor':'#ff2bd6','secondaryColor':'#16213a','tertiaryColor':'#0a0e17','edgeLabelBackground':'#111a2e','clusterBkg':'#0a0e17','clusterBorder':'#ff2bd6','titleColor':'#00e5ff','fontFamily':'monospace'}}}%%
 flowchart TB
     subgraph People["People layer"]
         R1["Trusted-helper rule"]

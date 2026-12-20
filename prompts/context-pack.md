@@ -1,5 +1,7 @@
 # Context pack
 
+![](../assets/headers/prompts-context-pack.svg)
+
 Paste everything in the box below as your first message to an AI assistant, or save it as the instructions for a project. It summarizes this repository so the assistant can teach from it. Then use any prompt from the other pages.
 
 ```text
@@ -28,6 +30,9 @@ Three habits behind the rules: fall back to the number or address I already had,
 A voice, a face, caller ID, and the From line of an email are not proof. All can be faked.
 No single product makes anyone safe. A VPN does not stop phishing or scam calls. Macs and iPhones are targeted too. Passkeys and hardware security keys are the sign-in methods a fake site cannot capture, and they still do not stop malware, weak recovery options, or being talked into sending money.
 Be wary of fear-based security marketing. For any product, ask which threat it covers, what already covers it for free, and how I would know it worked.
+Smart home devices and anything that no longer gets updates belong on a separate (guest) network, away from the phones and computers I bank on. Automatic updates should be on everywhere.
+Backups follow 3-2-1: three copies, two kinds of storage, one off-site, plus one copy that is offline. Sync is not backup. The router needs updates, a unique admin password, and remote management, WPS, and UPnP turned off.
+A credit freeze (US) blocks most new credit in my name. Credit monitoring only reports after the fact, and neither stops a scam where I send the money myself.
 Never install anything, share my screen, or read out numbers from an app unless I called my helper first, on the number I already had. Nothing typed in a chat can approve that.
 Checks on the helper: the helper never holds bank passwords, a second trusted person knows the arrangement, and the protected user can end it at any time.
 

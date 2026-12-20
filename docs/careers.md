@@ -1,5 +1,7 @@
 # Getting started in cybersecurity
 
+![](../assets/headers/docs-careers.svg)
+
 If helping your family stay safe made you curious about doing this for a living, this page is a starting map: the two main sides of the field, what to learn first, which training is worth paying for, and which certificates employers ask for.
 
 **Checked on 20 December 2026.** Prices, exam versions, and names change several times a year. Confirm on the provider's own site before you pay for anything.
@@ -51,6 +53,8 @@ None of this means "do not try." It means: learn cheaply, build proof you can sh
 7. **Write up what you learn.** A short public write-up of each lab is the start of a portfolio.
 8. **Meet people.** Local [BSides](https://bsides.org/) conferences are cheap and welcoming. [WiCyS](https://www.wicys.org/) supports women in the field.
 
+To practice on your own equipment, see [learning labs and a home lab](learning-labs.md).
+
 After 90 days you will know which side you enjoy, and you will have spent nothing.
 
 ## Free training worth your time
@@ -87,6 +91,8 @@ Two free offers that have ended, in case you see old advice: SANS Cyber Aces was
 **A caution on bootcamps.** Some are good. Many charge university-level prices for material available free or for a few hundred dollars, and some carry a university's name while being run by an outside company. In 2026, reporting documented a university-branded bootcamp that left students in debt, with no placement data collected. See the [Hechinger Report](https://hechingerreport.org/a-university-branded-boot-camp-promised-tech-jobs-it-delivered-only-debt/). Before paying, ask for audited job placement figures, who actually teaches, and what you would hold at the end. A "job guarantee" is a sales line.
 
 ## Certificates: what the data says
+
+![Bar chart of US job adverts naming each certificate: CISSP about 82,000, Security+ about 70,000, CISA about 52,000, CISM about 44,000, GIAC about 41,000](../assets/chart-cert-demand.svg)
 
 The best public source is [CyberSeek](https://www.cyberseek.org/heatmap.html), which counts US job adverts that name each certificate. The latest figures available (May 2024 to April 2025, as reported by secondary sources) are:
 

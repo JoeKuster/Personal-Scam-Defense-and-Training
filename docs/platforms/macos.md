@@ -1,5 +1,7 @@
 # macOS
 
+![](../../assets/headers/docs-platforms-macos.svg)
+
 Macs have strong built-in protection, and they are targeted anyway. Password-stealing software for Mac is common, and it almost always arrives because the user was talked into bypassing the Mac's own warnings or pasting a command into Terminal.
 
 Apple supports the current macOS version and, in practice, the two before it with security updates. As of December 2026 that means macOS 27, 26, and 15. Apple does not publish a promise, so check the list. Check your Mac's version under Apple menu > About This Mac, and compare with [Apple security releases](https://support.apple.com/en-us/100100).

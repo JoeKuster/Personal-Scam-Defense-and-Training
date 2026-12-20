@@ -1,5 +1,7 @@
 # Scenario packs
 
+![](../assets/headers/docs-scenarios.svg)
+
 The tiers are a ladder. Scenario packs are side steps: small groups of controls aimed at one specific worry. Most are free, and most work at any tier.
 
 Find the situation that sounds like yours, then add the packs it lists.
@@ -24,7 +26,7 @@ Two are for everyone, whatever the situation: the [family verification pack](#fa
 
 **Covers:** identity theft, new accounts opened in your name, drained accounts, payment pressure. **Cost:** free. **Time:** about one hour.
 
-1. **Freeze your credit at all three bureaus** (US): [Equifax](https://www.equifax.com/personal/credit-report-services/credit-freeze/), [Experian](https://www.experian.com/freeze/center.html), [TransUnion](https://www.transunion.com/credit-freeze). It is free, it does not affect your score, and you can lift it in minutes when you apply for credit. The [FTC explains how](https://consumer.ftc.gov/articles/what-know-about-credit-freezes-fraud-alerts).
+1. **Freeze your credit at all three bureaus** (US): [Equifax](https://www.equifax.com/personal/credit-report-services/credit-freeze/), [Experian](https://www.experian.com/freeze/center.html), [TransUnion](https://www.transunion.com/credit-freeze). It is free, it does not affect your score, and you can lift it in minutes when you apply for credit. The [FTC explains how](https://consumer.ftc.gov/articles/what-know-about-credit-freezes-fraud-alerts). The full guide, including what a freeze and monitoring cannot do, is in [credit freezes](credit-freeze.md).
 2. **Turn on alerts for every transaction.** In the bank's app, look for Alerts or Notifications. If you cannot find it, call the number on your card and ask them to turn it on.
 3. **Lower the daily limits** for transfers, payment apps, and ATM withdrawals to what is normally needed. Call the number on your card and ask: "What are my daily limits for transfers and withdrawals, and can you lower them?"
 4. **Add a trusted contact (US)** to brokerage and retirement accounts. See [FINRA on trusted contacts](https://www.finra.org/investors/insights/trusted-contact). Add only someone you have known in person for years. Never add a person because they asked to be added.
@@ -84,6 +86,8 @@ No police force, court, or government office arrests, questions, or fines anyone
 Read more: FTC on [family emergency scams](https://consumer.ftc.gov/articles/scammers-use-fake-emergencies-steal-your-money) and [impersonation scams](https://consumer.ftc.gov/articles/how-avoid-government-impersonation-scam).
 
 ## Fake CAPTCHA and "paste this command" pages
+
+![Labeled example of a scam: a fake CAPTCHA page telling the visitor to press Windows key and R, then Ctrl and V, then Enter. A real check never leaves the web page](../assets/mock-fake-captcha.svg)
 
 **Covers:** fake "verify you are human" pages, fake error fixes, fake meeting or update downloads, and fake support chats that tell you to do something outside the web page. Security people call this ClickFix. **Cost:** free. **Time:** 5 minutes to learn.
 

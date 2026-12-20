@@ -1,5 +1,7 @@
 # Six-month training curriculum (free)
 
+![](../assets/headers/training-curriculum.svg)
+
 One short item a month, about 10 to 15 minutes each, from government agencies and nonprofits. Do month 1 together. Afterward, send one link a month and talk about it for five minutes.
 
 Celebrate every scam the protected user reports. Never shame a click.

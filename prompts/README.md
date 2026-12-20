@@ -1,5 +1,7 @@
 # AI prompts for learning
 
+![](../assets/headers/prompts-readme.svg)
+
 If you use an AI chat assistant (Claude, ChatGPT, Copilot, Gemini, or another), you can turn this repository into a patient tutor. These prompts are written to be copied and pasted.
 
 ## How to use them

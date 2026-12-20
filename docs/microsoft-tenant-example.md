@@ -1,5 +1,7 @@
 # Worked example: extending a Microsoft tenant to family or a small business
 
+![](../assets/headers/docs-microsoft-tenant-example.svg)
+
 This page explains the design behind the Microsoft-based playbooks in this repository. It is one working example of the method, written for a helper who is comfortable in an admin portal. If you are on Apple or Google, read [alternatives](alternatives.md) alongside it.
 
 You do not need any of this for Tier 0 or Tier 1.
@@ -16,6 +18,7 @@ Nothing stops a tenant from also looking after a few family members. The helper 
 - **One place to see** whether every device is updated and healthy.
 
 ```mermaid
+%%{init: {'theme':'base','themeVariables':{'primaryColor':'#111a2e','primaryTextColor':'#e6f1ff','primaryBorderColor':'#00e5ff','lineColor':'#ff2bd6','secondaryColor':'#16213a','tertiaryColor':'#0a0e17','edgeLabelBackground':'#111a2e','clusterBkg':'#0a0e17','clusterBorder':'#ff2bd6','titleColor':'#00e5ff','fontFamily':'monospace'}}}%%
 flowchart TB
     subgraph Tenant["The helper's Microsoft tenant"]
         ID["Entra ID<br/>accounts and sign-in rules"]

@@ -1,5 +1,7 @@
 # Playbook: remote assist
 
+![](../assets/headers/playbooks-remote-assist.svg)
+
 The protected user learns one rule: **only the trusted helper connects, only through the approved tool, and only after the user asked for help.** They never install anything, share their screen, or read out numbers from an app unless they called the helper first, on the helper's printed number. A text, an email, or an incoming call is never enough, even if it shows the helper's name or voice. See the [family verification pack](../docs/scenarios.md#family-verification-pack).
 
 Prefer a tool where the user taps Accept on a named helper over a tool where the user reads out an ID and password. Reading out numbers is exactly what a cloned voice asks for. If your tool needs it, the numbers are read out only on a call the user started.

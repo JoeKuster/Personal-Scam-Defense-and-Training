@@ -1,5 +1,7 @@
 # Learner prompts
 
+![](../assets/headers/prompts-learner-prompts.svg)
+
 For anyone who wants to get better at spotting scams. No technical skill needed. Read the [safety rules](README.md#safety-rules-for-using-ai-with-this-topic) once before you start.
 
 These prompts work on their own. For answers that match this guide, paste the [context pack](context-pack.md) as your first message.

@@ -1,5 +1,7 @@
 # Protection charts
 
+![](../assets/headers/docs-protection-charts.svg)
+
 All charts use the scores from the [protection matrix](protection-matrix.md) and list prices from [costs.md](costs.md). Scores are judgment calls for planning, not lab measurements. The rows are not equally important, and your own weights matter more than any total.
 
 Product names on this page come from the Microsoft worked example. Other platforms use other names. See [alternatives](alternatives.md#translating-the-worked-example).

@@ -1,5 +1,7 @@
 # Start here
 
+![](../assets/headers/docs-start-here.svg)
+
 New to all of this? Good. This page assumes no technical background. Everything on it is free.
 
 You do not need to read the whole repository. Do the first 15 minutes today, the first hour this week, and the first weekend when you can.
@@ -11,6 +13,8 @@ You do not need to read the whole repository. Do the first 15 minutes today, the
 1. **Scams work on pressure, not stupidity.** Smart, careful people get caught every day. The scammer's main tools are hurry, fear, and secrecy.
 2. **Slow down and check through a second path.** Hang up and call the number on the back of your card. Close the message and open the real app. Ask someone you trust.
 3. **Layers beat willpower.** Nobody spots every scam. A few free settings stop many of them before you ever have to decide. The rules on this page cover the rest.
+
+![Labeled example of a scam: a text claiming to be from a bank, with a deadline and a look-alike link. Never tap a link in a text](../assets/mock-scam-text.svg)
 
 ## Is this really worth doing?
 
@@ -70,6 +74,10 @@ These are the same rules as the [fridge sheet](../training/one-page-guide.md), i
 - [Myths and marketing tricks](myths.md): a VPN does not protect you from everything, Macs do get malware, and the "From" line in an email proves nothing.
 - [What attackers are doing now](current-tactics.md): the most common tactics, dated.
 - [Passkeys](passkeys.md): the sign-in method a fake website cannot steal.
+- [Home network, smart devices, and updates](home-network.md): put smart devices on the guest network, and keep everything updated.
+- [Credit freezes, and the limits of monitoring](credit-freeze.md).
+- [Backups](backups.md): so ransomware, a lost phone, or a locked account is not the end of the world.
+- [Physical security](physical-security.md): the basics, and smart home tools that help.
 - [Travel and border crossings](travel-and-borders.md), if you are going abroad.
 
 ## Settings for your device

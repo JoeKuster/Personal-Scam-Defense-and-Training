@@ -1,5 +1,7 @@
 # Linux
 
+![](../../assets/headers/docs-platforms-linux.svg)
+
 Desktop Linux sees far less scam software than Windows, mostly because fewer people use it. That is luck, not armor. Phishing pages, fake support calls, and payment scams work the same in any browser, and the paste-a-command trick is aimed squarely at people who are used to a terminal.
 
 This page assumes a mainstream desktop distribution such as Ubuntu, Linux Mint, Fedora, or Debian.

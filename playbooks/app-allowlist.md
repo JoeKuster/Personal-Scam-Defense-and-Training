@@ -1,5 +1,7 @@
 # Playbook: app inventory and allow-list
 
+![](../assets/headers/playbooks-app-allowlist.svg)
+
 On a fully managed phone, only approved apps come back after the reset. Inventory first, then sort every app into Sanctioned, Unsanctioned or Review.
 
 ## Inventory

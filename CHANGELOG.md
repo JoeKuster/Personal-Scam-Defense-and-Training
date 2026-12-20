@@ -1,5 +1,17 @@
 # Changelog
 
+## Version 2.3, December 2026
+
+- Added a statement that this is a personal project and does not represent any organization the author works for or is associated with.
+- Added [software I like](docs/software-i-like.md), the author's own toolkit as one example.
+- Added [home network, smart devices, and updates](docs/home-network.md): separate networks, end-of-life devices, update routines, and zero trust links.
+- Added [physical security and smart home tools](docs/physical-security.md).
+- Added [credit freezes, and the limits of monitoring](docs/credit-freeze.md).
+- Added router updates and a free hardening checklist to the home network page and the free tools list.
+- Added [backups](docs/backups.md): 3-2-1, offline copies, cloud account problems, and what to do if ransomware hits.
+- Added [learning labs](docs/learning-labs.md): free practice accounts, virtual machines, Hyper-V basics, and a staged home lab.
+- Added a visual style: page banners, charts, and labeled example images of common scams, in the assets folder.
+
 ## Version 2.2, December 2026
 
 - Added [passkeys and phishing-resistant sign-in](docs/passkeys.md): password managers, hardware keys, Windows Hello, and Mac single sign-on.

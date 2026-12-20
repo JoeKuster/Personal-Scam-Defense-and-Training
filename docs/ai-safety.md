@@ -1,5 +1,7 @@
 # Using AI tools safely
 
+![](../assets/headers/docs-ai-safety.svg)
+
 AI assistants are useful for learning about scams, and this repository has [prompts](../prompts/README.md) for that. They also create new ways to get hurt. This page covers both sides: how to use AI tools without leaking your data or being steered, and how criminals use the same tools against you.
 
 If you only chat with an assistant, read down to "AI gets things wrong" and stop. The sections after that are for helpers, and for people whose AI tools can browse, read email, or take actions.

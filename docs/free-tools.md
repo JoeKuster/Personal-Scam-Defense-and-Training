@@ -1,5 +1,7 @@
 # Free tools and services
 
+![](../assets/headers/docs-free-tools.svg)
+
 Everything on this page is free at the time of writing (December 2026), or has a free version that is good enough to start with. Free plans change. Check the provider's site before you rely on one.
 
 None of these are sponsored. Where several options do the same job, pick one. More tools is not more safety.
@@ -53,6 +55,16 @@ Start here. These are built in, and most people have never opened them.
 | [CleanBrowsing](https://cleanbrowsing.org/filters/) | Yes (three free filters) | Malware, adult content | Popular for families with children |
 
 How to set it: on Android, Settings > Network and internet > Private DNS, and enter the provider's hostname (for Quad9, `dns.quad9.net`). On iPhone, install the provider's profile or app. On a home router, set the DNS addresses once and every device on the Wi-Fi is covered.
+
+## Home network and router (free)
+
+| Step | Notes |
+| --- | --- |
+| Update the router and turn on its automatic updates | The most neglected device in most homes |
+| Change the router's admin password, and turn off remote management, WPS, and UPnP | A free half hour. See [start with the router](home-network.md#start-with-the-router-30-minutes-free) |
+| Put smart devices on the guest network | See [home network, smart devices, and updates](home-network.md) |
+| Check end-of-support dates at [endoflife.date](https://endoflife.date/) | Replace or quarantine what no longer gets fixes |
+| Back up with the tools built in to your devices, plus one drive you unplug | See [backups](backups.md) |
 
 ## Safer browsing
 

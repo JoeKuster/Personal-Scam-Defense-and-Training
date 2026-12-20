@@ -1,9 +1,12 @@
 # Glossary
 
+![](../assets/headers/docs-glossary.svg)
+
 Plain-language meanings for the words used in this repository. Listed A to Z.
 
 | Term | What it means |
 | --- | --- |
+| 3-2-1 backup | Three copies, on two kinds of storage, with one somewhere else. See [backups](backups.md). |
 | Admin (administrator) account | A computer account that is allowed to install software and change system settings. Everyday use is safer from a standard account. |
 | Adware | An app whose real job is to show ads, often full-screen and hard to close. Usually arrives disguised as a "cleaner" or "booster." |
 | AI agent | An AI tool that can take actions for you, such as browsing, clicking, sending, or running commands, not only answer questions. |
@@ -26,11 +29,13 @@ Plain-language meanings for the words used in this repository. Listed A to Z.
 | Contact-first rule | Nobody who contacts you first gets a code, a password, a payment, or access to your device. |
 | Control | Any setting, tool, or habit that lowers a risk. A screen lock is a control. So is a call-back rule. |
 | Credit freeze | A free lock on your credit file (US) that stops anyone opening new credit in your name. You can lift it whenever you need to. |
+| Credit monitoring | A service that tells you after something changes on your credit file. It reports. It does not prevent. See [credit freezes](credit-freeze.md). |
 | Deepfake | Audio, video, or a picture made by a computer to look or sound like a real person. |
 | DMARC, SPF, DKIM | Three settings a business publishes so other mail systems can tell real email from its domain apart from forgeries. |
 | DNS | The internet's phone book. It turns a name like example.com into the address a device connects to. |
 | EDR (endpoint detection and response) | Security software that watches a computer's behavior, not only known bad files, and helps investigate and undo an attack. |
 | Encryption | Scrambling a device's storage so a thief cannot read it without your password or recovery key. BitLocker (Windows) and FileVault (Mac) do this. |
+| End of support (end of life) | The date after which a device or program no longer gets security fixes. |
 | End-of-life (EOL) | A device or system the maker no longer updates. New security holes stay open forever. |
 | Endpoint | Any device a person uses: phone, tablet, laptop, desktop. |
 | Extension or add-on | A small program installed in a browser. It can read the pages you open. |
@@ -38,13 +43,17 @@ Plain-language meanings for the words used in this repository. Listed A to Z.
 | Fake CAPTCHA | A fake "prove you are human" page that tells you to press keys and paste a command. Doing so installs malicious software. |
 | Filtering DNS | A DNS service that refuses to look up known scam, malware, or ad sites, so they fail to load in any app. |
 | Firewall | Built-in protection that refuses unwanted incoming connections. |
+| Firmware | The built-in software of a device such as a router, camera, or TV. It needs updates like any other software. |
 | Fully managed (Android) | A setup where the whole phone is controlled by a management service. It requires a factory reset to start. |
+| Guest network | A second Wi-Fi name on your router whose devices can reach the internet and cannot reach your main devices. |
 | Hardware security key | A small USB or tap-to-phone device that holds a passkey and cannot be copied. YubiKey is a well-known brand. |
 | Infostealer | Malware that copies saved passwords, sign-in sessions, and wallet files and sends them to a criminal. |
+| IoT (Internet of Things) | Everyday devices that connect to the internet: TVs, cameras, speakers, plugs, thermostats. |
 | Malware | Any software made to harm you or steal from you. Viruses and ransomware are kinds of malware. |
 | MDM (mobile device management) | A service that lets a helper or company set rules on devices from a distance: required PIN, approved apps, remote lock, and remote erase. |
 | MDR (managed detection and response) | A paid team that watches your security alerts around the clock and responds for you. |
 | MFA, 2FA, or two-step sign-in (multi-factor or two-factor authentication) | Signing in with two things: something you know (a password) plus something you have (a phone prompt, code, or security key). Also called two-step verification. |
+| Network segmentation | Splitting one network into separate parts so that a problem in one part cannot reach the others. |
 | Operating system (OS) | The main software that runs a device, such as Android, iOS, Windows, or macOS. |
 | Passkey | A newer way to sign in with your fingerprint, face, or device PIN in place of a password. A passkey cannot be typed into a fake site. |
 | Passphrase | See Code word or passphrase. |
@@ -84,10 +93,12 @@ Plain-language meanings for the words used in this repository. Listed A to Z.
 | Trusted helper | The one named person who handles the technical side for a protected user. |
 | Trusted-helper rule | Only your named helper connects to your device, and only after you asked for help. |
 | Two-step sign-in | See MFA. |
+| Virtual machine (VM) | A whole pretend computer running in a window on your real one. Used for safe practice. See [learning labs](learning-labs.md). |
 | Vishing | Phishing by voice call. |
 | VPN | A service that hides your traffic from the network you are on. It does not stop phishing, scam calls, or malware. |
 | Windows Hello | The face, fingerprint, or PIN sign-in on a Windows PC. The PIN works only on that PC. |
 | Work profile | An Android setup that manages only a separate work area of the phone and leaves the personal side alone. |
 | XDR (extended detection and response) | EDR that also covers email, sign-ins, and cloud apps in one place. |
+| Zero trust | A way of designing security that never trusts a device or person because of where they are. Check every time, and give the least access that does the job. See [home network](home-network.md). |
 
 Back to the [README](../README.md).

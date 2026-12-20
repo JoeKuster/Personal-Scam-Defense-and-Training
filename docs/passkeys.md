@@ -1,5 +1,7 @@
 # Passkeys and phishing-resistant sign-in
 
+![](../assets/headers/docs-passkeys.svg)
+
 Most account break-ins start with a stolen password or a sign-in code that the owner was tricked into handing over. A passkey removes both. There is nothing to type, nothing to read out, and nothing a fake website can capture.
 
 This page explains the idea, then shows how to get started with the tools you already have.
@@ -12,6 +14,8 @@ This page explains the idea, then shows how to get started with the tools you al
 - **"Passwordless"** means signing in with no password at all. Some accounts let you remove the password completely once a passkey is set up.
 
 ## Which sign-in methods can be phished?
+
+![Chart ranking sign-in methods from weakest to strongest. Passwords and codes can be phished. Passkeys and hardware keys will not answer a fake site](../assets/chart-sign-in-ladder.svg)
 
 | Method | Can a fake site or a caller capture it? | Verdict |
 | --- | --- | --- |

@@ -1,5 +1,7 @@
 # Tier 2: Managed family
 
+![](../assets/headers/docs-tier-2-managed-family.svg)
+
 **Cost:** about $11 per protected user per month at list price ($132 per year paid upfront, about $139 if an annual term is paid monthly). **Time:** about one day of setup plus a half-day dry run. **Goal:** the protected user can only install approved apps, every device has managed endpoint protection, and the helper can lock, wipe and assist remotely.
 
 **Who this page is for:** a helper who is comfortable with administrator tools, or willing to learn them. If that is not you, stay at Tier 1, add the free [scenario packs](scenarios.md), and consider asking a technical relative or a local IT provider to run this tier for you.

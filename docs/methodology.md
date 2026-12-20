@@ -1,5 +1,7 @@
 # Methodology
 
+![](../assets/headers/docs-methodology.svg)
+
 This method protects non-technical people with layers that are cheap first and stronger later. It assumes one **trusted helper** (a family member, friend, or IT provider) looks after one or more **protected users**.
 
 ## Principles
@@ -67,6 +69,7 @@ Most households should go sideways before they go up.
 ## Choosing a tier
 
 ```mermaid
+%%{init: {'theme':'base','themeVariables':{'primaryColor':'#111a2e','primaryTextColor':'#e6f1ff','primaryBorderColor':'#00e5ff','lineColor':'#ff2bd6','secondaryColor':'#16213a','tertiaryColor':'#0a0e17','edgeLabelBackground':'#111a2e','clusterBkg':'#0a0e17','clusterBorder':'#ff2bd6','titleColor':'#00e5ff','fontFamily':'monospace'}}}%%
 flowchart TD
     A["Start: one protected user"] --> B{"Is every device still<br/>getting security updates?"}
     B -- No --> C["Replace or retire the device<br/>(see device health check)"]

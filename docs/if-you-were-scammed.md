@@ -1,5 +1,7 @@
 # If you were scammed
 
+![](../assets/headers/docs-if-you-were-scammed.svg)
+
 Take a breath. This happens to careful people every day, and acting fast matters more than anything else. Work down this list in order. Skip steps that do not apply.
 
 Steps 1 to 10 work in any country. Phone numbers and reporting sites marked (US) are for the United States. [Jump to other countries](#outside-the-united-states).

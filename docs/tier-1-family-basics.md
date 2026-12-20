@@ -1,5 +1,7 @@
 # Tier 1: Family basics
 
+![](../assets/headers/docs-tier-1-family-basics.svg)
+
 **Cost:** $0 to about $60 per year (mostly a password manager and an optional paid DNS filter). **Time:** about 2 hours. **Goal:** block bad links before they load, stop password reuse, and give the protected user one simple rule for every scam call.
 
 ## Controls
@@ -67,6 +69,14 @@ The full list is in [free tools](free-tools.md).
 - Android Private DNS: [Google's instructions](https://support.google.com/android/answer/9654714#zippy=%2Cprivate-dns).
 - Make a Windows account a standard user: [Microsoft's instructions](https://support.microsoft.com/en-us/windows/manage-user-accounts-in-windows-104dc19f-6430-4b49-6a2b-e4dbd1dcdf32).
 - Block scam calls and texts: [FTC guide](https://consumer.ftc.gov/articles/how-block-unwanted-calls).
+
+## Home network
+
+Update the router, change its admin password, and turn off remote management, WPS, and UPnP. Move smart devices (TVs, speakers, cameras, plugs) to the router's guest network, and turn on automatic updates everywhere. All of it is free. See [home network, smart devices, and updates](home-network.md).
+
+## Backups
+
+Three copies, two kinds of storage, one somewhere else, and one drive you unplug. See [backups](backups.md).
 
 ## Passkeys
 

@@ -1,5 +1,7 @@
 # Android
 
+![](../../assets/headers/docs-platforms-android.svg)
+
 Android lets you install apps from outside the official store and lets apps ask for very powerful permissions. Scammers lean on both. Most Android harm comes from an app the user was talked into installing, or a permission the user was talked into granting.
 
 Menu names differ between phone makers. Paths here are for Google Pixel phones, with Samsung noted where it differs. If a path does not match, search Settings for the setting's name.

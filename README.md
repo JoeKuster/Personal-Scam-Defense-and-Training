@@ -1,5 +1,7 @@
 # Personal Scam Defense and Training
 
+![Personal Scam Defense and Training: slow down, call back, tell someone](assets/banner.svg)
+
 A free, step-by-step guide to protecting yourself and the people you look after (a parent, a relative, a friend, or a small team) from scams, phishing, junk apps, and remote-access fraud.
 
 It starts with basics that cost nothing and take 15 minutes. It climbs, one level at a time, to the same controls that small businesses and large companies use. You stop climbing when you are protected enough.
@@ -7,6 +9,8 @@ It starts with basics that cost nothing and take 15 minutes. It climbs, one leve
 > **Were you just scammed, or is someone connected to your device right now?** Go straight to [If you were scammed](docs/if-you-were-scammed.md).
 
 > Status: version 2, December 2026. Products, menus, and prices change. Every price has an as-of date and a source in [docs/costs.md](docs/costs.md). Check before you buy. This is general guidance, not professional advice.
+
+> This is a personal project. It does not represent any organization the author works for or is associated with. See the [disclaimer](#disclaimer).
 
 ## Pick your path
 
@@ -23,6 +27,11 @@ It starts with basics that cost nothing and take 15 minutes. It climbs, one leve
 | Tired of passwords and codes | [Passkeys and phishing-resistant sign-in](docs/passkeys.md) | [Tier 1](docs/tier-1-family-basics.md) |
 | Wondering what is true and what is marketing | [Myths and marketing tricks](docs/myths.md) | [What attackers are doing now](docs/current-tactics.md) |
 | Thinking about a security career | [Getting started in cybersecurity](docs/careers.md) | [Public threat reports](docs/threat-reports.md) |
+| Setting up smart home devices or a home network | [Home network, smart devices, and updates](docs/home-network.md) | [Physical security](docs/physical-security.md) |
+| Wondering whether to pay for credit monitoring | [Credit freezes, and the limits of monitoring](docs/credit-freeze.md) | [Myths and marketing tricks](docs/myths.md) |
+| Worried about ransomware or losing photos | [Backups](docs/backups.md) | [Home network](docs/home-network.md) |
+| Wanting to practice hands-on | [Learning labs and a home lab](docs/learning-labs.md) | [Getting started in cybersecurity](docs/careers.md) |
+| Curious what the author actually uses | [Software I like](docs/software-i-like.md) | [Alternatives](docs/alternatives.md) |
 | Using AI tools and want to stay safe | [Using AI tools safely](docs/ai-safety.md) | [Build your own security advisor](prompts/build-your-own-advisor.md) |
 | Learning with an AI assistant | [AI prompts](prompts/README.md) | Paste the [context pack](prompts/context-pack.md) and go |
 
@@ -31,6 +40,8 @@ Want to report a scam, even one that did not work? See [How to report a scam](do
 Not sure what a word means? See the [glossary](docs/glossary.md).
 
 If you are new, you can stop reading this page now and open [Start here](docs/start-here.md). Everything below explains how the full method is built.
+
+![The four moves behind almost every scam: pretend to be someone you trust, rush you, get you to do the work, and cash out with a payment that cannot be undone](assets/diagram-four-moves.svg)
 
 ## Three things to know before you start
 
@@ -43,6 +54,7 @@ If you are new, you can stop reading this page now and open [Start here](docs/st
 There are five levels, called tiers. Each tier keeps everything from the tiers below it.
 
 ```mermaid
+%%{init: {'theme':'base','themeVariables':{'primaryColor':'#111a2e','primaryTextColor':'#e6f1ff','primaryBorderColor':'#00e5ff','lineColor':'#ff2bd6','secondaryColor':'#16213a','tertiaryColor':'#0a0e17','edgeLabelBackground':'#111a2e','clusterBkg':'#0a0e17','clusterBorder':'#ff2bd6','titleColor':'#00e5ff','fontFamily':'monospace'}}}%%
 flowchart LR
     T0["Tier 0<br/>Foundation<br/>$0"] --> T1["Tier 1<br/>Family basics<br/>$0 to about $60 per year"]
     T1 --> T2["Tier 2<br/>Managed family<br/>about $132 per user per year"]
@@ -118,6 +130,12 @@ That is an example, not a requirement. The [alternatives](docs/alternatives.md) 
 | [docs/passkeys.md](docs/passkeys.md) | Passkeys, security keys, Windows Hello, and passwordless sign-in | Beginner to helper |
 | [docs/travel-and-borders.md](docs/travel-and-borders.md) | Travel scams and what to expect at border control | Beginner |
 | [docs/careers.md](docs/careers.md) | Blue-team and red-team career paths, training, and a certificate tier list | Career starter |
+| [docs/home-network.md](docs/home-network.md) | Separate networks for smart devices, end-of-life devices, updates, and zero trust basics | Beginner to helper |
+| [docs/physical-security.md](docs/physical-security.md) | Physical security basics and smart home tools that help | Beginner |
+| [docs/credit-freeze.md](docs/credit-freeze.md) | How to freeze credit, and what monitoring cannot do | Beginner |
+| [docs/backups.md](docs/backups.md) | Backup strategy for ransomware, lost devices, and cloud account problems | Beginner |
+| [docs/learning-labs.md](docs/learning-labs.md) | Free practice accounts, virtual machines, and a staged home lab | Learner |
+| [docs/software-i-like.md](docs/software-i-like.md) | The author's own toolkit, as one example | Any |
 | [docs/deepfakes.md](docs/deepfakes.md) | Cloned voices and fake video, and what still works | Beginner |
 | [docs/ai-safety.md](docs/ai-safety.md) | Using AI tools safely, including prompt injection | Beginner to helper |
 | [docs/threat-reports.md](docs/threat-reports.md) | Public threat reports, and how to study them with AI | Helper |
@@ -158,6 +176,8 @@ Phone numbers and web addresses here can go out of date, or be altered in a copy
 ## Disclaimer
 
 This is general guidance, not legal, financial, or professional security advice. No set of controls stops every scam. Product names belong to their owners. Nothing here is sponsored. Test every change on your own devices before you apply it to someone else's.
+
+This is a personal project. It does not represent, and is not endorsed by, any organization the author works for or is associated with. The views and product choices here are the author's own.
 
 ## License
 

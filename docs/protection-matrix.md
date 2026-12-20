@@ -1,5 +1,7 @@
 # Protection matrix
 
+![](../assets/headers/docs-protection-matrix.svg)
+
 New here? You do not need this page yet. Go to [Start here](start-here.md). This page is for the helper who is planning what to add next.
 
 The protection matrix is the core of this method. It is a table with **threats down the side** and **protection levels across the top**. Each cell holds a score from 0 to 3 for how well that level covers that threat. Every tier includes the controls of the tiers below it.

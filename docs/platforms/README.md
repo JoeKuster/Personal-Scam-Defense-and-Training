@@ -1,5 +1,7 @@
 # Platform guides
 
+![](../../assets/headers/docs-platforms-readme.svg)
+
 Settings that matter for scam defense on each system, in the order worth doing. Everything here is built in and free.
 
 | Your device | Guide |

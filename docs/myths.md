@@ -1,5 +1,7 @@
 # Security myths, and marketing tricks to watch for
 
+![](../assets/headers/docs-myths.svg)
+
 Two things make people less safe than they think. One is old advice that is no longer true. The other is advertising from companies that sell security products. Both lead to money spent in the wrong place and risks left open.
 
 There is no one product that makes anyone safe. Treat any advert that says so as a warning sign.
@@ -64,7 +66,7 @@ These are the tactics to recognize, because they borrow from the scammer's playb
 | Fake or inflated scans | A free scan finds "347 issues" and offers to fix them for a fee | Most "issues" are harmless leftovers. Cleaners and optimizers are not needed on modern systems |
 | Big words | "Military-grade encryption." "Bank-level security." "AI-powered protection." | Standard encryption is used by everyone. The phrase tells you nothing |
 | "Dark web" alarms | "Your email was found on the dark web. Upgrade now." | Almost everyone's email has been in a breach. The answer is a unique password and a second step, both free |
-| Selling what is free | Paid credit monitoring or identity protection sold as essential | In the United States, a credit freeze is free and stronger for stopping new accounts. See the [money and identity pack](scenarios.md#money-and-identity-pack) |
+| Selling what is free | Paid credit monitoring or identity protection sold as essential | In the United States, a credit freeze is free and stronger for stopping new accounts. See [credit freezes, and the limits of monitoring](credit-freeze.md) |
 | Automatic renewal at a higher price | A cheap first year, then a renewal at two or three times the price | Turn off auto-renew on the day you buy. Set a calendar reminder |
 | Bundled extras | An installer adds a browser toolbar, a second product, or changes your search engine | Choose the custom install and untick the extras. Better, use built-in tools |
 | Pre-installed trials | A new PC nags you to pay for antivirus that came with it | You can uninstall it. The built-in protection then switches on |
@@ -79,10 +81,15 @@ These are not guesses. The US Federal Trade Commission has acted on them. In 202
 
 ## Criminals pretending to be security companies
 
+![Labeled example of a scam: a fake renewal email for 399 dollars with a refund number to call. The From name can be anything](../assets/mock-fake-renewal-email.svg)
+
 These are outright scams that use security brands. They are among the most common of all.
 
 - **Fake renewal invoices.** An email says your antivirus or "tech protection plan" renewed for several hundred dollars, with a number to call for a refund. The call leads to remote access and a drained account. Delete it. Check any real subscription by signing in yourself.
 - **Fake virus pop-ups** with a phone number. No real warning carries a number to call.
+
+  ![Labeled example of a scam: a red full-screen virus warning with a support number. No real warning has a phone number](../assets/mock-fake-virus-popup.svg)
+
 - **The refund trick.** A caller "refunds too much by mistake" and asks you to send back the difference. No money was ever sent.
 - **Fake "security check" pages** that ask you to paste a command. See [fake CAPTCHA pages](scenarios.md#fake-captcha-and-paste-this-command-pages).
 - **Calls from "your bank's fraud team"** or "the security department" about a problem you had not noticed. Hang up and call the number on your card.

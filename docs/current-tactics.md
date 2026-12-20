@@ -1,5 +1,7 @@
 # What attackers are doing now
 
+![](../assets/headers/docs-current-tactics.svg)
+
 **Snapshot date: 20 December 2026.** Tactics change every few months. This page is dated on purpose, and it will go stale. The defenses in the right-hand column change far more slowly than the tricks do.
 
 Each row is drawn from a public source. Where a row rests on news coverage and not on an agency's or company's own report, it says so.
@@ -12,6 +14,8 @@ Almost every tactic below is one of four moves:
 2. **Create urgency and secrecy** so you cannot stop to check.
 3. **Get you to do the work yourself:** move the money, install the app, paste the command, approve the prompt, read out the code.
 4. **Use a payment that cannot be reversed.**
+
+![The four moves behind almost every scam: pretend, rush, delegate, cash out](../assets/diagram-four-moves.svg)
 
 If you remember the [two rules](methodology.md#the-two-rules), you already have the answer to most of this page.
 
@@ -41,6 +45,8 @@ If you remember the [two rules](methodology.md#the-two-rules), you already have 
 | 20 | Look-alike visa and travel authorization sites | A sponsored result charges many times the official fee for an ESTA or similar, and collects your passport details | Not the government's own address, and a fee far above the official one | Type the official address yourself. See [travel](travel-and-borders.md) | Steady |
 
 Rows 11, 13, 16, 18, and 19 rest partly on news coverage or older data. The others come from the agency or company reports listed below.
+
+![Labeled example of a scam: a text claiming to be from a bank, with a deadline and a look-alike link. Never tap a link in a text](../assets/mock-scam-text.svg)
 
 ## What changed in the second half of 2026
 

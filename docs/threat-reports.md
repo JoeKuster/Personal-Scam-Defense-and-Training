@@ -1,5 +1,7 @@
 # Public threat reports, and how to study them with AI
 
+![](../assets/headers/docs-threat-reports.svg)
+
 Attackers change tactics every year. The organizations below publish free reports on what they are seeing. You do not need to read them cover to cover. You can give them to an AI assistant and ask questions.
 
 **This page is optional. You do not need any of it to be safe.** Most reports are written for security staff. The consumer-focused ones are listed first.
