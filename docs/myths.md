@@ -8,6 +8,8 @@ There is no one product that makes anyone safe. Treat any advert that says so as
 
 Not sure what a word means? See the [glossary](glossary.md).
 
+For VPN claims, "no logs" promises, and what privacy tools really do, see [security versus privacy](security-vs-privacy.md).
+
 ## Busted myths
 
 | Myth | The truth | Do this instead |

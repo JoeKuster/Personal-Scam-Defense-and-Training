@@ -8,6 +8,8 @@ None of this replaces the [two rules](methodology.md#the-two-rules). Most losses
 
 Not sure what a word means? See the [glossary](glossary.md).
 
+For privacy, VPNs, and secure DNS, see [security versus privacy](security-vs-privacy.md).
+
 ## The idea: do not trust a device because of where it is
 
 The old model was a castle wall: anything inside the home network was trusted. The current model is called **zero trust**. In plain words:

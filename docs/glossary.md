@@ -35,6 +35,7 @@ Plain-language meanings for the words used in this repository. Listed A to Z.
 | Control | Any setting, tool, or habit that lowers a risk. A screen lock is a control. So is a call-back rule. |
 | Credit freeze | A free lock on your credit file (US) that stops anyone opening new credit in your name. You can lift it whenever you need to. |
 | Credit monitoring | A service that tells you after something changes on your credit file. It reports. It does not prevent. See [credit freezes](credit-freeze.md). |
+| Data broker | A company that collects and sells personal details about people. See [security versus privacy](security-vs-privacy.md). |
 | Deepfake | Audio, video, or a picture made by a computer to look or sound like a real person. |
 | DMARC, SPF, DKIM | Three settings a business publishes so other mail systems can tell real email from its domain apart from forgeries. |
 | DNS | The internet's phone book. It turns a name like example.com into the address a device connects to. |
@@ -54,6 +55,7 @@ Plain-language meanings for the words used in this repository. Listed A to Z.
 | Fraud alert | A free note on a US credit file asking lenders to check identity before opening credit. Weaker than a freeze. See [credit freezes](credit-freeze.md). |
 | Full-disk encryption | A setting that scrambles everything on a drive so a thief cannot read it without your passcode or key. |
 | Fully managed (Android) | A setup where the whole phone is controlled by a management service. It requires a factory reset to start. |
+| Global Privacy Control | A browser setting that tells websites not to sell or share your data. See [security versus privacy](security-vs-privacy.md). |
 | Guest network | A second Wi-Fi name on your router whose devices can reach the internet and cannot reach your main devices. |
 | Hardening | Changing a device's settings so there are fewer ways in. |
 | Hardware security key | A small USB or tap-to-phone device that holds a passkey and cannot be copied. YubiKey is a well-known brand. |
@@ -100,6 +102,7 @@ Plain-language meanings for the words used in this repository. Listed A to Z.
 | Sandbox | A safe, separate copy of a system for practice, where mistakes do not touch real data. |
 | Scenario pack | A small set of mostly free controls for one specific worry, such as an aging parent or a business that pays invoices. Works at any tier. |
 | Second person | Someone other than the helper, named on the printed sheet, whom the protected user calls if the helper ever asks for money or secrets, or if something feels wrong. |
+| Secure DNS | Encrypted address lookups (DNS over HTTPS or DNS over TLS), so your internet provider cannot read them. See [security versus privacy](security-vs-privacy.md). |
 | Secure web gateway | A business service that checks all web traffic from a device, not only site names. |
 | Security baseline | A published list of recommended settings for a device or program. See [hardening devices](device-hardening.md). |
 | Security key | A small physical device (USB or tap) used as a very strong second sign-in step. |
@@ -116,6 +119,7 @@ Plain-language meanings for the words used in this repository. Listed A to Z.
 | Tenant | An organization's private space in a cloud service such as Microsoft 365 or Google Workspace. It holds the organization's accounts, devices, and rules. |
 | Terminal, Run box, PowerShell | Places on a computer where typed commands run. No website needs you to open one. |
 | Tier | A level of protection in this repository, from 0 (free basics) to 4 (enterprise grade). Each tier includes the ones below it. |
+| Tor | A free browser that hides your location by passing traffic through several volunteer computers. See [security versus privacy](security-vs-privacy.md). |
 | Trusted helper | The one named person who handles the technical side for a protected user. |
 | Trusted-helper rule | Only your named helper connects to your device, and only after you asked for help. |
 | Two-step sign-in | See MFA. |

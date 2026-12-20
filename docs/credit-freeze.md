@@ -8,6 +8,8 @@ This page describes the United States. Other countries have different systems. S
 
 Not sure what a word means? See the [glossary](glossary.md).
 
+For removing your details from data brokers, see [security versus privacy](security-vs-privacy.md#data-brokers-and-removal-services).
+
 ## What a credit freeze is
 
 When someone applies for a loan or a credit card in your name, the lender checks your file at a credit bureau. A freeze tells the bureau to refuse that check. With no check, most lenders will not open the account.

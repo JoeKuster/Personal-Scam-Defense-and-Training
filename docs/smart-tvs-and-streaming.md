@@ -154,6 +154,6 @@ How to do it, from easiest to most thorough:
 - [Northeastern University: Watching the Watchers (2026 study)](https://watchingthewatchers.github.io/watchingthewatchers/)
 - [CISA: secure your home network](https://www.cisa.gov/audiences/high-risk-communities/projectupskill/module5)
 
-See also: [home network, smart devices, and updates](home-network.md), [physical security and smart home tools](physical-security.md), and [myths and marketing tricks](myths.md).
+See also: [home network, smart devices, and updates](home-network.md), [physical security and smart home tools](physical-security.md), [security versus privacy](security-vs-privacy.md), and [myths and marketing tricks](myths.md).
 
 Back to the [README](../README.md).
