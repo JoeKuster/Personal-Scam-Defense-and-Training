@@ -102,7 +102,7 @@ The same tenant pattern is simply the normal way to run a small business on Micr
 - **Conditional Access** enforces the rules: no healthy device, no access to company data.
 - Email gets **Defender for Office 365** and the domain gets SPF, DKIM, and DMARC.
 
-Start with Microsoft's own guided setup: [Microsoft 365 Business Premium security](https://learn.microsoft.com/en-us/microsoft-365/business-premium/m365bp-security-overview).
+Start with Microsoft's own guided setup: [Microsoft 365 Business Premium security](https://learn.microsoft.com/en-us/microsoft-365/business-premium/).
 
 ## Honest limits
 

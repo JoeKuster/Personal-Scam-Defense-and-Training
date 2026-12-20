@@ -1,18 +1,30 @@
 # Personal Scam Defense and Training
 
-A low-cost, tiered method for protecting the people you look after (a parent, a relative, a friend, or a small team) from scams, phishing, adware, and remote-access fraud.
+A free, step-by-step guide to protecting yourself and the people you look after (a parent, a relative, a friend, or a small team) from scams, phishing, junk apps, and remote-access fraud.
 
-It starts with the basics that cost nothing, like making sure a phone is not end-of-life, and climbs step by step to the same controls small businesses and enterprises use.
+It starts with basics that cost nothing and take 15 minutes. It climbs, one level at a time, to the same controls that small businesses and large companies use. You stop climbing when you are protected enough.
 
-> Status: version 1, December 2026. Prices and product details change. Every price here has an as-of date and a source in [docs/costs.md](docs/costs.md). Check current pricing before you buy.
+> **Were you just scammed, or is someone connected to your device right now?** Go straight to [If you were scammed](docs/if-you-were-scammed.md).
 
-## Who this is for
+> Status: version 2, December 2026. Products, menus, and prices change. Every price has an as-of date and a source in [docs/costs.md](docs/costs.md). Check before you buy. This is general guidance, not professional advice.
 
-- **Trusted helpers:** the family member, friend, or part-time IT person who ends up fixing everyone's devices.
-- **Protected users:** people who click links, install apps they don't need, or get pulled into "your computer has a virus" calls. No technical skill is expected from them.
-- **Small businesses:** owners who want real protection without a full-time security team.
+## Pick your path
+
+| I am... | Start with | Then |
+| --- | --- | --- |
+| New to this and want to protect myself | [Start here](docs/start-here.md) (15 minutes, free) | [Free tools](docs/free-tools.md), [Scenario packs](docs/scenarios.md) |
+| Helping a parent, relative, or friend | [Start here](docs/start-here.md), then the [one-page guide](training/one-page-guide.md) | [Scenario packs](docs/scenarios.md), [Tier 2](docs/tier-2-managed-family.md) if problems continue |
+| A parent of children or teens | [Children and teens pack](docs/scenarios.md#children-and-teens-pack) | [Free tools](docs/free-tools.md#family-controls-for-children) |
+| Running a small business | [Tier 3: Small business](docs/tier-3-small-business.md) | [Small business payments pack](docs/scenarios.md#small-business-payments-pack) |
+| The "family IT person" with a Microsoft tenant | [Worked example: Microsoft tenant](docs/microsoft-tenant-example.md) | [Managed enrollment playbook](playbooks/managed-enrollment.md) |
+| On Apple or Google, not Microsoft | [Alternatives](docs/alternatives.md) | The same tiers, different tools |
+| Learning with an AI assistant | [AI prompts](prompts/README.md) | Paste the [context pack](prompts/context-pack.md) and go |
+
+Not sure what a word means? See the [glossary](docs/glossary.md).
 
 ## The idea in one picture
+
+There are five levels, called tiers. Each tier keeps everything from the tiers below it.
 
 ```mermaid
 flowchart LR
@@ -22,17 +34,23 @@ flowchart LR
     T3 --> T4["Tier 4<br/>Enterprise grade<br/>about $720 per user per year"]
 ```
 
-Each tier keeps everything from the tiers below it. Most families get the biggest return from Tier 0 and Tier 1. Tier 2 is for people who keep getting hit even after the basics. Tiers 3 and 4 are for businesses.
+Most families get the biggest return from Tier 0 and Tier 1, which are free or close to it. Tier 2 is for people who keep getting hit even after the basics. Tiers 3 and 4 are for businesses.
 
 | Tier | Name | Main idea | Typical cost per protected user |
 | --- | --- | --- | --- |
 | 0 | [Foundation](docs/tier-0-foundation.md) | Supported device, updates on, screen lock, backups, account recovery | $0 |
 | 1 | [Family basics](docs/tier-1-family-basics.md) | Password manager, filtering DNS, one safe browser, the trusted-helper rule, short training | $0 to about $60 per year |
 | 2 | [Managed family](docs/tier-2-managed-family.md) | Device management plus endpoint protection, approved apps only, remote assist | About $132 per year |
-| 3 | [Small business](docs/tier-3-small-business.md) | Business suite with conditional access, EDR, email protection | About $264 per year |
-| 4 | [Enterprise grade](docs/tier-4-enterprise.md) | Full XDR, phishing simulation, identity risk, secure web gateway, managed SOC | About $720 per year and up |
+| 3 | [Small business](docs/tier-3-small-business.md) | Business suite with sign-in rules tied to device health, attack detection on computers, email protection | About $264 per year |
+| 4 | [Enterprise grade](docs/tier-4-enterprise.md) | Detection and response across devices, email, and sign-ins, phishing simulation, a team watching alerts around the clock | About $720 per year and up |
 
-## How much protection each tier buys
+Costs for Tier 2 and above are list prices for the Microsoft worked example. Other platforms are priced differently. See [alternatives](docs/alternatives.md).
+
+Beside the ladder sit the free [scenario packs](docs/scenarios.md): small sets of controls for a specific worry, such as an aging parent, a recent scam, a teen, or a business that pays invoices. They work at any tier.
+
+## The protection matrix
+
+The method is built on a **protection matrix**: threats down the side, tiers across the top, and a score from 0 (none) to 3 (strong) in each cell. It shows where you are weak and what the next dollar or hour should buy.
 
 ```mermaid
 xychart-beta
@@ -42,40 +60,67 @@ xychart-beta
     bar [7, 15, 23, 28, 30]
 ```
 
-The scores come from the [protection matrix](docs/protection-matrix.md): 10 common threats, each scored 0 (none) to 3 (strong) per tier. They are a planning aid, not a lab measurement.
+The scores cover 10 common device threats. They are a planning aid, not a lab measurement. A second table covers the scams that happen in conversation (impersonation calls, romance and investment scams, payment pressure), where free habits and bank safeguards matter more than any product.
+
+- Read the scores and the controls behind them: [protection matrix](docs/protection-matrix.md).
+- Build one for your own household or business: [build your own matrix](docs/protection-matrix.md#build-your-own-matrix).
+- See cost against benefit: [protection charts](docs/protection-charts.md).
+
+## The worked example, and the alternatives
+
+Tiers 2 to 4 need real products, so this repository shows one complete setup: a Microsoft tenant (Entra ID, Intune, Defender) extended to cover a family member's Android phone and Windows laptop, and scaled up for a small business. See the [worked example](docs/microsoft-tenant-example.md).
+
+That is an example, not a requirement. The [alternatives](docs/alternatives.md) page maps every job to Google, Apple, independent, and free options, and shows how to compare them.
 
 ## Start here
 
-1. Read the [methodology](docs/methodology.md) and the [threat list](docs/methodology.md#the-threats-that-actually-hit-families-and-small-teams).
-2. Run the [device health check](playbooks/device-health-check.md). If a device is end-of-life, fix that first. Nothing else matters as much.
-3. Put Tier 0 and Tier 1 in place.
-4. Start the [six-month training plan](training/curriculum.md) and print the [one-page guide](training/one-page-guide.md).
-5. If the protected user still gets hit, move to [Tier 2](docs/tier-2-managed-family.md) and follow the [managed enrollment playbook](playbooks/managed-enrollment.md).
+1. Do the [first 15 minutes](docs/start-here.md).
+2. Run the [device health check](playbooks/device-health-check.md). If a device no longer gets security updates, fix that first. Nothing else matters as much.
+3. Put [Tier 0](docs/tier-0-foundation.md) and [Tier 1](docs/tier-1-family-basics.md) in place.
+4. Add the free [scenario packs](docs/scenarios.md) that fit.
+5. Start the [six-month training plan](training/curriculum.md) and print the [one-page guide](training/one-page-guide.md).
+6. If the protected user still gets hit, read the [methodology](docs/methodology.md), then move to [Tier 2](docs/tier-2-managed-family.md).
+
+## Who this is for
+
+- **Anyone** who wants to be harder to scam.
+- **Trusted helpers:** the family member, friend, or part-time IT person who ends up fixing everyone's devices.
+- **Protected users:** people who click links, install apps they do not need, or get pulled into "your computer has a virus" calls. No technical skill is expected from them.
+- **Small businesses:** owners who want real protection without a full-time security team.
 
 ## Repository map
 
-| Path | What is in it |
-| --- | --- |
-| [docs/methodology.md](docs/methodology.md) | Principles, threat model, how to choose a tier |
-| [docs/tier-0-foundation.md](docs/tier-0-foundation.md) to [docs/tier-4-enterprise.md](docs/tier-4-enterprise.md) | What each tier adds, how to do it, what it costs |
-| [docs/protection-matrix.md](docs/protection-matrix.md) | Threats against tiers, with scores and the controls behind them |
-| [docs/protection-charts.md](docs/protection-charts.md) | Cost against impact, coverage by tier, where to invest next |
-| [docs/interaction-diagrams.md](docs/interaction-diagrams.md) | How a blocked link, an app request, a remote-assist session and a scam report actually flow |
-| [docs/costs.md](docs/costs.md) | Price table with sources and as-of dates |
-| [playbooks/](playbooks/) | Step-by-step guides: device health check, managed enrollment, app allow-list, remote assist, dry run, ongoing operations |
-| [training/](training/) | Free six-month curriculum and a printable one-page guide |
-| [templates/](templates/) | CSV templates for device inventory and an app allow-list |
+| Path | What is in it | Level |
+| --- | --- | --- |
+| [docs/start-here.md](docs/start-here.md) | The first 15 minutes, first hour, and first weekend | Beginner |
+| [docs/if-you-were-scammed.md](docs/if-you-were-scammed.md) | What to do right now, and where to report | Beginner |
+| [docs/glossary.md](docs/glossary.md) | Plain-language meanings | Beginner |
+| [docs/free-tools.md](docs/free-tools.md) | Free tools and services, by job | Beginner |
+| [docs/scenarios.md](docs/scenarios.md) | Free add-on packs for specific situations | Beginner |
+| [training/](training/) | Free six-month curriculum and a printable one-page guide | Beginner |
+| [prompts/](prompts/README.md) | Copy-and-paste prompts for learning with an AI assistant | Beginner to helper |
+| [docs/methodology.md](docs/methodology.md) | Principles, threat model, how to choose a tier | Helper |
+| [docs/tier-0-foundation.md](docs/tier-0-foundation.md) to [docs/tier-4-enterprise.md](docs/tier-4-enterprise.md) | What each tier adds, how to do it, what it costs | Beginner to advanced |
+| [docs/protection-matrix.md](docs/protection-matrix.md) | Threats against tiers, with scores, controls, and the build-your-own method | Helper |
+| [docs/protection-charts.md](docs/protection-charts.md) | Cost against impact, coverage by tier, where to invest next | Helper |
+| [docs/alternatives.md](docs/alternatives.md) | The same jobs on Google, Apple, independent, and free tools | Helper |
+| [docs/microsoft-tenant-example.md](docs/microsoft-tenant-example.md) | The worked example: a Microsoft tenant for family or a small business | Advanced |
+| [docs/interaction-diagrams.md](docs/interaction-diagrams.md) | How a blocked link, an app request, a remote-assist session, and a scam report flow | Helper |
+| [docs/costs.md](docs/costs.md) | Price table with sources and as-of dates | Helper |
+| [playbooks/](playbooks/) | Step-by-step guides: device health check, managed enrollment, app allow-list, remote assist, dry run, ongoing operations | Helper to advanced |
+| [templates/](templates/) | CSV templates: device inventory, app allow-list, protection matrix worksheet | Helper |
 
 ## Ground rules
 
-- **Consent first.** Only manage devices with the owner's clear agreement. Explain what you can see (installed apps, compliance, lock and wipe) and what you cannot (messages, photos, browsing content).
+- **Consent first.** Only manage devices with the owner's clear agreement. Explain what you can see (installed apps, device health, lock and wipe) and what you cannot (messages, photos, browsing content).
 - **Least privilege.** The protected user gets a standard account, approved apps only, and no admin rights they do not need.
 - **One trusted helper.** The protected user learns one rule: only the named helper ever connects to their device, and only when the protected user asked for help first.
 - **Prefer prevention over cleanup.** Stopping an app or a link at the door is cheaper than removing adware later.
+- **Never shame a click.** People who fear blame stop reporting. Reports are the best early warning you have.
 
 ## Disclaimer
 
-This is general guidance, not legal, financial, or professional security advice. Product names belong to their owners. Nothing here is sponsored. Test every change on your own devices before you apply it to someone else's.
+This is general guidance, not legal, financial, or professional security advice. No set of controls stops every scam. Product names belong to their owners. Nothing here is sponsored. Test every change on your own devices before you apply it to someone else's.
 
 ## License
 
@@ -83,4 +128,4 @@ Content is licensed under [Creative Commons Attribution 4.0 International (CC BY
 
 ## Contributing
 
-Corrections, price updates, and new playbooks are welcome. See [CONTRIBUTING.md](CONTRIBUTING.md).
+Corrections, price updates, new playbooks, and platform translations are welcome. See [CONTRIBUTING.md](CONTRIBUTING.md).

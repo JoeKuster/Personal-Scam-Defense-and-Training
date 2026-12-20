@@ -42,7 +42,7 @@ Business Premium is the worked example. The same tier on Google Workspace, Apple
 
 ## Official documentation and free guidance
 
-- [Microsoft 365 Business Premium security overview](https://learn.microsoft.com/en-us/microsoft-365/business-premium/m365bp-security-overview)
+- [Microsoft 365 Business Premium security overview](https://learn.microsoft.com/en-us/microsoft-365/business-premium/)
 - [Conditional Access overview](https://learn.microsoft.com/en-us/entra/identity/conditional-access/overview)
 - [Microsoft Defender for Business](https://learn.microsoft.com/en-us/defender-business/mdb-overview)
 - [Safe Links in Defender for Office 365](https://learn.microsoft.com/en-us/defender-office-365/safe-links-about)
