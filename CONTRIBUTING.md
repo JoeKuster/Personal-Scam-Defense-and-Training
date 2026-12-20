@@ -4,7 +4,7 @@ Corrections, price updates, and new playbooks are welcome.
 
 ## Changes to phone numbers and links
 
-A changed digit in a helpline is the easiest way to turn this guide into a weapon. Any change to a phone number or web address must cite the official source it was checked against, and is reviewed by a second person before it is merged.
+A changed digit in a helpline is the easiest way to turn this guide into a weapon. Any change to a phone number or web address must cite the official source it was checked against, and is checked by the maintainer against that official source before it is merged. This is a one-maintainer project, so check every number yourself.
 
 ## Guidelines
 

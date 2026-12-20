@@ -110,7 +110,9 @@ It is a real commitment. You become the administrator, with all that follows: yo
 
 ### A candid remark about the Microsoft security stack
 
-> Buying cybersecurity from Microsoft is a bit like being sold a race horse, and finding on delivery that it is 47 cats duct-taped together. It works. But you end up taking care of 47 ninja cats rather than one cohesive platform. Granted, no other platform offers the same breadth of coverage either, so I just accept that it is 47 cats.
+This is an opinion, offered with affection, from someone who uses the product daily.
+
+> Running the Microsoft security stack is a bit like being sold a race horse, and finding on delivery that it is 47 cats duct-taped together. It works. But you end up taking care of 47 ninja cats rather than one cohesive platform. Granted, no other platform offers the same breadth of coverage either, so I just accept that it is 47 cats.
 >
 > The author
 
@@ -123,7 +125,7 @@ What that means in practice:
 - **Always keep two emergency admin accounts** outside your Conditional Access policies, with hardware keys stored separately. A wrong policy can lock everyone out, including you.
 - **Use the free [Zero Trust Assessment](https://learn.microsoft.com/security/zero-trust/assessment/overview)** to find what is not configured.
 
-This is an opinion, offered with affection, from someone who uses the product daily. See the [disclaimer](../README.md#disclaimer).
+See the [disclaimer](../README.md#disclaimer).
 
 ## Which route is right for you?
 

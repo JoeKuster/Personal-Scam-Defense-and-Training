@@ -9,6 +9,7 @@
 - README: paths grouped into three short tables, and the full page list collapsed into six groups.
 - Graphics restyled to one palette (violet and sky-blue on near-black), with three new diagrams: the five tiers, 3-2-1 backups, and how Conditional Access decides.
 - Added 22 glossary terms, and a glossary pointer on the newer pages.
+- Review notes in this changelog now say plainly that review was AI-assisted, with no independent human audit.
 - Added a statement that this is a personal project and does not represent any organization the author works for or is associated with.
 - Added [software I like](docs/software-i-like.md), the author's own toolkit as one example.
 - Added [home network, smart devices, and updates](docs/home-network.md): separate networks, end-of-life devices, update routines, and zero trust links.
@@ -35,7 +36,7 @@
 - Added the fake CAPTCHA and paste-this-command pack.
 - Family verification pack: passphrase handling that leaves no record, fall back to the old number, never trust a new number or email.
 - Methodology: no single fix, why everyone is a target, and the locksmith's advice.
-- Second committee review, with an adversarial seat. Main changes:
+- Second AI-assisted review pass, with an adversarial viewpoint. Main changes:
   - The passphrase can only say no, never yes. It is for family and the helper only, changes only face to face, and never replaces the call back.
   - A second person is named on the printed sheet, with rules for what the helper never asks.
   - New guidance for when the call back does not settle it, and for real emergencies.
@@ -54,7 +55,7 @@
 - Protection matrix: added part 2 (scams that happen in conversation) and a build-your-own method. Rescored four device rows after review: remote-access takeover at Tiers 2 and 3 (3 to 2), lost or stolen device at Tiers 0 and 1 (1 to 2), unsafe networks at Tier 0 (0 to 1). Device totals are now 9, 16, 22, 27, 30.
 - Added checks on the helper, an "ending management" procedure, and lockout safeguards before a phone reset.
 - Rewrote the one-page guide so it is true at every tier.
-- Reviewed by a four-seat committee: beginner reader, fraud and security practitioner, platform fact-checker, and editor.
+- Reviewed in structured AI-assisted passes from several viewpoints (beginner reader, fraud practitioner, platform fact-check, editor, and later an adversary). No independent human expert has audited this guide.
 
 ## Version 1, December 2026
 
