@@ -19,6 +19,7 @@ Not sure what a word means? See the [glossary](glossary.md).
 | Tool | What it is | Why it is here | Free option |
 | --- | --- | --- | --- |
 | [1Password](https://1password.com/) | Password manager for passwords, passkeys, and secure notes, with family and business sharing | One place for every sign-in, on every device, with a travel feature that can take vaults off a device. See [passkeys](passkeys.md) | No free plan. Bitwarden, Apple Passwords, and Google Password Manager are free |
+| [Keeper](https://www.keepersecurity.com/) | Password manager for passwords, passkeys, and secure files, with family and business plans | Another strong option for one place for every sign-in, with admin controls for businesses. See [passkeys](passkeys.md) | A limited free plan exists. Check current terms. Bitwarden, Apple Passwords, and Google Password Manager are free |
 
 ## Network and connections
 
@@ -47,11 +48,18 @@ A candid note on what this stack is like to live with is in [hardening devices](
 | [Wiz](https://www.wiz.io/) | Cloud security platform, now part of Google Cloud, that finds exposed and misconfigured resources across the major clouds | Shows which cloud weaknesses an attacker could actually reach. An enterprise tool, not for home use | No |
 | [Patch My PC](https://patchmypc.com/) | Keeps third-party Windows programs updated, for managed fleets and for single PCs | Unpatched everyday programs are a common way in. See [keeping everything updated](home-network.md#keeping-everything-updated-without-the-chore) | The [Home Updater](https://patchmypc.com/product/home-updater/) is free |
 
+## Awareness training (for organizations)
+
+| Tool | What it is | Why it is here | Free option |
+| --- | --- | --- | --- |
+| [KnowBe4](https://www.knowbe4.com/) | Security awareness training and simulated phishing for staff | Regular short training and practice emails help a team spot scams. Treat simulation results as one signal, not proof of safety. See [how to judge a security product](myths.md#how-to-judge-a-security-product) | The [six-month curriculum](../training/curriculum.md) in this guide is free. KnowBe4 also offers some free tools |
+
 ## Browsing and search
 
 | Tool | What it is | Why it is here | Free option |
 | --- | --- | --- | --- |
 | [Brave](https://brave.com/) | Web browser that blocks adverts and trackers by default | Fewer adverts means fewer fake download buttons and fake support numbers | Free |
+| [AdGuard](https://adguard.com/) | Blocks adverts and trackers across browsers and apps, with an optional filtering DNS service | Fewer adverts means fewer fake download buttons and fake support numbers, on devices where the browser alone does not cover it. See [filtering DNS](tier-1-family-basics.md#filtering-dns-the-simplest-way) | Free browser extension and a free tier of AdGuard DNS. The apps are paid |
 | [DuckDuckGo](https://duckduckgo.com/) | Search engine that does not build a profile of you | Private search. Adverts are still shown, so the rule stands: never call a number or download software from a search result | Free |
 | [Ground News](https://ground.news/) | News reader that shows how different outlets cover the same story | Seeing who reports a story, and how, is practice for the same skill that spots a scam: checking a claim against a second source | Limited free version |
 
