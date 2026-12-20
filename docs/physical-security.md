@@ -6,14 +6,16 @@ Scams and break-ins overlap more than people expect. A stolen phone, a letter ta
 
 The locksmith's advice applies here in its original form: you do not need the best lock in the world, and you do want a better one than the easy targets. See [the locksmith's advice](methodology.md#the-locksmiths-advice).
 
+Not sure what a word means? See the [glossary](glossary.md).
+
 ## The basics (mostly free)
 
 1. **Lock doors and windows,** including when you are home, and the door between the garage and the house.
 2. **Light the entrances.** A motion light is cheap and effective.
 3. **Do not announce an empty house.** Post holiday photos after you are back. Pause mail and parcels.
-4. **Protect the mail.** Collect it daily or use a locking mailbox. In the US, [USPS Informed Delivery](https://www.usps.com/manage/informed-delivery.htm) emails a picture of what is due, so you notice if something goes missing. Sign up before someone else signs up in your name.
+4. **Protect the mail.** Collect it daily or use a locking mailbox. In the US, [USPS Informed Delivery](https://www.usps.com/manage/informed-delivery.htm) emails a picture of letter-sized mail that is due, so you notice if something goes missing. Sign up before someone else signs up in your name.
 5. **Shred papers** that show account numbers, tax details, or medical information.
-6. **Keep important papers and backup codes in one safe place,** such as a small fire-resistant safe. Tell your helper where it is.
+6. **Keep important papers and backup codes in one safe place,** such as a small fire-resistant safe. Tell your second person, or whoever would handle your affairs, that it exists. The helper does not need the key or combination.
 7. **Do not let a stranger in to "check" something.** Utility workers and officials can wait outside while you call the organization on a number you already had. The [contact-first rule](methodology.md#the-two-rules) works at the front door too.
 8. **Never hand cash, cards, or gold to a courier.** No bank, police force, or government agency collects that way. See [what attackers are doing now](current-tactics.md).
 9. **Treat your phone as a set of keys.** Use a 6-digit passcode or longer, shield it in public, and turn on theft protection. See the [iPhone](platforms/ios.md) and [Android](platforms/android.md) guides.
@@ -25,9 +27,9 @@ The locksmith's advice applies here in its original form: you do not need the be
 
 | Tool | What it does for safety | Watch out for |
 | --- | --- | --- |
-| Video doorbell | Shows who is at the door before you open it, and deters parcel theft | Use a unique password and two-step sign-in. Prefer local storage or a maker with end-to-end encryption |
+| Video doorbell | Shows who is at the door before you open it, and deters parcel theft | Use a unique password and two-step sign-in. Prefer local storage or a maker that locks recordings so only you can view them (end-to-end encryption) |
 | Door and window sensors | Tell you when something opens while you are out or asleep | Battery checks twice a year |
-| Motion sensors and smart lights | Lights that come on with movement, or on a schedule when you are away | Keep them on the smart home network |
+| Motion sensors and smart lights | Lights that come on with movement, or on a schedule when you are away | Keep them on the guest network |
 | Smart lock | No hidden spare key. Codes for visitors that you can remove later | Keep a physical key. Choose a lock with a good mechanical rating first |
 | Water leak and smoke sensors | Early warning of the damage that is far more likely than a burglary | Test them |
 | Smart thermostat | Notices when the house is unusually cold or hot while you are away | Account security, as for cameras |
@@ -35,7 +37,7 @@ The locksmith's advice applies here in its original form: you do not need the be
 
 Brands the author uses for these jobs are listed in [software I like](software-i-like.md). Whatever you choose:
 
-- **Put every one of these devices on a separate network.** See [home network, smart devices, and updates](home-network.md).
+- **Put every one of these devices on the guest network, or a smart home network if you built one.** See [home network, smart devices, and updates](home-network.md).
 - **Prefer devices that keep working without the internet.**
 - **A sensor is only useful if someone acts on the alert.** Decide who gets it and what they do.
 

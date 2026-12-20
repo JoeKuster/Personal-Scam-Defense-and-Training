@@ -14,6 +14,8 @@ Settings that matter for scam defense on each system, in the order worth doing. 
 
 These pages go deeper than [Tier 0](../tier-0-foundation.md) and [Tier 1](../tier-1-family-basics.md). Do those first.
 
+Two jobs are the same on every platform: [backups](../backups.md) and [passkeys](../passkeys.md).
+
 ## Five things that are true on every platform
 
 1. **Stay on a version that still gets security updates,** and let updates install themselves. Check dates at [endoflife.date](https://endoflife.date/).

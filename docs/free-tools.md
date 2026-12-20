@@ -107,6 +107,7 @@ A clean result does not prove a link is safe. Brand-new scam sites are often not
 | Bank and card alerts | Turn on a text or app alert for every transaction. Free at almost every bank |
 | [Trusted contact](https://www.finra.org/investors/insights/trusted-contact) | A person your brokerage can call if it suspects you are being exploited |
 | [IdentityTheft.gov](https://www.identitytheft.gov/) | Recovery plans if your identity is misused |
+| [Credit freezes, and the limits of monitoring](credit-freeze.md) | This guide. How to freeze, and why paid monitoring is optional |
 
 ## Remote assist
 
@@ -141,6 +142,8 @@ These are designed for children's accounts. For protecting an adult, see [altern
 | [Global Cyber Alliance toolkits](https://gcatoolkit.org/) | Free toolkits for individuals and small businesses |
 | [FTC cybersecurity for small business](https://www.ftc.gov/business-guidance/small-businesses/cybersecurity) | Short guides and quizzes for owners and staff |
 | [NIST small business cybersecurity corner](https://www.nist.gov/itl/smallbusinesscyber) | Planning guides and checklists |
+| [Learning labs and a home lab](learning-labs.md) | This guide. Free practice accounts and virtual machines |
+| [Getting started in cybersecurity](careers.md) | This guide. Free training and a certificate tier list |
 
 ## Free for small businesses
 

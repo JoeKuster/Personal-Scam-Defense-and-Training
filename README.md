@@ -8,11 +8,13 @@ It starts with basics that cost nothing and take 15 minutes. It climbs, one leve
 
 > **Were you just scammed, or is someone connected to your device right now?** Go straight to [If you were scammed](docs/if-you-were-scammed.md).
 
-> Status: version 2, December 2026. Products, menus, and prices change. Every price has an as-of date and a source in [docs/costs.md](docs/costs.md). Check before you buy. This is general guidance, not professional advice.
+> **New here?** Open [Start here](docs/start-here.md). It takes 15 minutes and is free. You can ignore the rest of this page.
 
 > This is a personal project. It does not represent any organization the author works for or is associated with. See the [disclaimer](#disclaimer).
 
 ## Pick your path
+
+### Protect people
 
 | I am... | Start with | Then |
 | --- | --- | --- |
@@ -22,25 +24,35 @@ It starts with basics that cost nothing and take 15 minutes. It climbs, one leve
 | Running a small business | [Small business payments pack](docs/scenarios.md#small-business-payments-pack) (free, one hour) | [Tier 3: Small business](docs/tier-3-small-business.md) |
 | The "family IT person" with a Microsoft tenant | [Worked example: Microsoft tenant](docs/microsoft-tenant-example.md) | [Managed enrollment playbook](playbooks/managed-enrollment.md) |
 | On Apple or Google, not Microsoft | [Alternatives](docs/alternatives.md) | The same tiers, different tools |
+
+### Fix one thing
+
+| I am... | Start with | Then |
+| --- | --- | --- |
 | Looking for settings on my device | [Platform guides](docs/platforms/README.md) for Windows, Mac, Linux, Android, iPhone | [Tier 1](docs/tier-1-family-basics.md) |
-| Traveling abroad | [International travel and border crossings](docs/travel-and-borders.md) | [Phone number pack](docs/scenarios.md#phone-number-pack) |
-| Tired of passwords and codes | [Passkeys and phishing-resistant sign-in](docs/passkeys.md) | [Tier 1](docs/tier-1-family-basics.md) |
-| Wondering what is true and what is marketing | [Myths and marketing tricks](docs/myths.md) | [What attackers are doing now](docs/current-tactics.md) |
-| Thinking about a security career | [Getting started in cybersecurity](docs/careers.md) | [Public threat reports](docs/threat-reports.md) |
-| Setting up smart home devices or a home network | [Home network, smart devices, and updates](docs/home-network.md) | [Physical security](docs/physical-security.md) |
-| Wondering whether to pay for credit monitoring | [Credit freezes, and the limits of monitoring](docs/credit-freeze.md) | [Myths and marketing tricks](docs/myths.md) |
 | Wanting to lock down phones and computers | [Hardening devices, with and without a management tool](docs/device-hardening.md) | [Platform guides](docs/platforms/README.md) |
 | Worried about ransomware or losing photos | [Backups](docs/backups.md) | [Home network](docs/home-network.md) |
-| Wanting to practice hands-on | [Learning labs and a home lab](docs/learning-labs.md) | [Getting started in cybersecurity](docs/careers.md) |
-| Curious what the author actually uses | [Software I like](docs/software-i-like.md) | [Alternatives](docs/alternatives.md) |
+| Setting up smart home devices or a home network | [Home network, smart devices, and updates](docs/home-network.md) | [Physical security](docs/physical-security.md) |
+| Tired of passwords and codes | [Passkeys and phishing-resistant sign-in](docs/passkeys.md) | [Tier 1](docs/tier-1-family-basics.md) |
+| Wondering whether to pay for credit monitoring | [Credit freezes, and the limits of monitoring](docs/credit-freeze.md) | [Myths and marketing tricks](docs/myths.md) |
+| Traveling abroad | [International travel and border crossings](docs/travel-and-borders.md) | [Phone number pack](docs/scenarios.md#phone-number-pack) |
+
+### Understand and learn
+
+| I am... | Start with | Then |
+| --- | --- | --- |
+| Wondering what is true and what is marketing | [Myths and marketing tricks](docs/myths.md) | [What attackers are doing now](docs/current-tactics.md) |
 | Using AI tools and want to stay safe | [Using AI tools safely](docs/ai-safety.md) | [Build your own security advisor](prompts/build-your-own-advisor.md) |
 | Learning with an AI assistant | [AI prompts](prompts/README.md) | Paste the [context pack](prompts/context-pack.md) and go |
+| Wanting to practice hands-on | [Learning labs and a home lab](docs/learning-labs.md) | [Getting started in cybersecurity](docs/careers.md) |
+| Thinking about a security career | [Getting started in cybersecurity](docs/careers.md) | [Public threat reports](docs/threat-reports.md) |
+| Curious what the author actually uses | [Software I like](docs/software-i-like.md) | [Alternatives](docs/alternatives.md) |
 
 Want to report a scam, even one that did not work? See [How to report a scam](docs/reporting.md).
 
 Not sure what a word means? See the [glossary](docs/glossary.md).
 
-If you are new, you can stop reading this page now and open [Start here](docs/start-here.md). Everything below explains how the full method is built.
+Status: version 2.3, December 2026. Products, menus, and prices change. Every price has an as-of date and a source in [docs/costs.md](docs/costs.md). Check before you buy. This is general guidance, not professional advice.
 
 ![The four moves behind almost every scam: pretend to be someone you trust, rush you, get you to do the work, and cash out with a payment that cannot be undone](assets/diagram-four-moves.svg)
 
@@ -55,7 +67,7 @@ If you are new, you can stop reading this page now and open [Start here](docs/st
 There are five levels, called tiers. Each tier keeps everything from the tiers below it.
 
 ```mermaid
-%%{init: {'theme':'base','themeVariables':{'primaryColor':'#111a2e','primaryTextColor':'#e6f1ff','primaryBorderColor':'#00e5ff','lineColor':'#ff2bd6','secondaryColor':'#16213a','tertiaryColor':'#0a0e17','edgeLabelBackground':'#111a2e','clusterBkg':'#0a0e17','clusterBorder':'#ff2bd6','titleColor':'#00e5ff','fontFamily':'monospace'}}}%%
+%%{init: {'theme':'base','themeVariables':{'primaryColor':'#11111f','primaryTextColor':'#e8e8f5','primaryBorderColor':'#5ab3ff','lineColor':'#9664ff','secondaryColor':'#1a1a2e','tertiaryColor':'#050510','edgeLabelBackground':'#11111f','clusterBkg':'#050510','clusterBorder':'#9664ff','titleColor':'#5ab3ff','fontFamily':'Inter, Segoe UI, system-ui, sans-serif'}}}%%
 flowchart LR
     T0["Tier 0<br/>Foundation<br/>$0"] --> T1["Tier 1<br/>Family basics<br/>$0 to about $60 per year"]
     T1 --> T2["Tier 2<br/>Managed family<br/>about $132 per user per year"]
@@ -117,7 +129,12 @@ That is an example, not a requirement. The [alternatives](docs/alternatives.md) 
 - **Protected users:** the people being looked after. Anyone can be one, at any age. No technical skill is expected from them.
 - **Small businesses:** owners who want real protection without a full-time security team.
 
-## Repository map
+## Every page in this guide
+
+<details>
+<summary>Open the full list of pages, in six groups</summary>
+
+### Start
 
 | Path | What is in it | Level |
 | --- | --- | --- |
@@ -125,37 +142,64 @@ That is an example, not a requirement. The [alternatives](docs/alternatives.md) 
 | [docs/if-you-were-scammed.md](docs/if-you-were-scammed.md) | What to do right now, and where to report | Beginner |
 | [docs/reporting.md](docs/reporting.md) | How and where to report a scam, by type and by country | Beginner |
 | [docs/glossary.md](docs/glossary.md) | Plain-language meanings | Beginner |
-| [docs/platforms/](docs/platforms/README.md) | Settings for Windows, macOS, Linux, Android, and iPhone | Beginner |
-| [docs/current-tactics.md](docs/current-tactics.md) | The most common attacker tactics, dated, with sources | Beginner |
-| [docs/myths.md](docs/myths.md) | Busted myths, and marketing tricks used to sell security | Beginner |
-| [docs/passkeys.md](docs/passkeys.md) | Passkeys, security keys, Windows Hello, and passwordless sign-in | Beginner to helper |
-| [docs/travel-and-borders.md](docs/travel-and-borders.md) | Travel scams and what to expect at border control | Beginner |
-| [docs/careers.md](docs/careers.md) | Blue-team and red-team career paths, training, and a certificate tier list | Career starter |
-| [docs/home-network.md](docs/home-network.md) | Separate networks for smart devices, end-of-life devices, updates, and zero trust basics | Beginner to helper |
-| [docs/physical-security.md](docs/physical-security.md) | Physical security basics and smart home tools that help | Beginner |
-| [docs/credit-freeze.md](docs/credit-freeze.md) | How to freeze credit, and what monitoring cannot do | Beginner |
-| [docs/device-hardening.md](docs/device-hardening.md) | Security baselines, hardening by hand, and what device management and Conditional Access add | Beginner to helper |
-| [docs/backups.md](docs/backups.md) | Backup strategy for ransomware, lost devices, and cloud account problems | Beginner |
-| [docs/learning-labs.md](docs/learning-labs.md) | Free practice accounts, virtual machines, and a staged home lab | Learner |
-| [docs/software-i-like.md](docs/software-i-like.md) | The author's own toolkit, as one example | Any |
-| [docs/deepfakes.md](docs/deepfakes.md) | Cloned voices and fake video, and what still works | Beginner |
-| [docs/ai-safety.md](docs/ai-safety.md) | Using AI tools safely, including prompt injection | Beginner to helper |
-| [docs/threat-reports.md](docs/threat-reports.md) | Public threat reports, and how to study them with AI | Helper |
-| [docs/free-tools.md](docs/free-tools.md) | Free tools and services, by job | Beginner |
-| [docs/scenarios.md](docs/scenarios.md) | Free add-on packs for specific situations | Beginner |
 | [training/](training/) | Free six-month curriculum and a printable one-page guide | Beginner |
-| [prompts/](prompts/README.md) | Copy-and-paste prompts for learning with an AI assistant | Beginner to helper |
+
+### The method
+
+| Path | What is in it | Level |
+| --- | --- | --- |
 | [docs/methodology.md](docs/methodology.md) | Principles, threat model, how to choose a tier | Helper |
 | [docs/tier-0-foundation.md](docs/tier-0-foundation.md) to [docs/tier-4-enterprise.md](docs/tier-4-enterprise.md) | What each tier adds, how to do it, what it costs | Beginner to advanced |
 | [docs/protection-matrix.md](docs/protection-matrix.md) | Threats against tiers, with scores, controls, and the build-your-own method | Helper |
 | [docs/protection-charts.md](docs/protection-charts.md) | Cost against impact, coverage by tier, where to invest next | Helper |
+| [docs/scenarios.md](docs/scenarios.md) | Free add-on packs for specific situations | Beginner |
+| [docs/costs.md](docs/costs.md) | Price table with sources and as-of dates | Helper |
+
+### Protect one thing
+
+| Path | What is in it | Level |
+| --- | --- | --- |
+| [docs/passkeys.md](docs/passkeys.md) | Passkeys, security keys, Windows Hello, and passwordless sign-in | Beginner to helper |
+| [docs/backups.md](docs/backups.md) | Backup strategy for ransomware, lost devices, and cloud account problems | Beginner |
+| [docs/home-network.md](docs/home-network.md) | Separate networks for smart devices, end-of-life devices, updates, and zero trust basics | Beginner to helper |
+| [docs/device-hardening.md](docs/device-hardening.md) | Security baselines, hardening by hand, and what device management and Conditional Access add | Beginner to helper |
+| [docs/platforms/](docs/platforms/README.md) | Settings for Windows, macOS, Linux, Android, and iPhone | Beginner |
+| [docs/credit-freeze.md](docs/credit-freeze.md) | How to freeze credit, and what monitoring cannot do | Beginner |
+| [docs/physical-security.md](docs/physical-security.md) | Physical security basics and smart home tools that help | Beginner |
+| [docs/travel-and-borders.md](docs/travel-and-borders.md) | Travel scams and what to expect at border control | Beginner |
+
+### Know the threat
+
+| Path | What is in it | Level |
+| --- | --- | --- |
+| [docs/current-tactics.md](docs/current-tactics.md) | The most common attacker tactics, dated, with sources | Beginner |
+| [docs/myths.md](docs/myths.md) | Busted myths, and marketing tricks used to sell security | Beginner |
+| [docs/deepfakes.md](docs/deepfakes.md) | Cloned voices and fake video, and what still works | Beginner |
+| [docs/ai-safety.md](docs/ai-safety.md) | Using AI tools safely, including prompt injection | Beginner to helper |
+| [docs/threat-reports.md](docs/threat-reports.md) | Public threat reports, and how to study them with AI | Helper |
+
+### Tools and the worked example
+
+| Path | What is in it | Level |
+| --- | --- | --- |
+| [docs/free-tools.md](docs/free-tools.md) | Free tools and services, by job | Beginner |
 | [docs/alternatives.md](docs/alternatives.md) | The same jobs on Google, Apple, independent, and free tools | Helper |
+| [docs/software-i-like.md](docs/software-i-like.md) | The author's own toolkit, as one example | Any |
 | [docs/microsoft-tenant-example.md](docs/microsoft-tenant-example.md) | The worked example: a Microsoft tenant for family or a small business | Advanced |
 | [docs/interaction-diagrams.md](docs/interaction-diagrams.md) | Six diagrams: a blocked link, an app request, a scam call, a remote-assist session, enrollment, and how the layers stack | Helper |
-| [docs/costs.md](docs/costs.md) | Price table with sources and as-of dates | Helper |
 | [playbooks/](playbooks/) | Step-by-step guides: device health check, managed enrollment, app allow-list, remote assist, dry run, ongoing operations | Helper to advanced |
-| [CHANGELOG.md](CHANGELOG.md) | What changed in each version | Everyone |
 | [templates/](templates/) | CSV templates: device inventory, app allow-list, protection matrix worksheet | Helper |
+
+### Learn and build
+
+| Path | What is in it | Level |
+| --- | --- | --- |
+| [prompts/](prompts/README.md) | Copy-and-paste prompts for learning with an AI assistant | Beginner to helper |
+| [docs/learning-labs.md](docs/learning-labs.md) | Free practice accounts, virtual machines, and a staged home lab | Learner |
+| [docs/careers.md](docs/careers.md) | Blue-team and red-team career paths, training, and a certificate tier list | Career starter |
+| [CHANGELOG.md](CHANGELOG.md) | What changed in each version | Everyone |
+
+</details>
 
 ## Ground rules
 
@@ -169,7 +213,7 @@ That is an example, not a requirement. The [alternatives](docs/alternatives.md) 
 
 ## What this project will never do
 
-This project has no phone line, no app, no chat assistant, no browser add-on, and no staff. Nobody from this guide will ever call, text, or email you. It never asks for money. There is no official AI advisor for it.
+This project has no phone line, no app, no chat assistant, no browser add-on, and no staff. Nobody from this guide will ever call, text, or email you. It never asks you to pay, donate, send money, or share a code. The only commercial link anywhere in this guide is the author's Amazon author page in the Support section (amazon.com/author/joekuster). A copy with a donate button, a payment or crypto address, a premium version, or any other shop link is fake. Nobody will reply to your issue or message you on GitHub offering help, a call, or money recovery. There is no official AI advisor for it.
 
 If a copy of this guide lists a number for "the guide" or "the project," that copy is fake. The original lives at `github.com/JoeKuster/Personal-Scam-Defense-and-Training`.
 
@@ -180,6 +224,10 @@ Phone numbers and web addresses here can go out of date, or be altered in a copy
 This is general guidance, not legal, financial, or professional security advice. No set of controls stops every scam. Product names belong to their owners. Nothing here is sponsored. Test every change on your own devices before you apply it to someone else's.
 
 This is a personal project. It does not represent, and is not endorsed by, any organization the author works for or is associated with. The views and product choices here are the author's own.
+
+## Support this project
+
+I do not get paid for this guide. It has no adverts, no sponsors, and no affiliate links. If it helped and you would like to support me, go buy one of my books: [Joe Kuster on Amazon](https://www.amazon.com/author/joekuster).
 
 ## License
 

@@ -18,7 +18,7 @@ Nothing stops a tenant from also looking after a few family members. The helper 
 - **One place to see** whether every device is updated and healthy.
 
 ```mermaid
-%%{init: {'theme':'base','themeVariables':{'primaryColor':'#111a2e','primaryTextColor':'#e6f1ff','primaryBorderColor':'#00e5ff','lineColor':'#ff2bd6','secondaryColor':'#16213a','tertiaryColor':'#0a0e17','edgeLabelBackground':'#111a2e','clusterBkg':'#0a0e17','clusterBorder':'#ff2bd6','titleColor':'#00e5ff','fontFamily':'monospace'}}}%%
+%%{init: {'theme':'base','themeVariables':{'primaryColor':'#11111f','primaryTextColor':'#e8e8f5','primaryBorderColor':'#5ab3ff','lineColor':'#9664ff','secondaryColor':'#1a1a2e','tertiaryColor':'#050510','edgeLabelBackground':'#11111f','clusterBkg':'#050510','clusterBorder':'#9664ff','titleColor':'#5ab3ff','fontFamily':'Inter, Segoe UI, system-ui, sans-serif'}}}%%
 flowchart TB
     subgraph Tenant["The helper's Microsoft tenant"]
         ID["Entra ID<br/>accounts and sign-in rules"]
@@ -73,7 +73,7 @@ Prices and sources are in [costs.md](costs.md). The licensing traps in [Tier 2](
 A tenant that manages other people's devices is worth attacking. Before enrolling anyone:
 
 1. Use a **separate admin account** for administration, with a passkey or security key. Do not do daily email from it.
-2. Keep one **emergency access account** with a long random password stored offline. See [emergency access accounts](https://learn.microsoft.com/en-us/entra/identity/role-based-access-control/security-emergency-access).
+2. Keep two **emergency access accounts** with a long random password stored offline. See [emergency access accounts](https://learn.microsoft.com/en-us/entra/identity/role-based-access-control/security-emergency-access).
 3. Turn on **security defaults**, or Conditional Access if you are licensed for it. Do not plan on text-message codes for MFA: Microsoft retires its SMS and voice sign-in methods starting February 2027. Register an authenticator app or a passkey.
 4. Give the protected user's account **no admin roles**.
 5. Treat the enrollment QR code and any tokens like passwords.

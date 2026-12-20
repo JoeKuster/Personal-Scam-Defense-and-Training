@@ -4,7 +4,7 @@
 
 New to all of this? Good. This page assumes no technical background. Everything on it is free.
 
-You do not need to read the whole repository. Do the first 15 minutes today, the first hour this week, and the first weekend when you can.
+You do not need to read the whole guide. Do the first 15 minutes today, the first hour this week, and the first weekend when you can.
 
 > Already lost money or gave someone access to your device? Stop and go to [If you were scammed](if-you-were-scammed.md).
 

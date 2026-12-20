@@ -2,6 +2,13 @@
 
 ## Version 2.3, December 2026
 
+- Added a support note to the README. The author's Amazon author page is the only commercial link in this guide.
+- Integration pass: backups, router hardening, passkeys, device hardening, and credit freezes are now linked from the tiers, the protection matrix and charts, costs, scenario packs, the recovery page, the curriculum, the playbooks, and the prompts.
+- Fact-check pass on the home network, backups, credit freeze, device hardening, learning labs, careers, and current tactics pages. Corrected OneDrive restore, BitLocker on Windows Home, Windows 11 virtual machine needs, the Cyber Trust Mark status, the ISC2 figure on AI and entry-level work, and several renamed products and links.
+- Safety pass: softened two absolutes that were false as written, added lockout warnings before encryption and account changes, limits on what a helper holds, and a watermark inside every example scam image.
+- README: paths grouped into three short tables, and the full page list collapsed into six groups.
+- Graphics restyled to one palette (violet and sky-blue on near-black), with three new diagrams: the five tiers, 3-2-1 backups, and how Conditional Access decides.
+- Added 22 glossary terms, and a glossary pointer on the newer pages.
 - Added a statement that this is a personal project and does not represent any organization the author works for or is associated with.
 - Added [software I like](docs/software-i-like.md), the author's own toolkit as one example.
 - Added [home network, smart devices, and updates](docs/home-network.md): separate networks, end-of-life devices, update routines, and zero trust links.

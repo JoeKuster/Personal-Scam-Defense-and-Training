@@ -12,7 +12,7 @@ Nothing in higher tiers can fix a device that no longer gets security updates. D
 | --- | --- | --- |
 | Device still supported | Check the maker's security update list (see [device health check](../playbooks/device-health-check.md)) | Check the OS version is still supported |
 | Automatic updates | System updates and app updates set to automatic | Windows Update or macOS updates set to automatic |
-| Screen lock | PIN of 6 digits or more, or fingerprint or face. Lock after a few minutes | PIN, password or biometrics, lock on sleep |
+| Screen lock | Passcode of 6 digits or more, or fingerprint or face. Lock after a few minutes | PIN, password or biometrics, lock on sleep |
 | Built-in protection | Google Play Protect or Apple's built-in protections on | Microsoft Defender Antivirus and SmartScreen on (Windows), XProtect and Gatekeeper on (Mac) |
 | Backups | Photos, contacts and messages backed up to the platform's cloud | Documents, Desktop and Pictures backed up to cloud storage or an external drive |
 | Account recovery | Recovery phone and email current on the main account (Google or Apple) | Same for the Microsoft or Apple account |
@@ -47,6 +47,7 @@ Nothing in higher tiers can fix a device that no longer gets security updates. D
 | Check built-in protection | [Play Protect](https://support.google.com/googleplay/answer/2812853) | Built in | [Windows Security](https://support.microsoft.com/en-us/windows/stay-protected-with-the-windows-security-app-2ae0363d-0ada-c064-8b56-6a39afb6a963) | Built in |
 
 Check support dates for any device at [endoflife.date](https://endoflife.date/).
+The router is a device too. Check that it still gets updates, and install them. See [start with the router](home-network.md#start-with-the-router-30-minutes-free).
 
 ## Settings for each device
 
@@ -54,6 +55,8 @@ The [platform guides](platforms/README.md) list where each setting lives on Wind
 
 ## Next
 
+- A cloud backup is a first copy, not a full plan. Add a drive you unplug at Tier 1. See [backups](backups.md).
+- The reasons behind these settings: [hardening devices](device-hardening.md).
 - More free options for each job: [free tools](free-tools.md).
 - Unfamiliar word? See the [glossary](glossary.md).
 - Ready for more: [Tier 1: Family basics](tier-1-family-basics.md).

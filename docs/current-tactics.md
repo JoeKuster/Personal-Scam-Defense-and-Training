@@ -6,6 +6,8 @@
 
 Each row is drawn from a public source. Where a row rests on news coverage and not on an agency's or company's own report, it says so.
 
+Not sure what a word means? See the [glossary](glossary.md).
+
 ## The pattern behind all of them
 
 Almost every tactic below is one of four moves:
@@ -25,7 +27,7 @@ If you remember the [two rules](methodology.md#the-two-rules), you already have 
 | --- | --- | --- | --- | --- | --- |
 | 1 | Bank "fraud department" calls and texts | A text or call reports suspicious activity. A helpful "agent" then tells you to move your money to a "safe" account | A bank asking you to move money to protect it | Hang up. Call the number on the back of your card | Rising |
 | 2 | Fake investment and trading platforms | A friendly online contact, a "wrong number" text, or an advert leads to an app showing big gains. Withdrawals then need "fees" or "taxes." AI now writes the long, personal chats | Profits you can see but cannot withdraw | Never invest through someone you met online. Check the firm on your regulator's register | Rising |
-| 3 | Police and government impersonation, including video calls | A caller accuses you of a crime, keeps you on the line, and demands secrecy and payment. Some appear on video in uniform, in a staged office | A demand for payment plus secrecy from family and bank | Hang up. No agency arrests or fines anyone by phone or video | Rising |
+| 3 | Police and government impersonation, including video calls | A caller accuses you of a crime, keeps you on the line, and demands secrecy and payment. Some appear on video in uniform, in a staged office | A demand for payment plus secrecy from family and bank | Hang up. No agency takes payment or a fine by phone or video | Rising |
 | 4 | Fake CAPTCHA that asks you to paste something | A "verify you are human" box, then instructions to open Run, PowerShell, or Terminal and paste. Newer versions target Mac Terminal as well | A web page asking you to do anything outside the page | Close the tab. See [fake CAPTCHA pages](scenarios.md#fake-captcha-and-paste-this-command-pages) | Rising |
 | 5 | Fake IT help desk by Teams chat or call | An outside "IT" contact warns that your account will be deactivated, tells you to ignore the external-sender warning, and asks you to accept a remote session | Unrequested support asking for remote access or a session code | Verify through a known internal channel. Only the helper you called connects | Rising |
 | 6 | Fake customer support numbers | You search for an airline, bank, or delivery company. The number you find, in a search result, forum, PDF, or fake social account, reaches a scammer | A number found anywhere other than the company's own app or site | Use the official app, your card, or a bill. Never search for a number | Rising |
@@ -44,7 +46,7 @@ If you remember the [two rules](methodology.md#the-two-rules), you already have 
 | 19 | Hotel reservation hijack | A message with your real booking details says payment failed and asks you to pay again through a link | A payment request outside the booking platform | Pay only inside the official app or site | Rising |
 | 20 | Look-alike visa and travel authorization sites | A sponsored result charges many times the official fee for an ESTA or similar, and collects your passport details | Not the government's own address, and a fee far above the official one | Type the official address yourself. See [travel](travel-and-borders.md) | Steady |
 
-Rows 11, 13, 16, 18, and 19 rest partly on news coverage or older data. The others come from the agency or company reports listed below.
+Rows 11, 13, 14 (the crypto kiosk part), 16, 18, and 19 rest partly on news coverage or older data. The others come from the agency or company reports listed below.
 
 ![Labeled example of a scam: a text claiming to be from a bank, with a deadline and a look-alike link. Never tap a link in a text](../assets/mock-scam-text.svg)
 
@@ -65,14 +67,14 @@ Rows 11, 13, 16, 18, and 19 rest partly on news coverage or older data. The othe
 | $2.1 billion lost to scams that began on social media, about eight times the 2020 figure | 2025, US | [FTC Data Spotlight, April 2026](https://www.ftc.gov/news-events/data-visualizations/data-spotlight/2026/04/reported-losses-scams-social-media-eight-times-higher-2020) |
 | Nearly 61,000 complaints and more than $1.6 billion lost to law enforcement and government impersonation | January 2025 to July 2026, US | [FBI, September 2026](https://www.ic3.gov/PSA/2026/PSA260917) |
 | GBP 659.5 million stolen, up 8 percent. Fraud where the victim is tricked into sending the money was up 22 percent | First half of 2026, UK | [UK Finance, November 2026](https://www.ukfinance.org.uk/policy-and-guidance/reports/half-year-fraud-report-2026) |
-| More than $20 billion in reported losses across about one million complaints | 2025, US | [FBI IC3 annual reports](https://www.ic3.gov/AnnualReport/Reports). Figure as widely reported, not checked against the report itself |
+| More than $20 billion in reported losses across about one million complaints | 2025, US | [FBI IC3 annual reports](https://www.ic3.gov/AnnualReport/Reports) (2025 report, April 2026: $20.9 billion and 1,008,597 complaints, as reported by multiple news outlets). FTC and FBI totals overlap and should not be added together |
 
-These are reported losses only. Most scams are never reported, so the real totals are higher.
+These are reported losses only. Most scams are never reported, so the real totals are higher. The point is not fear. It is that this happens to ordinary, careful people, and the free steps in [Start here](start-here.md) block most of it.
 
 ## Sources
 
 - FTC: [imposter scams, 2025 data](https://www.ftc.gov/news-events/news/press-releases/2026/06/ftc-data-show-people-reported-losing-3-point-5-billion-imposter-scams-2025), [social media scams](https://www.ftc.gov/news-events/data-visualizations/data-spotlight/2026/04/reported-losses-scams-social-media-eight-times-higher-2020), [ESTA scams](https://consumer.ftc.gov/consumer-alerts/2026/03/how-avoid-scams-while-applying-esta)
-- FBI IC3 public service announcements: [law enforcement impersonation](https://www.ic3.gov/PSA/2026/PSA260917), [app-approval sign-in tricks](https://www.ic3.gov/PSA/2026/PSA260901), [cash couriers and crypto kiosks](https://www.ic3.gov/PSA/2026/PSA260615), [recovery scams](https://www.ic3.gov/PSA/2026/PSA260720)
+- FBI IC3 public service announcements: [law enforcement impersonation](https://www.ic3.gov/PSA/2026/PSA260917), [app-approval sign-in tricks](https://www.ic3.gov/PSA/2026/PSA260901), [cash couriers](https://www.ic3.gov/PSA/2026/PSA260615), [recovery scams](https://www.ic3.gov/PSA/2026/PSA260720)
 - Google: [fraud and scams advisory, December 2026](https://blog.google/innovation-and-ai/technology/safety-security/fraud-scams-advisory-december-2026/)
 - Microsoft: [paste-a-command campaigns](https://www.microsoft.com/en-us/security/blog/2026/08/28/terminalfix-campaign-deploys-reverse-tunnel-through-multistage-intrusion), [IT support impersonation](https://www.microsoft.com/en-us/security/blog/2026/09/02/impersonating-it-support-threat-actors-turn-remote-session-into-enterprise-wide-access)
 - Okta: [sign-in downgrade](https://www.okta.com/blog/threat-intelligence/when-enrollment-isnt-enough/)

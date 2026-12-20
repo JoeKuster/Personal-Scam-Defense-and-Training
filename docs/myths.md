@@ -6,11 +6,13 @@ Two things make people less safe than they think. One is old advice that is no l
 
 There is no one product that makes anyone safe. Treat any advert that says so as a warning sign.
 
+Not sure what a word means? See the [glossary](glossary.md).
+
 ## Busted myths
 
 | Myth | The truth | Do this instead |
 | --- | --- | --- |
-| **"A VPN protects me from everything."** | A VPN hides your traffic from the network you are on, and hides your location from websites. That is all. It does not stop phishing, scam calls, fake websites, malware, or a stolen password. The VPN company can see which websites you visit, so you are trusting it in place of your internet provider | Use a web filter that blocks known scam sites (see [free tools](free-tools.md)), a password manager, and passkeys. A VPN is optional, for untrusted networks or privacy |
+| **"A VPN protects me from everything."** | A VPN hides your traffic from the network you are on, and hides your location from websites. That is all. It does not stop phishing, scam calls, fake websites, malware, or a stolen password. The VPN company can see which websites you visit, so you are trusting it in place of your internet provider | Use filtering DNS, a free service that blocks known scam sites (see [free tools](free-tools.md)), a password manager, and passkeys. A VPN is optional, for untrusted networks or privacy |
 | **"Macs do not get viruses, so I need nothing."** | Macs have good built-in protection, and password-stealing software for Mac is common anyway. It arrives when the user is talked past the Mac's own warnings | Keep the Mac updated and leave its built-in protection on. Never follow instructions to bypass a warning. See the [Mac guide](platforms/macos.md) |
 | **"iPhones cannot be hacked."** | Installing junk on an iPhone is hard. Tricking the owner is not. Calls, texts, fake websites, and screen sharing work on any phone | Follow the [iPhone guide](platforms/ios.md), and the two rules |
 | **"I can trust the From line in an email."** | The name shown can be anything the sender types. The address can be forged, or be a look-alike with one letter changed. A real colleague's account can also be taken over and used | Judge the request, not the sender. Anything about money, codes, or access gets checked another way |
@@ -62,7 +64,7 @@ These are the tactics to recognize, because they borrow from the scammer's playb
 
 | Tactic | What it looks like | The reality |
 | --- | --- | --- |
-| Fear adverts | "Your IP address is exposed!" "Hackers can see everything you do!" | Every website sees your IP address. That is how the internet works |
+| Fear adverts | "Your IP address is exposed!" "Hackers can see everything you do!" | Every website sees your IP address (the number that identifies your internet connection). That is how the internet works |
 | Fake or inflated scans | A free scan finds "347 issues" and offers to fix them for a fee | Most "issues" are harmless leftovers. Cleaners and optimizers are not needed on modern systems |
 | Big words | "Military-grade encryption." "Bank-level security." "AI-powered protection." | Standard encryption is used by everyone. The phrase tells you nothing |
 | "Dark web" alarms | "Your email was found on the dark web. Upgrade now." | Almost everyone's email has been in a breach. The answer is a unique password and a second step, both free |
@@ -77,7 +79,7 @@ These are the tactics to recognize, because they borrow from the scammer's playb
 | Selling the dashboard | Charts, scores, and alerts that look busy | Ask what changed for you after a month. Alerts nobody acts on protect nothing |
 | One product for everything | "Total protection." "Complete security." | No product stops a phone call. Layers and habits do |
 
-These are not guesses. The US Federal Trade Commission has acted on them. In 2024 two firms agreed to pay $26 million over [scans that reported problems on healthy computers](https://www.ftc.gov/news-events/news/press-releases/2024/03/tech-support-firms-will-pay-26-million-settle-ftc-charges-they-deceived-consumers-buying-repair), and an antivirus maker was ordered to pay $16.5 million over [selling customers' browsing data](https://www.ftc.gov/news-events/news/press-releases/2024/02/ftc-order-will-ban-avast-selling-browsing-data-advertising-purposes-require-it-pay-165-million-over).
+Two of these have drawn FTC action. In 2024 two firms agreed to pay $26 million to settle FTC charges over [scans that reported problems on healthy computers](https://www.ftc.gov/news-events/news/press-releases/2024/03/tech-support-firms-will-pay-26-million-settle-ftc-charges-they-deceived-consumers-buying-repair), and an antivirus maker was ordered to pay $16.5 million over [selling customers' browsing data](https://www.ftc.gov/news-events/news/press-releases/2024/02/ftc-order-will-ban-avast-selling-browsing-data-advertising-purposes-require-it-pay-165-million-over).
 
 ## Criminals pretending to be security companies
 
@@ -106,5 +108,7 @@ These are outright scams that use security brands. They are among the most commo
 7. **How would you know it worked?** Ask the seller for an answer that is not a dashboard.
 
 Further reading: [FTC: how to recognize and avoid phishing scams](https://consumer.ftc.gov/articles/how-recognize-and-avoid-phishing-scams), [FTC: tech support scams](https://consumer.ftc.gov/articles/how-spot-avoid-and-report-tech-support-scams), [NIST: password guidance](https://pages.nist.gov/800-63-4/sp800-63b.html), [CISA: secure yourself and your family](https://www.cisa.gov/audiences/individuals-and-families).
+
+See also: [what attackers are doing now](current-tactics.md) and [getting started in cybersecurity](careers.md).
 
 Back to the [README](../README.md).

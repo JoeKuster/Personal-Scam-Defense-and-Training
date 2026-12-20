@@ -20,6 +20,7 @@ Plain-language meanings for the words used in this repository. Listed A to Z.
 | Blue team, red team | Security jobs. The blue team defends. The red team tests defenses by attacking them with permission. |
 | Browser | The app you use to open websites, such as Chrome, Safari, Edge, or Firefox. |
 | Carrier | The company that provides your mobile phone service. |
+| Checkpoint (snapshot) | A saved point in time for a virtual machine that you can roll back to. See [learning labs](learning-labs.md). |
 | ClickFix | The security industry's name for the fake CAPTCHA trick. See Fake CAPTCHA. |
 | Clipboard | Where your device holds what you last copied, until you paste it. |
 | Code word or passphrase | A word or short phrase your family and helper agree on in private and never put in a message or on a device. It can only say no: a caller who knows it still gets a call back. A caller asking for money, a code, or access must say it. |
@@ -40,23 +41,35 @@ Plain-language meanings for the words used in this repository. Listed A to Z.
 | End of support (end of life) | The date after which a device or program no longer gets security fixes. |
 | End-of-life (EOL) | A device or system the maker no longer updates. New security holes stay open forever. |
 | Endpoint | Any device a person uses: phone, tablet, laptop, desktop. |
+| eSIM | A SIM card built into the phone and set up by software, with no plastic card to swap. |
 | Extension or add-on | A small program installed in a browser. It can read the pages you open. |
 | Factory reset | Erasing a device back to the state it was in when new. |
 | Fake CAPTCHA | A fake "prove you are human" page that tells you to press keys and paste a command. Doing so installs malicious software. |
+| FIDO2 | The open standard behind passkeys and hardware security keys. See [passkeys](passkeys.md). |
 | Filtering DNS | A DNS service that refuses to look up known scam, malware, or ad sites, so they fail to load in any app. |
 | Firewall | Built-in protection that refuses unwanted incoming connections. |
 | Firmware | The built-in software of a device such as a router, camera, or TV. It needs updates like any other software. |
+| Fraud alert | A free note on a US credit file asking lenders to check identity before opening credit. Weaker than a freeze. See [credit freezes](credit-freeze.md). |
+| Full-disk encryption | A setting that scrambles everything on a drive so a thief cannot read it without your passcode or key. |
 | Fully managed (Android) | A setup where the whole phone is controlled by a management service. It requires a factory reset to start. |
 | Guest network | A second Wi-Fi name on your router whose devices can reach the internet and cannot reach your main devices. |
 | Hardening | Changing a device's settings so there are fewer ways in. |
 | Hardware security key | A small USB or tap-to-phone device that holds a passkey and cannot be copied. YubiKey is a well-known brand. |
+| Home lab | Spare or virtual computers set up at home for safe practice. See [learning labs](learning-labs.md). |
+| Immutable storage | Backup storage that cannot be changed or deleted for a set time, even by an administrator. |
 | Infostealer | Malware that copies saved passwords, sign-in sessions, and wallet files and sends them to a criminal. |
 | IoT (Internet of Things) | Everyday devices that connect to the internet: TVs, cameras, speakers, plugs, thermostats. |
+| IP address | The number that identifies an internet connection or a device on a network. |
+| ISO file | A single file that holds an installer disc, used to install an operating system in a virtual machine. |
+| Legacy contact | A person you name in an account's settings who can get access after your death. |
+| Lockdown Mode | An Apple setting for people at high risk that switches off features attackers often abuse. |
 | Malware | Any software made to harm you or steal from you. Viruses and ransomware are kinds of malware. |
 | MDM (mobile device management) | A service that lets a helper or company set rules on devices from a distance: required PIN, approved apps, remote lock, and remote erase. |
 | MDR (managed detection and response) | A paid team that watches your security alerts around the clock and responds for you. |
 | MFA, 2FA, or two-step sign-in (multi-factor or two-factor authentication) | Signing in with two things: something you know (a password) plus something you have (a phone prompt, code, or security key). Also called two-step verification. |
 | Network segmentation | Splitting one network into separate parts so that a problem in one part cannot reach the others. |
+| NFC | The short-range radio behind tap-to-pay. Some security keys use it to tap on a phone. |
+| Offline backup | A backup copy that is unplugged or otherwise out of reach of the computer, so ransomware cannot touch it. See [backups](backups.md). |
 | Operating system (OS) | The main software that runs a device, such as Android, iOS, Windows, or macOS. |
 | Passkey | A newer way to sign in with your fingerprint, face, or device PIN in place of a password. A passkey cannot be typed into a fake site. |
 | Passphrase | See Code word or passphrase. |
@@ -66,6 +79,7 @@ Plain-language meanings for the words used in this repository. Listed A to Z.
 | Phishing-resistant MFA | A second step that cannot be handed to a fake website, such as a passkey or security key. |
 | Phishing-resistant sign-in | A sign-in method, such as a passkey or security key, that will not answer a fake website. See [passkeys](passkeys.md). |
 | Pop-up | A small window or message that appears on top of what you were doing. Many fake virus warnings are pop-ups. |
+| Port forwarding | A router setting that lets the internet reach one device in your home. Remove any you do not recognize. |
 | Port-out or SIM swap | A scam where a criminal convinces your phone carrier to move your number to their SIM, so they receive your calls and text codes. |
 | Private DNS | The Android setting where you enter a filtering DNS provider's name. |
 | Project, skill, custom assistant | Names different AI assistants use for a saved helper with its own instructions and files. The names change often. |
@@ -77,8 +91,10 @@ Plain-language meanings for the words used in this repository. Listed A to Z.
 | Recovery key | A long code that unlocks an encrypted device if the password is lost. Keep a paper copy away from the device. |
 | Recovery phone and recovery email | The phone number and second email address an account uses to let you back in if you forget the password. |
 | Recovery scam | A second scam where someone offers to get your lost money back for a fee. |
+| Remediation | Putting a setting back the way it should be, by hand or automatically by a management tool. |
 | Remote access tool | An app that lets someone see or control a device from elsewhere. Useful for a trusted helper, dangerous in a stranger's hands. |
 | Router | The box that provides Wi-Fi at home. |
+| Sandbox | A safe, separate copy of a system for practice, where mistakes do not touch real data. |
 | Scenario pack | A small set of mostly free controls for one specific worry, such as an aging parent or a business that pays invoices. Works at any tier. |
 | Second person | Someone other than the helper, named on the printed sheet, whom the protected user calls if the helper ever asks for money or secrets, or if something feels wrong. |
 | Secure web gateway | A business service that checks all web traffic from a device, not only site names. |
@@ -88,20 +104,26 @@ Plain-language meanings for the words used in this repository. Listed A to Z.
 | Sextortion | A threat to share a private picture unless the victim pays or sends more. |
 | Sideloading | Installing an app from outside the official app store. A common way junk and malware arrive. |
 | Sign-in session | The "stay signed in" state a browser keeps. A thief who copies it is signed in as you without the password. |
+| Single sign-on (SSO) | Signing in once to reach several apps, usually through a work or school account. |
 | Smishing | Phishing by text message. |
 | SOC (security operations center) | A team that monitors security alerts. |
 | Standard user | A computer account that cannot install most software or change system settings without an admin's password. |
+| Sync | Keeps the same files on every device, and copies deletions and damage too. Not a backup. See [backups](backups.md). |
 | Tenant | An organization's private space in a cloud service such as Microsoft 365 or Google Workspace. It holds the organization's accounts, devices, and rules. |
 | Terminal, Run box, PowerShell | Places on a computer where typed commands run. No website needs you to open one. |
 | Tier | A level of protection in this repository, from 0 (free basics) to 4 (enterprise grade). Each tier includes the ones below it. |
 | Trusted helper | The one named person who handles the technical side for a protected user. |
 | Trusted-helper rule | Only your named helper connects to your device, and only after you asked for help. |
 | Two-step sign-in | See MFA. |
+| UPnP | A router feature that lets devices open their own paths in from the internet. Safer switched off. See [home network](home-network.md). |
 | Virtual machine (VM) | A whole pretend computer running in a window on your real one. Used for safe practice. See [learning labs](learning-labs.md). |
 | Vishing | Phishing by voice call. |
+| VLAN | A way for one router or switch to run several separate networks. See [home network](home-network.md). |
 | VPN | A service that hides your traffic from the network you are on. It does not stop phishing, scam calls, or malware. |
 | Windows Hello | The face, fingerprint, or PIN sign-in on a Windows PC. The PIN works only on that PC. |
 | Work profile | An Android setup that manages only a separate work area of the phone and leaves the personal side alone. |
+| WPA2 and WPA3 | The current locks for Wi-Fi. WPA3 is the newest. Older ones (WEP, or "open") are not safe. |
+| WPS | A push-button way to join Wi-Fi that is easy to attack. Safer switched off. |
 | XDR (extended detection and response) | EDR that also covers email, sign-ins, and cloud apps in one place. |
 | Zero trust | A way of designing security that never trusts a device or person because of where they are. Check every time, and give the least access that does the job. See [home network](home-network.md). |
 

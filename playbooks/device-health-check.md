@@ -21,10 +21,12 @@ Run this before spending money on anything else. A device that no longer gets se
 
 **Where to check support dates:** type the device or system name into [endoflife.date](https://endoflife.date/). More maker pages are in [free tools](../docs/free-tools.md#check-whether-a-device-is-still-supported).
 
+**Router and smart devices:** check these too. A router past its end-of-support date is replaced first. See [devices that no longer get updates](../docs/home-network.md#devices-that-no-longer-get-updates).
+
 ## Decision
 
 ```mermaid
-%%{init: {'theme':'base','themeVariables':{'primaryColor':'#111a2e','primaryTextColor':'#e6f1ff','primaryBorderColor':'#00e5ff','lineColor':'#ff2bd6','secondaryColor':'#16213a','tertiaryColor':'#0a0e17','edgeLabelBackground':'#111a2e','clusterBkg':'#0a0e17','clusterBorder':'#ff2bd6','titleColor':'#00e5ff','fontFamily':'monospace'}}}%%
+%%{init: {'theme':'base','themeVariables':{'primaryColor':'#11111f','primaryTextColor':'#e8e8f5','primaryBorderColor':'#5ab3ff','lineColor':'#9664ff','secondaryColor':'#1a1a2e','tertiaryColor':'#050510','edgeLabelBackground':'#11111f','clusterBkg':'#050510','clusterBorder':'#9664ff','titleColor':'#5ab3ff','fontFamily':'Inter, Segoe UI, system-ui, sans-serif'}}}%%
 flowchart TD
     A["Device found"] --> B{"Still on the maker's<br/>security update list?"}
     B -- No --> X["No-go: replace or retire"]

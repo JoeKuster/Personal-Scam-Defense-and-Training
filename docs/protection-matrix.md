@@ -47,12 +47,12 @@ Product names in this table come from the Microsoft worked example. Other platfo
 | 2 | Malicious and adware apps | Official store, Play Protect or Gatekeeper | Training, one browser, the never-paste-a-command rule | Approved apps only, sideloading blocked, Defender malware scanning | EDR on computers | Advanced hunting |
 | 3 | Fake virus pop-ups | None | Filtering DNS and ad blocking, website notifications blocked, the trusted-helper rule, printed guide | SmartScreen with no override, standard user | EDR flags follow-on installs | MDR team responds |
 | 4 | Remote-access takeover | None | Trusted-helper rule, standard user | Phones: remote tools not on the allow-list cannot be installed. Computers: known scammer tools blocked, Quick Assist removed. Screen sharing inside approved chat apps is still possible | EDR can alert on remote tools if someone watches the alerts | MDR team watches and responds |
-| 5 | Account takeover | Account recovery set | Password manager, MFA on key accounts, backup codes printed | Same as Tier 1 | Conditional Access, phishing-resistant MFA for admins | Identity risk policies, privileged identity management |
+| 5 | Account takeover | Account recovery set | Password manager, MFA on key accounts, [passkeys](passkeys.md) where offered, backup codes printed | Same as Tier 1 | Conditional Access, phishing-resistant MFA for admins | Identity risk policies, privileged identity management |
 | 6 | Unpatched operating system | Device health check, automatic updates | Same | Compliance policy with minimum OS, update rings, alerts | Access blocked when non-compliant | Vulnerability management |
 | 7 | Lost or stolen device | Screen lock, built-in encryption, find my device with remote lock and erase, built-in theft protection | Same | The helper can lock, reset the passcode, and wipe without the user's account. Encryption enforced | Conditional Access cuts access | Same |
-| 8 | Data loss and ransomware | Cloud backup | Verified backups, standard user | Defender ransomware protections on Windows | EDR, OneDrive versioning | MDR, advanced hunting |
+| 8 | Data loss and ransomware | Cloud backup | 3-2-1 [backups](backups.md) with one copy unplugged, a tested restore, standard user | Defender ransomware protections on Windows | EDR, OneDrive versioning | MDR, advanced hunting |
 | 9 | Business email compromise and invoice fraud | None | Training. The free payment call-back rule from the [small business payments pack](scenarios.md#small-business-payments-pack) raises this to 2 | Same | Impersonation protection, DMARC, passkeys for people who approve payments | Simulation training for finance staff, automated email investigation |
-| 10 | Unsafe networks | Encrypted websites by default, built-in warnings | Encrypted filtering DNS | Defender network protection (rogue Wi-Fi and certificates) | Same | Secure web gateway for all traffic |
+| 10 | Unsafe networks | Encrypted websites by default, built-in warnings | Encrypted filtering DNS, an updated and [hardened router](home-network.md), smart devices on the guest network | Defender network protection (rogue Wi-Fi and certificates) | Same | Secure web gateway for all traffic |
 
 ## How to read it
 
@@ -63,6 +63,8 @@ Product names in this table come from the Microsoft worked example. Other platfo
 - Fake "prove you are human" pages that have you paste a command belong to row 2. You run the attacker's program yourself, so antivirus and a standard account often do not stop it. The rule in the [fake CAPTCHA pack](scenarios.md#fake-captcha-and-paste-this-command-pages) is the main defense below Tier 2.
 - No tier reaches "safe." A 3 means strong, not solved. Attackers change tactics, so re-score a few times a year.
 - The totals add ten rows as if they were equally important. They are not. Use the totals to compare tiers, and use your own weights to decide.
+- Row 8 assumes a real backup. A cloud sync folder alone scores 1. See [backups](backups.md).
+- Rows 2, 6, and 7 at Tier 0 and Tier 1 are settings done by hand. Tier 2 is where a tool enforces them. See [hardening devices](device-hardening.md).
 
 Charts built from these scores: [protection charts](protection-charts.md).
 

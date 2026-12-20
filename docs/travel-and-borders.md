@@ -8,6 +8,8 @@ This page covers both: scams aimed at travelers, and what to expect at border co
 
 *This is general guidance, not legal advice. Border rules differ by country, by your citizenship, and over time. Check the official government site for each country you enter, and ask a lawyer if you have a specific concern.*
 
+Not sure what a word means? See the [glossary](glossary.md).
+
 ## Before you go (30 minutes, free)
 
 1. **Back up your devices** and confirm the backup finished.
@@ -111,5 +113,7 @@ Do not wipe a device at the checkpoint. It draws attention and may be treated as
 - Raise your bank limits back if you lowered them.
 
 See also the short [travel pack](scenarios.md#travel-pack) and the [high-risk person pack](scenarios.md#high-risk-person-pack).
+
+See also: [backups](backups.md) and [physical security](physical-security.md).
 
 Back to the [README](../README.md).

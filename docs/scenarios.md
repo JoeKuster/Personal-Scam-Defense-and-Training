@@ -8,6 +8,8 @@ Find the situation that sounds like yours, then add the packs it lists.
 
 Two are for everyone, whatever the situation: the [family verification pack](#family-verification-pack) and the [fake CAPTCHA rule](#fake-captcha-and-paste-this-command-pages).
 
+Some worries have a full page instead of a pack: [backups and ransomware](backups.md), [home network and smart devices](home-network.md), [credit freezes](credit-freeze.md), [passkeys](passkeys.md), [hardening devices](device-hardening.md), [physical security](physical-security.md), and [using AI tools safely](ai-safety.md).
+
 ## Which packs fit which situation
 
 | Situation | Minimum tier | Packs to add | Consider moving up when |
@@ -81,7 +83,7 @@ A real hospital, police officer, or bank will be fine with you calling back. Ask
 
 If someone may be in danger right now, call your emergency number (911, 999, 112) yourself. If a caller says someone will be hurt if you hang up, have another person call or text your relative from a different phone while you stay on the line.
 
-No police force, court, or government office arrests, questions, or fines anyone over a phone or video call. None will tell you to stay on the line or to tell nobody. Nobody real asks you to move money to help an investigation.
+No police force, court, or government office demands payment or threatens arrest on a call you were not expecting. Real remote hearings exist, but notice comes by official letter or your own lawyer, and you can confirm by calling the court's main number yourself. None will tell you to stay on the line or to tell nobody. Nobody real asks you to move money to help an investigation.
 
 Read more: FTC on [family emergency scams](https://consumer.ftc.gov/articles/scammers-use-fake-emergencies-steal-your-money) and [impersonation scams](https://consumer.ftc.gov/articles/how-avoid-government-impersonation-scam).
 
@@ -132,6 +134,7 @@ Read more: [FCC on port-out fraud](https://www.fcc.gov/consumers/scam-alert/port
 3. **Block or approve app installs** if the person agrees. On iPhone, Screen Time can turn off installing apps, with the helper holding the Screen Time passcode (see the [iPhone guide](platforms/ios.md#limit-installs-without-a-reset)). On Android 16 or later, Advanced Protection blocks apps from outside the store (see the [Android guide](platforms/android.md#advanced-protection)). It can be paused, so it is a speed bump, not a lock.
 4. **Turn off notifications from the browser.** Many "virus" warnings are website notifications. In Chrome: Settings, Site settings, Notifications, then choose not to allow sites to send notifications. Other browsers have the same setting under Privacy or Websites.
 5. **Put the helper's number on the home screen** and print the [one-page guide](../training/one-page-guide.md).
+6. **Harden what is left.** Work through the short list in [hardening devices](device-hardening.md#every-device), and check that the [backup](backups.md) runs.
 
 ## Relationship and investment pack
 
@@ -172,6 +175,7 @@ If you are worried about someone else, lead with care, not proof. People defend 
 3. **Two-step sign-in on game and social accounts.** Stolen game accounts are a common first scam.
 4. **Have the sextortion talk early:** if anyone threatens to share a picture, stop replying, do not pay, keep the messages, and tell a parent. They will not be in trouble. In the US, report to the [NCMEC CyberTipline](https://www.missingkids.org/gethelpnow/cybertipline).
 5. **Age up the controls.** Loosen them as the child shows good judgment. The goal is a capable adult, not a locked phone.
+6. **Talk about AI chatbots and fake images.** See [AI tools: children and teens](ai-safety.md#children-and-teens) and [if someone makes a fake of you or your child](deepfakes.md#if-someone-makes-a-fake-of-you-or-your-child).
 
 Read more: [FBI on sextortion](https://www.fbi.gov/how-we-can-help-you/scams-and-safety/common-frauds-and-scams/sextortion).
 
@@ -189,6 +193,8 @@ Read more: [FBI on sextortion](https://www.fbi.gov/how-we-can-help-you/scams-and
 
 Read more: [FTC cybersecurity for small business](https://www.ftc.gov/business-guidance/small-businesses/cybersecurity). Tier 3 adds the technical side: see [Tier 3: Small business](tier-3-small-business.md).
 
+Three more low-cost steps for a business: [passkeys for anyone who approves payments](passkeys.md#for-a-small-business), [backups you have restored from](backups.md#for-a-small-business), and [AI rules for staff](ai-safety.md#for-a-small-business).
+
 ## High-risk person pack
 
 **Covers:** targeted account takeover, device theft with a known passcode, sophisticated phishing. **Cost:** free, plus about $50 to $60 for two security keys. **Time:** about two hours.
@@ -199,6 +205,7 @@ Read more: [FTC cybersecurity for small business](https://www.ftc.gov/business-g
 4. **Consider the extreme modes** if you believe you are personally targeted: [Lockdown Mode](https://support.apple.com/en-us/105120) on Apple devices, Advanced Protection on Android (see the [Android guide](platforms/android.md#advanced-protection)).
 5. **Remove your phone number as a recovery method** where a stronger option exists, and add the phone number pack. Do this only after both security keys are registered and you have tested signing in with each. If you lose every key and code, the account may be gone for good.
 6. **Reduce what is public** about you: home address, family names, and travel plans feed convincing scams.
+7. **Cover the rest:** [travel and border crossings](travel-and-borders.md), [physical security](physical-security.md), a [home network](home-network.md) with smart devices kept apart, and an offline [backup](backups.md).
 
 ## Travel pack
 

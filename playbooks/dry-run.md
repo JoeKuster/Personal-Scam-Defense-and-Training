@@ -15,4 +15,6 @@ Run the whole Tier 2 setup against test devices about a week before the protecte
 
 Budget about half a day. Fix anything that fails before booking the protected user's session.
 
+New to virtual machines? See [virtual machines in plain words](../docs/learning-labs.md#virtual-machines-in-plain-words).
+
 Back to the [README](../README.md).

@@ -17,6 +17,17 @@ Celebrate every scam the protected user reports. Never shame a click.
 
 Most items are from US agencies. The warning signs apply everywhere. Phone numbers and reporting sites in them are for the US.
 
+## Extra sessions (optional, any order)
+
+| Session | Item | Why |
+| --- | --- | --- |
+| A | Restore one file from your backup, then unplug the drive. [Backups](../docs/backups.md) | A backup nobody has tested is a hope |
+| B | Update the router and move smart devices to the guest network. [Home network](../docs/home-network.md) | The most neglected device in the house |
+| C | Add a passkey to the main email account. [Passkeys](../docs/passkeys.md) | A fake site cannot capture it |
+| D | Freeze credit (US), and read what monitoring cannot do. [Credit freezes](../docs/credit-freeze.md) | Free, and blocks a whole type of fraud |
+| E | Read [myths and marketing tricks](../docs/myths.md) and [using AI tools safely](../docs/ai-safety.md) | Fear sells, and AI gets things wrong |
+| F | Skim [what attackers are doing now](../docs/current-tactics.md), then re-score your matrix | Tactics change |
+
 ## Keep handy after month 6
 
 - [CISA advice for individuals and families](https://www.cisa.gov/audiences/individuals-and-families): recognize and report phishing, strong passwords, MFA, software updates.

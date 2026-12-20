@@ -25,6 +25,7 @@ Use this tier for a business with staff, customer data, invoices, or payments. B
 5. **Payments:** a written rule that any change to bank details is confirmed by a phone call to a known number, never by replying to the email. This is free and belongs in place before you buy anything. Email filtering does not help when a vendor's real mailbox has been broken into.
 6. **Backups:** OneDrive known folder move for laptops, plus a separate backup of Microsoft 365 data if the business cannot afford to lose it.
 7. **Training:** the [six-month curriculum](../training/curriculum.md) for everyone, plus a 15-minute session on invoice and payment fraud for anyone who pays bills.
+8. **Read alongside:** [passkeys for a small business](passkeys.md#for-a-small-business), [backups for a small business](backups.md#for-a-small-business), [how Conditional Access decides](device-hardening.md#linking-the-tools-together-conditional-access), [AI rules](ai-safety.md#for-a-small-business), and [physical security](physical-security.md#for-a-small-business).
 
 ## Licensing trap
 

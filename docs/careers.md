@@ -2,11 +2,15 @@
 
 ![](../assets/headers/docs-careers.svg)
 
+This page is for people who want to learn security as a skill or a job. To protect a household you do not need it. Go to [Start here](start-here.md).
+
 If helping your family stay safe made you curious about doing this for a living, this page is a starting map: the two main sides of the field, what to learn first, which training is worth paying for, and which certificates employers ask for.
 
 **Checked on 20 December 2026.** Prices, exam versions, and names change several times a year. Confirm on the provider's own site before you pay for anything.
 
 **An honest note on "hiring data."** Good public numbers exist for only a handful of certificates. This page shows those numbers, says where they come from, and marks everything else as judgment. Treat the tier list as a reasoned opinion with some data under it, not as a measurement.
+
+Not sure what a word means? See the [glossary](glossary.md).
 
 ## Blue team and red team
 
@@ -36,7 +40,7 @@ Read this before spending money.
 - **The pay is good once you are in.** The US Bureau of Labor Statistics lists information security analysts at a median of about $129,000 a year, with fast projected growth. See the [BLS outlook](https://www.bls.gov/ooh/computer-and-information-technology/information-security-analysts.htm).
 - **Getting the first job is hard.** "Millions of unfilled jobs" headlines describe demand for experienced people. In the 2026 ISC2 workforce study, 25 percent of respondents reported layoffs and 38 percent reported hiring freezes, and budget was cited slightly ahead of talent as the cause of shortages. ISC2 no longer publishes a single "workforce gap" number. See the [ISC2 2026 study](https://www.isc2.org/insights/2026/12/2026-isc2-cybersecurity-workforce-study).
 - **Entry-level postings are a small share.** Independent analyses put them at roughly 6 to 14 percent of security job adverts.
-- **AI is changing the first rung.** In the same ISC2 study, 69 percent said entry-level roles now need more advanced skills, and about half said AI is removing the routine tasks juniors used to learn on.
+- **AI is changing the first rung.** In the same ISC2 study, 69 percent said entry-level roles now need more advanced skills. About half (51 percent) said AI is removing on-the-job learning opportunities for newcomers, and the same share said AI has created entry-level opportunities that did not exist before.
 - **Security is often a second job in IT, not a first.** Help desk, system administration, and networking roles are the usual feeders. They pay less at the start and teach what security work rests on.
 - **Certificates open doors. They do not get you through them.** In one April 2026 sample of about 2,700 US security job adverts, three in four named no certificate at all, and about 7 percent strictly required one. See [the analysis](https://programs.com/resources/cybersecurity-certification-demand). Hiring managers increasingly use hands-on skills tests.
 
@@ -48,7 +52,7 @@ None of this means "do not try." It means: learn cheaply, build proof you can sh
 2. **Get comfortable in Linux and the command line.** [OverTheWire: Bandit](https://overthewire.org/wargames/) teaches it as a game.
 3. **Learn one scripting language.** Python is the usual choice.
 4. **Try both sides** on a guided platform: [TryHackMe](https://tryhackme.com/) has free beginner paths for defense and offense.
-5. **Do one capture-the-flag event.** [picoCTF](https://picoctf.org/) is free and built for beginners.
+5. **Do one capture-the-flag event (a contest of security puzzles).** [picoCTF](https://picoctf.org/) is free and built for beginners.
 6. **Map the roles.** The [NICCS Cyber Career Pathways Tool](https://niccs.cisa.gov/tools/cyber-career-pathways-tool) shows real job roles and what each needs.
 7. **Write up what you learn.** A short public write-up of each lab is the start of a portfolio.
 8. **Meet people.** Local [BSides](https://bsides.org/) conferences are cheap and welcoming. [WiCyS](https://www.wicys.org/) supports women in the field.
@@ -88,7 +92,7 @@ Two free offers that have ended, in case you see old advice: SANS Cyber Aces was
 | US CyberCorps Scholarship for Service | Free tuition in return for government service | You are a US student willing to work in government afterward. Funding has been uncertain, so check the current status |
 | Bootcamps | Often $10,000 to $20,000 | Rarely. See the caution below |
 
-**A caution on bootcamps.** Some are good. Many charge university-level prices for material available free or for a few hundred dollars, and some carry a university's name while being run by an outside company. In 2026, reporting documented a university-branded bootcamp that left students in debt, with no placement data collected. See the [Hechinger Report](https://hechingerreport.org/a-university-branded-boot-camp-promised-tech-jobs-it-delivered-only-debt/). Before paying, ask for audited job placement figures, who actually teaches, and what you would hold at the end. A "job guarantee" is a sales line.
+**A caution on bootcamps.** Some are good. Many charge university-level prices for material available free or for a few hundred dollars, and some carry a university's name while being run by an outside company. In October 2026, reporting documented a university-branded bootcamp that left students in debt, where at least one partner university had never collected job placement data. See the [Hechinger Report](https://hechingerreport.org/a-university-branded-boot-camp-promised-tech-jobs-it-delivered-only-debt/). Before paying, ask for audited job placement figures, who actually teaches, and what you would hold at the end. A "job guarantee" is a sales line.
 
 ## Certificates: what the data says
 
@@ -108,7 +112,7 @@ For every other certificate on this page, no reliable public count was found. A 
 
 One more piece of hard evidence: the US Department of Defense publishes a list (known as DoD 8140) of certificates that qualify people for its cyber work roles. Being on that list matters a great deal for US government and contractor jobs. Security+ qualifies for more roles than almost any other entry certificate.
 
-## The tier list
+## The tier list (opinion, with some data)
 
 Ranked by one question: **how much does this help you get hired, for what it costs?** It is not a ranking of how much you will learn.
 
@@ -146,7 +150,7 @@ Things that shift a placement:
 - **Paying yourself?** Expensive certificates move down a tier. Cheap ones with real labs move up.
 - **Outside the United States?** All of this data is from US adverts. Check adverts in your own country.
 
-Recent changes that old advice gets wrong: Microsoft retired its AZ-500 exam in August 2026. CompTIA released a new Security+ version in late 2026 and raised prices in June 2026. Always check which exam version is current before buying study material.
+Recent changes that old advice gets wrong: Microsoft retired its AZ-500 exam on 31 August 2026, with SC-500 as the replacement. CompTIA released a new Security+ version (SY0-801) in November 2026, with the older SY0-701 available until mid-2027, and raised prices in June 2026. Always check which exam version is current before buying study material.
 
 ## A sensible path for each side
 
@@ -196,5 +200,7 @@ Then give me a 90-day plan that uses free resources first.
 Recommend at most one certificate, and tell me which job adverts in my area ask for it. If you cannot check job adverts, say so and tell me how to check myself.
 Be honest about how hard the entry-level job market is. Do not promise an outcome.
 ```
+
+See also: [using AI tools safely](ai-safety.md) and [software I like](software-i-like.md).
 
 Back to the [README](../README.md).

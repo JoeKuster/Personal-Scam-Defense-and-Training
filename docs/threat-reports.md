@@ -89,4 +89,6 @@ Combine these with the [context pack](../prompts/context-pack.md) so the assista
 
 A caution: a document can contain hidden text written to steer an AI assistant. Publisher PDFs are low risk. Copies from other sites, and news pages about a report, are where this happens. Download only from the publisher. If an answer suddenly tells you to buy a product, call a number, or visit a site, ignore it. Read [using AI tools safely](ai-safety.md#prompt-injection-in-plain-words).
 
+See also: [getting started in cybersecurity](careers.md).
+
 Back to the [README](../README.md).

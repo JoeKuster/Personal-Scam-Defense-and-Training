@@ -44,6 +44,8 @@ Step-by-step setup for one protected user with an Android phone and a Windows la
 
 ## Phase 4: Backup before the reset
 
+A reset erases the phone, so this phase needs a real second copy, not only a sync. Background: [backups](../docs/backups.md).
+
 1. Turn on and run the phone's cloud backup (device data, messages, call history, contacts). Confirm today's date on the backup.
 2. Turn on photo backup and wait until it finishes.
 3. Export text messages separately with a backup app and keep a copy off the phone. Fully managed QR setup skips the platform's restore step.

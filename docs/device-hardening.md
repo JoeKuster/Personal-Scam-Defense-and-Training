@@ -6,6 +6,8 @@
 
 This page covers both, and where the line between them sits.
 
+Not sure what a word means? See the [glossary](glossary.md).
+
 ## What a security baseline is
 
 A **security baseline** is a published list of recommended settings for a device or program, written by the maker or by an independent body. It answers the question "what should this be set to?" so you do not have to work it out setting by setting.
@@ -17,7 +19,7 @@ A **security baseline** is a published list of recommended settings for a device
 | [CIS Benchmarks](https://www.cisecurity.org/cis-benchmarks) | Almost every system, phone, browser, and cloud service | Free to read as PDFs | Anyone who wants a thorough checklist. "Level 1" is the sensible everyday set |
 | [macOS Security Compliance Project](https://github.com/usnistgov/macos_security) | Mac | Free, from NIST | Helpers and businesses managing Macs |
 | Apple's and Google's own security guides | iPhone, iPad, Android | Free | Phones |
-| [Ubuntu Security Guide](https://documentation.ubuntu.com/security/compliance/usg/) | Ubuntu | Free for personal use with Ubuntu Pro | Linux servers and desktops |
+| [Ubuntu Security Guide](https://documentation.ubuntu.com/security/compliance/usg/) | Ubuntu | Free for personal use with Ubuntu Pro (up to 5 machines) | Linux servers and desktops |
 
 Three cautions:
 
@@ -33,9 +35,9 @@ Everything here is free and done by hand on each device. For the exact menu path
 
 1. **Automatic updates on,** for the system and the apps.
 2. **A screen lock,** with a PIN of six digits or more, or a strong password, and a short auto-lock time.
-3. **Full-disk encryption on.** Phones do this once a passcode is set. On computers, turn on BitLocker or Device Encryption (Windows) or FileVault (Mac). Keep the recovery key on paper.
+3. **Turn on disk encryption.** It scrambles the drive so a thief cannot read it. Phones do this once a passcode is set. On computers, turn on BitLocker or Device Encryption (Windows) or FileVault (Mac). Before you turn it on, or today if it is already on, find the recovery key and write it down on paper. On Windows it is usually saved to your Microsoft account. A firmware update or repair can ask for it without warning, and without it the data is gone.
 4. **Find-my-device on,** so a lost device can be locked or erased.
-5. **Daily use on a standard account, not an administrator account.** This one change blocks a large share of malware and most "just type your password to continue" tricks.
+5. **Daily use on a standard account, not an administrator account.** This one change blocks a large share of malware and most "just type your password to continue" tricks. First create a separate administrator account, sign in to it once, and save its password in your password manager. Only then change your daily account to standard. Never leave a computer with no administrator account you can sign in to.
 6. **Apps only from the official store** or the maker's own site.
 7. **Remove apps and browser add-ons you do not use.**
 8. **Built-in protection left on:** Windows Security, Gatekeeper and XProtect on Mac, Play Protect on Android.
@@ -47,14 +49,14 @@ Everything here is free and done by hand on each device. For the exact menu path
 | Device | The settings that matter most | Guide |
 | --- | --- | --- |
 | Windows | Standard user account, Smart App Control or reputation-based protection, BitLocker, Windows Hello, remote access tools removed, controlled folder access for ransomware | [Windows](platforms/windows.md) |
-| Mac | FileVault, Gatekeeper left at its default, standard user account, firewall on, automatic security responses on | [Mac](platforms/macos.md) |
+| Mac | FileVault, Gatekeeper left at its default, standard user account, firewall on, Background Security Improvements set to install automatically (called Rapid Security Responses before macOS 26) | [Mac](platforms/macos.md) |
 | iPhone and iPad | Stolen Device Protection, a longer passcode, app installs limited, unknown callers silenced. Lockdown Mode for people at high risk | [iPhone](platforms/ios.md) |
 | Android | Play Protect, installs from unknown sources off, theft protection, Advanced Protection where available | [Android](platforms/android.md) |
 | Linux | Automatic security updates, firewall on, no everyday use of the root account, disk encryption chosen at install | [Linux](platforms/linux.md) |
 
 ### Going further by hand on Windows
 
-On Windows Pro, a helper can apply Microsoft's baseline without any management service. The free [Security Compliance Toolkit](https://learn.microsoft.com/windows/security/operating-system-security/device-management/windows-security-configuration-framework/security-compliance-toolkit-10) includes the baseline settings and a tool to apply them to a single PC. This is a job for a confident helper, on a test PC first, with a backup taken beforehand.
+On Windows Pro, a helper can apply Microsoft's baseline without any management service. The free [Security Compliance Toolkit](https://learn.microsoft.com/windows/security/operating-system-security/device-management/windows-security-configuration-framework/security-compliance-toolkit-10) includes the baseline settings and a tool to apply them to a single PC. This is a job for a confident helper, on a test PC first, with a backup taken beforehand. There is no single undo button. Export the PC's current policy with the same tool first, and expect older printers, file sharing with old devices, and remote access to need settings relaxed. The baseline is not for Windows Home.
 
 ### The limits of doing it by hand
 
@@ -91,6 +93,8 @@ The real gain comes when the tools talk to each other.
 2. It marks the device as **compliant** or **not compliant**.
 3. The sign-in service checks that mark every time someone opens email or files.
 4. **Conditional Access** then decides: allow, ask for stronger sign-in, or block.
+
+![How Conditional Access decides: a device is checked for compliance, then the sign-in service allows, asks for stronger sign-in, or blocks](../assets/diagram-conditional-access.svg)
 
 The result: a device that is infected, out of date, or unknown is locked out of your email and files automatically, until it is fixed. A stolen password used from a stranger's laptop gets nowhere, because that laptop is not one of yours. This is [zero trust](home-network.md#the-idea-do-not-trust-a-device-because-of-where-it-is) working as intended: access depends on who you are and on the state of the device, checked each time.
 

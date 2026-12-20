@@ -72,6 +72,9 @@ quadrantChart
     Sign-in tied to device health: [0.66, 0.80]
     Trusted-helper rule: [0.14, 0.74]
     Credit freeze and bank alerts: [0.06, 0.84]
+    Unplugged backup drive: [0.20, 0.82]
+    Passkeys on main accounts: [0.08, 0.78]
+    Router update and guest network: [0.09, 0.52]
     Family code word: [0.05, 0.66]
     Managed endpoint protection: [0.50, 0.70]
     EDR: [0.70, 0.68]
@@ -92,6 +95,7 @@ Find the protected user's current tier, then look at the lowest scores left in t
 | If you are at | Threats still weak | Next best control |
 | --- | --- | --- |
 | Tier 0 | Pop-ups, remote-access takeover, phishing | Trusted-helper rule, filtering DNS, password manager |
+| Tier 0 or 1 | Ransomware and data loss, unsafe networks, account takeover | A [backup](backups.md) drive you unplug, a [hardened router](home-network.md), and [passkeys](passkeys.md) on email and bank |
 | Any tier | Impersonation calls, payment pressure, identity theft, phone number takeover, fake shops and jobs | The free [scenario packs](scenarios.md). The packs in the matrix raise the conversation-scam score from 5 to 12 out of 18 |
 | Tier 1 | Malicious apps, remote-access takeover | Managed devices with approved apps only (Tier 2) |
 | Tier 2 | Business email compromise | For a business: the free payment call-back rule first, then Tier 3 email protection. For a family: training is enough |

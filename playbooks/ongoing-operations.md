@@ -12,6 +12,8 @@ About 30 minutes a week and an hour a month per protected user at Tier 2.
 | Monthly | Send the month's training item, check that each device still checks in, check compliance and patch levels, accept new app permissions in the managed store, test remote assist |
 | Quarterly | Review the app allow-list, check each device is still on the maker's update list, review who has admin rights |
 | Quarterly | Re-score the [protection matrix](../docs/protection-matrix.md#build-your-own-matrix) |
+| Quarterly | Check the router for updates and look over its list of connected devices (see [home network](../docs/home-network.md)) |
+| Twice a year | Restore one file from each backup (see [backups](../docs/backups.md)) |
 | Yearly | Renew or cancel licenses and services, re-run the device health check, decide whether to move up or down a tier, and review the arrangement with the protected user (see [checks on the helper](../docs/methodology.md#checks-on-the-helper)) |
 
 Back to the [README](../README.md).

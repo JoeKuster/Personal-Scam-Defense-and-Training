@@ -31,6 +31,11 @@ All prices are US list prices per user, checked in December 2026. They exclude t
 | RustDesk Server Pro Individual | $11.88 per month, billed annually | Self-hosted remote assist with audit log, access control, 2FA | [RustDesk pricing](https://rustdesk.com/pricing) |
 | Small cloud VM (for self-hosting) | About $4 to $6 per month for the smallest sizes | Optional | [DigitalOcean](https://www.digitalocean.com/pricing/droplets), [Hetzner](https://www.hetzner.com/cloud) |
 | Password manager family plan | Varies by vendor; check current pricing | Tier 1 | Vendor sites |
+| External backup drive | About $60 to $100, one time | Tier 1 | [backups](backups.md) |
+| Two hardware security keys | About $50 to $60, one time | High-risk person pack | [passkeys](passkeys.md) |
+| Router hardening, guest network, passkeys, credit freeze (US) | $0 | Tier 0 and Tier 1 | [home network](home-network.md), [credit freezes](credit-freeze.md) |
+| Paid credit monitoring or identity protection | $10 to $30 a month. Optional | Not required at any tier | [credit freezes](credit-freeze.md#what-monitoring-cannot-do) |
+| Practice accounts and lab software | $0 for the options listed | Learning | [learning labs](learning-labs.md) |
 | Training content | $0 | All tiers | [training/curriculum.md](../training/curriculum.md) |
 
 ## Per-user totals used in the charts

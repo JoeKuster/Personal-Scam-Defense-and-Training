@@ -12,6 +12,8 @@ This is the software and hardware the author of this guide uses regularly. It is
 - **Most of the protection in this guide needs none of these.** [Tier 0](tier-0-foundation.md) is free and uses what is already on your devices. For other options in each category, see [alternatives](alternatives.md) and [free tools](free-tools.md).
 - **Checked December 2026.** Products, plans, and prices change.
 
+Not sure what a word means? See the [glossary](glossary.md).
+
 ## Accounts and passwords
 
 | Tool | What it is | Why it is here | Free option |
@@ -32,7 +34,7 @@ The worked example in this guide uses a Microsoft tenant. See [the Microsoft ten
 
 | Tool | What it is | Why it is here | Free option |
 | --- | --- | --- | --- |
-| The security tools in [Microsoft 365 E7](https://www.microsoft.com/security/pricing/enterprise/security-suites) | Microsoft's top enterprise bundle: Microsoft 365 E5 security (Defender, Entra, Intune, Purview), the Entra Suite, Copilot, and tools for governing AI agents | One connected set of identity, device, email, and data protection. It is far more than a family needs. A household or small team gets the core of it in Microsoft 365 Business Premium. See [costs](costs.md) | No. Windows Security and a free Microsoft account cover a single home PC |
+| The security tools in [Microsoft 365 E7](https://www.microsoft.com/security/pricing/enterprise/security-suites) | Microsoft's top enterprise bundle: Microsoft 365 E5 security (Defender, Entra, Intune, Purview), the Entra Suite, Copilot, and Agent 365 for governing AI agents | One connected set of identity, device, email, and data protection. It is far more than a family needs. A household or small team gets the core of it in Microsoft 365 Business Premium. See [costs](costs.md) | No. Windows Security and a free Microsoft account cover a single home PC |
 | [Microsoft Zero Trust guidance](https://learn.microsoft.com/security/zero-trust/zero-trust-overview) | Free documentation and deployment plans | A clear order of work for identity, devices, network, and data | Free |
 | [Zero Trust Assessment](https://learn.microsoft.com/security/zero-trust/assessment/overview) | A free tool that reads a Microsoft 365 tenant's settings and reports what to fix | A concrete, prioritized list in place of guesswork. It is a community project maintained by Microsoft staff, not a supported product, and it only reads settings | Free |
 
@@ -42,8 +44,8 @@ A candid note on what this stack is like to live with is in [hardening devices](
 
 | Tool | What it is | Why it is here | Free option |
 | --- | --- | --- | --- |
-| [Wiz](https://www.wiz.io/) | Cloud security platform that finds exposed and misconfigured cloud resources | Shows which cloud weaknesses an attacker could actually reach. An enterprise tool, not for home use | No |
-| [Patch My PC](https://patchmypc.com/) | Keeps third-party Windows programs updated, for managed fleets and for single PCs | Unpatched everyday programs are a common way in. See [keeping everything updated](home-network.md#keeping-everything-updated-without-the-chore) | The [Home Updater](https://patchmypc.com/product/home-updater/) is free for personal use |
+| [Wiz](https://www.wiz.io/) | Cloud security platform, now part of Google Cloud, that finds exposed and misconfigured resources across the major clouds | Shows which cloud weaknesses an attacker could actually reach. An enterprise tool, not for home use | No |
+| [Patch My PC](https://patchmypc.com/) | Keeps third-party Windows programs updated, for managed fleets and for single PCs | Unpatched everyday programs are a common way in. See [keeping everything updated](home-network.md#keeping-everything-updated-without-the-chore) | The [Home Updater](https://patchmypc.com/product/home-updater/) is free |
 
 ## Browsing and search
 
@@ -67,7 +69,7 @@ Read [using AI tools safely](ai-safety.md) before connecting any of these to you
 | --- | --- | --- | --- |
 | [Claude](https://claude.ai/) | AI assistant from Anthropic | Learning, drafting, checking a suspicious message, and working through this guide with the [prompts](../prompts/README.md) | Free plan |
 | [ChatGPT](https://chatgpt.com/) | AI assistant from OpenAI | The same uses. A second assistant is a useful cross-check on the first | Free plan |
-| [Hermes Agent](https://hermes-agent.nousresearch.com/) | Open-source AI agent from Nous Research that runs on your own machine and can use local models | Private or sensitive work can stay on hardware you control. An agent that can act for you needs the cautions in [agents and connectors](ai-safety.md#ai-agents-browser-assistants-and-connectors) | Free and open source |
+| [Hermes Agent](https://hermesagent.com/) | Open-source AI agent from Nous Research that runs on your own machine and can use local models | Private or sensitive work can stay on hardware you control. An agent that can act for you needs the cautions in [agents and connectors](ai-safety.md#ai-agents-browser-assistants-and-connectors) | Free and open source |
 | [Plaud](https://www.plaud.ai/) | AI voice recorder and note-taker | Turning meetings and thoughts into notes. Tell people before you record, check the law where you are, and never record a passphrase or account details. See [AI note-takers](ai-safety.md) | Paid hardware, with a limited free plan |
 
 ## Notes and work
@@ -95,5 +97,7 @@ To try many of these for free, see [learning labs](learning-labs.md).
 - **Not an endorsement by anyone but the author.** No vendor asked to be listed.
 - **Not a claim that these are the best.** Good alternatives exist for every row.
 - **Not a promise of safety.** No product stops a phone call. The habits in this guide do the real work.
+
+I do not get paid for this guide or for anything on this list. If you would like to support the author, see [support this project](../README.md#support-this-project).
 
 Back to the [README](../README.md).

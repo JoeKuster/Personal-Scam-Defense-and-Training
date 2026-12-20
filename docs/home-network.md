@@ -6,6 +6,8 @@ Every device on your home network can see, and be seen by, the others. A cheap c
 
 None of this replaces the [two rules](methodology.md#the-two-rules). Most losses come from a phone call or a message, not from a hacked light bulb. Do [Tier 0](tier-0-foundation.md) first. This page is for when the basics are done.
 
+Not sure what a word means? See the [glossary](glossary.md).
+
 ## The idea: do not trust a device because of where it is
 
 The old model was a castle wall: anything inside the home network was trusted. The current model is called **zero trust**. In plain words:
@@ -22,7 +24,7 @@ The router is the front door of the home network. Every device sits behind it, a
 
 **Keep it updated**
 
-1. **Open the router's app or settings page** and find "firmware update." Install whatever is offered.
+1. **Open the router's app or settings page** and find "firmware update" (firmware is the router's built-in software). Install whatever is offered.
 2. **Turn on automatic updates** if the router has the setting. Many newer routers do.
 3. **If it has no automatic updates, check by hand four times a year.** Put it in your calendar.
 4. **Find its end-of-support date** on the maker's site. A router that no longer gets updates should be replaced, however well it still works. It cannot be quarantined, because it is the thing doing the quarantining.
@@ -34,12 +36,12 @@ The router is the front door of the home network. Every device sits behind it, a
 | Do this | Why |
 | --- | --- |
 | Change the router's admin password to a long, unique one, saved in your password manager | The default is printed in manuals and known to attackers. This is not the Wi-Fi password |
-| Use WPA3, or WPA2 if a device cannot manage WPA3. Never WEP or "open" | Older settings can be broken in minutes |
+| Set Wi-Fi security to WPA3 (the newest lock for Wi-Fi), or WPA2 if a device cannot connect. Never WEP or "open" | Older settings can be broken in minutes |
 | Set a long Wi-Fi password, and change it if many people have had it | Anyone with it is inside your network |
-| Turn off remote management (also called remote administration or web access from WAN) | The settings page should be reachable only from inside your home |
+| Turn off remote management (also called remote administration, or web access from WAN, meaning from the internet) | The settings page should be reachable only from inside your home |
 | Turn off WPS, the push-button or PIN pairing feature | The PIN method is easy to break |
 | Turn off UPnP unless something you need depends on it | It lets any device open a door from the internet without asking |
-| Remove any port forwarding rules you do not recognize | Each one is a door from the internet to a device |
+| Remove any port forwarding rules you do not recognize (a port forward lets the internet reach one device in your home) | Each one is a door from the internet to a device |
 | Turn on the guest network for visitors and smart devices | See Level 1 below |
 | Set a filtering DNS service on the router | Every device on the Wi-Fi is then covered. See [free tools](free-tools.md#filtering-dns-blocks-scam-sites-in-every-app) |
 | Look at the list of connected devices and name the ones you know | An unknown device stands out once the rest are named |
@@ -60,7 +62,7 @@ Almost every home router has a "guest network" setting. It creates a second Wi-F
 
 That is most of the benefit for almost no effort.
 
-**What may stop working.** Casting from a phone to a TV, and printing, rely on devices finding each other. If that breaks, either join your phone to the guest network for a moment, or leave the printer or TV on the main network and accept that trade.
+**What may stop working.** Casting from a phone to a TV, printing, speaker groups, and smart home hubs (including Home Assistant and Matter controllers) rely on devices finding each other. With client isolation on, a hub cannot reach its own devices, so keep a hub and the devices it controls on one network with isolation off for that network. Most smart devices also need your phone on the same network during first setup. Game consoles may show a strict NAT type or lose party chat with UPnP off; turn UPnP back on for that reason alone if you need it. If that breaks, either join your phone to the guest network for a moment, or leave the printer or TV on the main network and accept that trade.
 
 ## Level 2: several separate networks (an afternoon)
 
@@ -94,11 +96,11 @@ Every device has an end-of-support date, after which its maker stops fixing secu
 1. **Find the date.** The maker's support page lists it. [endoflife.date](https://endoflife.date/) collects dates for many products in one place.
 2. **Replace it if it holds or touches anything important.** A phone, a computer, a router, or anything used for email or banking should not be used past its end date. For a Windows 10 PC, see the [Windows guide](platforms/windows.md).
 3. **If you keep it, quarantine it.** Put it on the guest or quarantine network. Sign out of your accounts on it. Remove saved passwords and payment cards.
-4. **Cut its internet access if it works without it.** An old printer, a music player, or a retro game console often does.
+4. **Cut its internet access if it works without it.** An old printer, a music player, or a retro game console often does. Do this only for devices that are truly past their end date. A device that still gets updates needs the internet to fetch them, so put it on the smart home or guest network instead.
 5. **The router is the exception that cannot be quarantined.** An out-of-date router protects nothing behind it. Replace it first.
 6. **Wipe a device before you sell, give away, or recycle it.**
 
-Before buying a new smart device, check how long the maker promises updates. A device with no stated update period should be assumed to have none. In the US, look for the [Cyber Trust Mark](https://www.fcc.gov/CyberTrustMark) label as it appears on products.
+Before buying a new smart device, check how long the maker promises updates. A device with no stated update period should be assumed to have none. In the US, the FCC's [Cyber Trust Mark](https://www.fcc.gov/CyberTrustMark) label is planned, but as of December 2026 no labeled products were on sale, so do not wait for it.
 
 ## Keeping everything updated without the chore
 
@@ -110,7 +112,7 @@ Most successful attacks on devices use flaws that already had a fix available. U
 
 | Device | Where |
 | --- | --- |
-| Windows | Settings > Windows Update. Also turn on "Receive updates for other Microsoft products" |
+| Windows | Settings > Windows Update. Under Advanced options, also turn on "Receive updates for other Microsoft products" |
 | Mac | System Settings > General > Software Update > Automatic Updates. Turn on every switch |
 | iPhone and iPad | Settings > General > Software Update > Automatic Updates |
 | Android | Settings > System > Software update, and the Play Store's auto-update for apps |
@@ -127,7 +129,7 @@ Most successful attacks on devices use flaws that already had a fix available. U
 
 **6. Check end dates once a year** and plan replacements, starting with the router and the oldest phone.
 
-**When a flaw makes the news:** you do not need to follow security news. If you want one reliable signal, the US government's [Known Exploited Vulnerabilities catalog](https://www.cisa.gov/known-exploited-vulnerabilities-catalog) lists flaws that criminals are using right now. If a product you own is on it, update that day.
+**When a flaw makes the news:** you do not need to follow security news. If you want one reliable signal, the US government's [Known Exploited Vulnerabilities catalog](https://www.cisa.gov/known-exploited-vulnerabilities-catalog) lists flaws that are known to have been used in real attacks. If a product you own is on it, update that day.
 
 **For helpers:** a family's devices are easier to keep current when you can see them. [Tier 2](tier-2-managed-family.md) and above cover remote help and managed updates.
 
@@ -160,5 +162,7 @@ Then sort my devices into trusted, smart home, guest, and quarantine groups, and
 Tell me which devices are probably past their end-of-support date and how I can check.
 Do not tell me to buy anything unless I ask.
 ```
+
+See also: [backups](backups.md), [hardening devices](device-hardening.md), and [physical security](physical-security.md).
 
 Back to the [README](../README.md).

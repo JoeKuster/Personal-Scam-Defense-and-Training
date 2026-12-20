@@ -3,6 +3,8 @@
 ![](../assets/headers/docs-methodology.svg)
 
 This method protects non-technical people with layers that are cheap first and stronger later. It assumes one **trusted helper** (a family member, friend, or IT provider) looks after one or more **protected users**.
+![Five tiers of protection, from a free foundation to an enterprise program. Most households need only the first two](../assets/diagram-tiers.svg)
+
 
 ## Principles
 
@@ -59,6 +61,8 @@ So: no single fix, no perfect safety, and no reason for despair. A handful of la
 
 These ten reach a person through a device, so technology can block them. Six more happen mostly in conversation (impersonation calls, romance and investment scams, payment pressure, identity theft, phone number takeover, and fake shops or jobs). They are scored separately in [part 2 of the protection matrix](protection-matrix.md#part-2-scams-that-happen-in-conversation) and handled by the free [scenario packs](scenarios.md).
 
+For what these threats look like this year, see [what attackers are doing now](current-tactics.md). For claims that are not true, see [myths and marketing tricks](myths.md).
+
 ## Two kinds of upgrade
 
 - **Up a tier:** more technical control, more cost, more helper time. Do this when a device threat stays weak.
@@ -69,7 +73,7 @@ Most households should go sideways before they go up.
 ## Choosing a tier
 
 ```mermaid
-%%{init: {'theme':'base','themeVariables':{'primaryColor':'#111a2e','primaryTextColor':'#e6f1ff','primaryBorderColor':'#00e5ff','lineColor':'#ff2bd6','secondaryColor':'#16213a','tertiaryColor':'#0a0e17','edgeLabelBackground':'#111a2e','clusterBkg':'#0a0e17','clusterBorder':'#ff2bd6','titleColor':'#00e5ff','fontFamily':'monospace'}}}%%
+%%{init: {'theme':'base','themeVariables':{'primaryColor':'#11111f','primaryTextColor':'#e8e8f5','primaryBorderColor':'#5ab3ff','lineColor':'#9664ff','secondaryColor':'#1a1a2e','tertiaryColor':'#050510','edgeLabelBackground':'#11111f','clusterBkg':'#050510','clusterBorder':'#9664ff','titleColor':'#5ab3ff','fontFamily':'Inter, Segoe UI, system-ui, sans-serif'}}}%%
 flowchart TD
     A["Start: one protected user"] --> B{"Is every device still<br/>getting security updates?"}
     B -- No --> C["Replace or retire the device<br/>(see device health check)"]

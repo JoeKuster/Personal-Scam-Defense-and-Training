@@ -6,6 +6,8 @@ A credit freeze is one of the few security steps that is free, takes under an ho
 
 This page describes the United States. Other countries have different systems. See the note at the end.
 
+Not sure what a word means? See the [glossary](glossary.md).
+
 ## What a credit freeze is
 
 When someone applies for a loan or a credit card in your name, the lender checks your file at a credit bureau. A freeze tells the bureau to refuse that check. With no check, most lenders will not open the account.
@@ -19,7 +21,7 @@ When someone applies for a loan or a credit card in your name, the lender checks
 
 1. **Freeze at all three main bureaus.** Each is separate, so one is not enough.
    - [Equifax](https://www.equifax.com/personal/credit-report-services/credit-freeze/)
-   - [Experian](https://www.experian.com/freeze/center.html)
+   - [Experian](https://www.experian.com/help/credit-freeze/)
    - [TransUnion](https://www.transunion.com/credit-freeze)
 2. **Type each address yourself, or use the links from the [FTC's explainer](https://consumer.ftc.gov/articles/what-know-about-credit-freezes-fraud-alerts).** Do not search for them. Adverts for look-alike sites are common.
 3. **Decline the paid extras.** Each bureau will offer a paid "lock" or monitoring plan on the way. The free freeze is what the law gives you, and it is enough.
@@ -29,9 +31,9 @@ When someone applies for a loan or a credit card in your name, the lender checks
 **Going further:**
 
 - **Smaller bureaus:** [Innovis](https://www.innovis.com/personal/securityFreeze), [ChexSystems](https://www.chexsystems.com/security-freeze) (used when opening bank accounts), and NCTUE (phone and utility accounts).
-- **Children:** a parent can freeze a child's file. Children are attractive targets because nobody checks for years.
+- **Children:** a parent or guardian can freeze the file of a child under 16 for free. Each bureau has its own process for minors, which usually means posting copies of documents. At 16 and 17 a teenager can request their own freeze. Children are attractive targets because nobody checks for years.
 - **A relative you care for,** with their agreement or legal authority.
-- **Tax identity PIN:** the [IRS Identity Protection PIN](https://www.irs.gov/identity-theft-fraud-scams/get-an-identity-protection-pin) stops someone filing a tax return in your name. A credit freeze does not.
+- **Tax identity PIN:** the [IRS Identity Protection PIN](https://www.irs.gov/identity-theft-fraud-scams/get-an-identity-protection-pin) stops someone filing a tax return in your name. A credit freeze does not. A new PIN is issued each calendar year. The IRS online tool closes for maintenance each winter (from 16 November 2026 to mid-January 2027), so if the link is not working, try again in late January.
 - **Claim your own accounts** at the IRS and Social Security before someone else does.
 
 ## Freeze, lock, fraud alert, monitoring: the difference
@@ -42,7 +44,7 @@ When someone applies for a loan or a credit card in your name, the lender checks
 | --- | --- | --- | --- |
 | **Credit freeze** | Blocks most new credit in your name | Free by law | Do this |
 | **Credit lock** | Much the same, as a bureau's own product with an app switch | Often paid, with fewer legal protections | Not needed if you have a freeze |
-| **Fraud alert** | Asks lenders to verify your identity before opening credit. Lasts one year, or seven for confirmed victims | Free | Useful after a theft. Weaker than a freeze |
+| **Fraud alert** | Asks lenders to verify your identity before opening credit. Lasts one year and can be renewed, or seven years for confirmed victims. Active-duty military can place a one-year alert | Free | Useful after a theft. Weaker than a freeze |
 | **Credit monitoring** | Tells you after something has changed on your file | Free versions exist. Paid plans cost $10 to $30 a month | Optional. See below |
 | **Identity theft protection plans** | Monitoring, plus help and insurance after a theft | $10 to $30 a month or more | Optional. Read what the insurance really covers |
 

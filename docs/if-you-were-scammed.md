@@ -32,6 +32,8 @@ Steps 1 to 10 work in any country. Phone numbers and reporting sites marked (US)
 10. **Write down what happened** while you remember: dates, amounts, phone numbers, names, screenshots. Reports and banks will ask for it.
 11. **If you shared your Social Security number or other identity details (US),** go to [IdentityTheft.gov](https://www.identitytheft.gov/) for a step-by-step recovery plan, and freeze your credit (see the [money and identity pack](scenarios.md#money-and-identity-pack)).
 
+12. **If your files were locked and a ransom note appeared,** do not pay, and do not plug in your backup drive. Follow [if ransomware hits](backups.md#if-ransomware-hits).
+
 ## This week: report it
 
 Reporting helps investigators and sometimes helps you recover money. The full guide, by scam type and by country, is in [How to report a scam](reporting.md).
@@ -48,7 +50,7 @@ The FTC has a plain-language walkthrough: [What to do if you were scammed](https
 
 ## Watch out for the second scam
 
-After a loss, expect a second wave. **Anyone who contacts you first about getting your money back is part of the scam,** with or without a fee, even if they know your case number, the amount, or the scammer's name. They know because they are often the same people.
+After a loss, expect a second wave. **Treat anyone who contacts you first about getting your money back as part of the scam,** with or without a fee, even if they know your case number, the amount, or the scammer's name. They know because they are often the same people.
 
 That includes callers who say they are your bank's fraud team, the police, the FBI, a lawyer, or a court. Real agencies do not phone to say money was recovered. They do not ask you to verify a bank sign-in, to move the money you have left, or to help catch a criminal by sending money.
 
@@ -66,6 +68,8 @@ Losing money to a scam is stressful, and many people feel embarrassed. You did n
 ## Then rebuild
 
 When things are calm, start at [Start here](start-here.md) and work through Tier 0 and Tier 1. If a remote tool was installed or the same thing keeps happening, read [Tier 2](tier-2-managed-family.md).
+
+Three rebuild steps matter most after a loss: put a [passkey](passkeys.md) on your email and bank, [freeze your credit](credit-freeze.md#how-to-do-it-about-30-minutes) (US), and set up a [backup](backups.md) you can unplug. If a cloned voice or fake video was used, read [deepfakes](deepfakes.md).
 
 ## Outside the United States
 

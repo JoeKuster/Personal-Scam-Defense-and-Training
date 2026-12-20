@@ -9,7 +9,7 @@
 | Control | Why | Low-cost options |
 | --- | --- | --- |
 | Password manager | Stops password reuse and fills passwords only on the real site | A family plan the helper already pays for, or the one built into the phone or browser |
-| Multi-factor authentication on key accounts | A stolen password alone is no longer enough | Authenticator app or passkeys on email, bank and the main Google, Apple or Microsoft account |
+| Two-step sign-in (also called MFA or 2FA) on key accounts | A stolen password alone is no longer enough | Authenticator app or passkeys on email, bank and the main Google, Apple or Microsoft account |
 | Filtering DNS | Blocks known phishing, malware and ad domains in every app, not only the browser | Hosted filtering DNS (for example NextDNS, about $19.90 per year for unlimited queries), or a free malware-only resolver such as Quad9 |
 | One safe browser | Fewer places for scam pop-ups to live | One browser with built-in ad and tracker blocking, set as the default; remove the others where possible |
 | Message scam protection | Catches scam texts before they are read | Spam and scam protection in the phone's messaging app |
@@ -34,7 +34,7 @@
 ## Steps
 
 1. Set up the password manager. If you chose the one built into the phone or browser, you are done. If you chose a separate app, move saved browser passwords into it and then turn off the browser's own password saving, so there is only one place to look.
-2. Turn on MFA (two-step sign-in) for email, banking and the main platform account. Print the backup codes for each account and keep them with important papers. Turn on backup inside the authenticator app.
+2. Turn on two-step sign-in for email, banking and the main platform account. Print the backup codes for each account and keep them with important papers. Turn on backup inside the authenticator app.
 3. Configure filtering DNS on every device, and turn on its security protections and one ad and tracker list.
 4. Pick one browser, set it as the default, and remove or disable the others where the platform allows. In its settings, block websites from asking to send notifications. Many fake virus warnings arrive that way.
 5. Turn on spam and scam protection in the messaging app.
@@ -44,7 +44,7 @@
 ## Exit check
 
 - [ ] One password manager in use, and only one.
-- [ ] MFA on email, bank and platform account, with backup codes printed.
+- [ ] Two-step sign-in on email, bank and platform account, with backup codes printed.
 - [ ] The provider's test page shows the filtering DNS is active on every device.
 - [ ] The protected user is a standard user on every computer.
 - [ ] The one-page guide is printed and the protected user can repeat both rules.
@@ -72,7 +72,7 @@ The full list is in [free tools](free-tools.md).
 
 ## Home network
 
-Update the router, change its admin password, and turn off remote management, WPS, and UPnP. Move smart devices (TVs, speakers, cameras, plugs) to the router's guest network, and turn on automatic updates everywhere. All of it is free. See [home network, smart devices, and updates](home-network.md).
+Update the router, change its admin password, and turn off three risky router features (remote management, WPS, and UPnP, each explained on the linked page). Move smart devices (TVs, speakers, cameras, plugs) to the router's guest network, and turn on automatic updates everywhere. All of it is free. See [home network, smart devices, and updates](home-network.md).
 
 ## Backups
 

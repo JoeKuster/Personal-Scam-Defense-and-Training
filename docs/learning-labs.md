@@ -2,6 +2,8 @@
 
 ![](../assets/headers/docs-learning-labs.svg)
 
+This page is for people who want to learn security as a skill or a job. To protect a household you do not need it. Go to [Start here](start-here.md).
+
 Reading about security settings only goes so far. The quickest way to understand a tool is to break it somewhere safe. This page lists free and low-cost places to practice, explains virtual machines, and sketches a home lab you can build in stages.
 
 **The one rule:** practice on things you own, or on labs built for practice. Never test on an employer's systems, a family member's accounts, or anyone else's network without written permission. See [the one rule for red-team learning](careers.md#the-one-rule-for-red-team-learning).
@@ -10,13 +12,15 @@ Reading about security settings only goes so far. The quickest way to understand
 
 **Checked December 2026.** Free plans and trial terms change often. Confirm on the provider's page.
 
+Not sure what a word means? See the [glossary](glossary.md).
+
 ## Practice accounts and free plans
 
 ### Microsoft
 
 | What | What you get | Cost and catch |
 | --- | --- | --- |
-| [Microsoft 365 Developer Program](https://learn.microsoft.com/office/developer-program/microsoft-365-developer-program) | A sandbox Microsoft 365 E5 tenant with 25 user licenses and sample data: Entra, Intune, Defender, and Purview to configure freely | Free, **but not open to everyone.** Microsoft currently limits the sandbox to Visual Studio Professional or Enterprise subscribers, certain partner program members, and organizations with Premier or Unified Support. Joining and checking takes a few minutes |
+| [Microsoft 365 Developer Program](https://learn.microsoft.com/office/developer-program/microsoft-365-developer-program) | A practice copy of Microsoft 365 for business (called a sandbox tenant) with 25 user licenses and sample data: Entra, Intune, Defender, and Purview to configure freely | Free, **but not open to everyone.** Microsoft currently limits the sandbox to Visual Studio Professional or Enterprise subscribers, certain partner program members, and organizations with Premier or Unified Support. Joining and checking takes a few minutes. Setup requires linking a billing account (the sandbox itself stays free), and a sandbox lasts up to 90 days before it may need to be rebuilt, so do not keep anything in it you cannot recreate |
 | Microsoft 365 Business Premium trial | A real tenant with Entra ID P1, Conditional Access, Intune, and Defender for Business. The same plan as this guide's [worked example](microsoft-tenant-example.md) | Free for one month, then paid. Needs a payment card. Set a reminder to cancel |
 | [Azure free account](https://azure.microsoft.com/free) | Credit for the first month, plus a set of always-free services. Enough to try Microsoft Sentinel and Defender for Cloud | Needs a payment card. Set a spending alert on day one |
 | [Microsoft Learn](https://learn.microsoft.com/en-us/training/) | Free courses, some with built-in sandboxes that need no account of your own | Free |
@@ -27,7 +31,7 @@ Reading about security settings only goes so far. The quickest way to understand
 
 | What | What you get | Cost and catch |
 | --- | --- | --- |
-| [Cloudflare](https://www.cloudflare.com/plans/zero-trust-services/) | A free Zero Trust plan for small teams: put a sign-in check in front of a private app, and filter DNS for your devices | Free plan, with user limits |
+| [Cloudflare](https://www.cloudflare.com/plans/zero-trust-services/) | A free Zero Trust plan for small teams: put a sign-in check in front of a private app, and filter DNS for your devices | Free plan for up to 50 users |
 | [Tailscale](https://tailscale.com/pricing) | A private network between your own devices, with access rules you can practice writing | Free personal plan |
 | [Bitwarden](https://bitwarden.com/) and [1Password](https://1password.com/) | Password manager practice: vaults, sharing, passkeys, and emergency access | Bitwarden has a free plan. 1Password has a free trial |
 | [pfSense](https://www.pfsense.org/download/) | A full firewall you can run as a virtual machine and practice rules on | Community edition is free |
@@ -35,7 +39,7 @@ Reading about security settings only goes so far. The quickest way to understand
 | [Ubuntu](https://ubuntu.com/download) | A free operating system for lab servers and desktops | Free |
 | [Wiz](https://www.wiz.io/demo) | A guided demo of a cloud security platform | Demo only. An enterprise product |
 | [AWS Free Tier](https://aws.amazon.com/free/) and [Google Cloud free tier](https://cloud.google.com/free) | Cloud practice outside Microsoft | Need a payment card. Set a budget alert first |
-| [Okta developer account](https://developer.okta.com/) | An identity service to practice single sign-on and sign-in policies | Free for development |
+| [Okta developer account](https://developer.okta.com/) | An identity service to practice single sign-on and sign-in policies | Free (the Integrator Free Plan) |
 | [Ollama](https://ollama.com/) | Run an AI model on your own computer, to learn how assistants behave without sending data anywhere | Free. Needs a reasonably capable computer |
 
 ### Hands-on security practice
@@ -62,8 +66,8 @@ A VM is not a perfect cage. Do not run real malware in a home lab, and do not tr
 | Tool | Runs on | Cost | Notes |
 | --- | --- | --- | --- |
 | [Hyper-V](https://learn.microsoft.com/en-us/windows-server/virtualization/hyper-v/get-started/install-hyper-v) | Windows 11 Pro, Enterprise, and Education. Windows Server | Included | Built in. Turn it on under "Turn Windows features on or off." Not available on Windows 11 Home |
-| [VirtualBox](https://www.virtualbox.org/) | Windows, Mac (Intel), Linux | Free | The usual choice on Windows Home |
-| VMware Workstation and Fusion | Windows, Linux, Mac | Free for personal use | A polished alternative |
+| [VirtualBox](https://www.virtualbox.org/) | Windows, Mac (Intel and Apple silicon), Linux | Free | The usual choice on Windows Home |
+| VMware Workstation Pro and Fusion Pro | Windows, Linux, Mac | Free for everyone since late 2024 | A polished alternative. The download needs a free Broadcom account |
 | [UTM](https://mac.getutm.app/) | Mac, including Apple silicon | Free | The simplest choice on a recent Mac |
 | [Proxmox VE](https://www.proxmox.com/en/products/proxmox-virtual-environment/overview) | A spare PC dedicated to the lab | Free | For a lab that stays on. Managed from a browser |
 
@@ -76,7 +80,7 @@ What the computer needs: 16 GB of memory is a workable start, 32 GB is comfortab
    - **External:** VMs appear on your real home network and reach the internet.
    - **Internal:** VMs can talk to each other and to your computer, and not to the internet.
    - **Private:** VMs can talk only to each other. Use this for anything risky.
-3. **Create a VM:** Generation 2, 4 GB of memory, a 60 GB disk, attached to a switch, with the installer file (an ISO) you downloaded.
+3. **Create a VM:** Generation 2, 4 GB of memory, a 64 GB or larger disk, attached to a switch, with the installer file (an ISO) you downloaded. For a Windows 11 VM, also give it 2 virtual processors and turn on Trusted Platform Module under the VM's Security settings before you start it, or setup will refuse to install.
 4. **Take a checkpoint** (Hyper-V's word for a snapshot) once it is installed and updated. That is your clean starting point.
 5. **Turn it off when you are done.** A lab that runs all the time needs patching like any other computer.
 

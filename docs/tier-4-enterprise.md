@@ -40,6 +40,8 @@ Ask these before spending:
 
 For one high-risk person, as opposed to a whole organization, start with the free [high-risk person pack](scenarios.md#high-risk-person-pack).
 
+Want to learn these tools before you buy them? See [learning labs](learning-labs.md). To see what attackers do at this level, see [public threat reports](threat-reports.md).
+
 ## On another platform
 
 See [alternatives](alternatives.md#the-same-tiers-on-each-ecosystem) for the equivalent on Google Workspace, Apple, and independent tools, and for MDR providers.

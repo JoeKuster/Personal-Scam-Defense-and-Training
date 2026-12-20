@@ -6,6 +6,8 @@ Most account break-ins start with a stolen password or a sign-in code that the o
 
 This page explains the idea, then shows how to get started with the tools you already have.
 
+Not sure what a word means? See the [glossary](glossary.md).
+
 ## The idea in plain words
 
 - **A passkey is a secret key kept on your device,** in your password manager, or on a small hardware key. It is never sent to the website, and you never see or type it.
@@ -35,7 +37,7 @@ The first six are still worth having. Any second step beats a password alone. Th
 | Place | What it means | Good for |
 | --- | --- | --- |
 | **Your phone or computer's built-in manager:** Apple Passwords, Google Password Manager, Windows Hello | The passkey is created on the device. Apple and Google sync it to your other devices on the same account. On Windows, a passkey saved to Windows Hello stays on that PC unless you save it to a syncing manager | Most people. It is free and already installed |
-| **A separate password manager:** Bitwarden, 1Password, Proton Pass, and others | The passkey is stored in your vault and works on every device where the manager is installed | Families using mixed devices (for example an iPhone and a Windows PC) |
+| **A separate password manager:** Bitwarden, 1Password, Proton Pass, and others | The passkey is stored in the manager's locked store (its vault) and works on every device where the manager is installed | Families using mixed devices (for example an iPhone and a Windows PC) |
 | **A hardware security key:** YubiKey, Google Titan, Feitian, Token2, and others | The passkey lives on a small USB or tap-to-phone key. It cannot be copied or synced | The highest-value accounts, helpers' admin accounts, and anyone at higher risk |
 
 A synced passkey is only as safe as the account that syncs it. Protect your Apple, Google, Microsoft, or password manager account with its own strong sign-in.
@@ -74,7 +76,7 @@ A hardware key is a passkey you can hold. You plug it in or tap it on your phone
 
 1. **Buy two.** One for daily use and one spare kept at home. With only one key, losing it locks you out.
 2. **Buy from the maker or a reseller the maker lists.** Avoid marketplace sellers and second-hand keys.
-3. **Choose a key with FIDO2 on the box.** That is the name of the standard passkeys use. Pick the plug that fits your devices (USB-C for most newer devices), with NFC if you want to tap it on a phone. A basic key costs about $25 to $60.
+3. **Choose a key with FIDO2 on the box.** That is the name of the standard passkeys use. Pick the plug that fits your devices (USB-C for most newer devices), with NFC (the same tap feature as tap-to-pay) if you want to tap it on a phone. A basic key costs about $25 to $60.
 4. **Set a PIN on the key** when asked. A stolen key is then useless without it. Write the PIN on paper kept at home. Do not guess the PIN. After eight wrong tries in a row the key locks and has to be wiped, which is another reason for the spare.
 5. **Register both keys on each account** in the same sitting. Test both.
 6. **Keep the spare somewhere else,** not on the same key ring.
@@ -138,5 +140,7 @@ There is no one thing. A passkey closes the front door. These are the ways round
 6. **Review which apps have been granted access** to mailboxes and files, and remove any nobody recognizes.
 
 Background reading: [FIDO Alliance: passkeys](https://fidoalliance.org/passkeys/), [CISA: phishing-resistant MFA](https://www.cisa.gov/sites/default/files/publications/fact-sheet-implementing-phishing-resistant-mfa-508c.pdf).
+
+See also: [Tier 1](tier-1-family-basics.md) and [hardening devices](device-hardening.md).
 
 Back to the [README](../README.md).

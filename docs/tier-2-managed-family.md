@@ -6,9 +6,11 @@
 
 **Who this page is for:** a helper who is comfortable with administrator tools, or willing to learn them. If that is not you, stay at Tier 1, add the free [scenario packs](scenarios.md), and consider asking a technical relative or a local IT provider to run this tier for you.
 
-**Before you start:** this tier is for an adult who has agreed to it. It needs a factory reset of the phone and about 30 minutes a week from the helper afterward. Try the free [scenario packs](scenarios.md), especially the [simple device pack](scenarios.md#simple-device-pack), first.
+**Before you start:** this tier is for an adult who has agreed to it. It is not for a spouse or partner, and never for anyone who has not agreed. Managing another adult's device without their knowledge is illegal in many places. It needs a factory reset of the phone and about 30 minutes a week from the helper afterward. Try the free [scenario packs](scenarios.md), especially the [simple device pack](scenarios.md#simple-device-pack), first.
 
 Use this tier when Tier 1 is in place and the protected user still ends up with adware, scam apps, or remote-access calls.
+
+Not sure you need a tool yet? [Hardening devices](device-hardening.md) shows how far free settings done by hand can go. Never used these tools? Practice in a free test tenant first. See [learning labs](learning-labs.md#microsoft).
 
 ## What it uses
 

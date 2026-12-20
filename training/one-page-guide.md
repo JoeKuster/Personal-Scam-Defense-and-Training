@@ -34,6 +34,7 @@ The ten lines above are true at every tier. Before you print, fill in the blanks
 | Tier 2 approved apps | "New apps you asked for will show up in your app store." |
 | Tier 2 remote assist | "Your helper connects only through the approved app." |
 | Sign-in prompts on this device | "Approve a sign-in prompt only if you are signing in yourself right now. If not, tap Deny and tell your helper." |
+| Passkeys ([passkeys](../docs/passkeys.md)) | "Sign in with your fingerprint, face, or PIN. Nobody needs a code from you." |
 
 To print: use the browser's Print option and choose large text. Cut or fold at the line.
 
