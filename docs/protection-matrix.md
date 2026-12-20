@@ -1,6 +1,14 @@
 # Protection matrix
 
-Each cell scores how well a tier covers a threat, from 0 to 3. Every tier includes the controls of the tiers below it.
+The protection matrix is the core of this method. It is a table with **threats down the side** and **protection levels across the top**. Each cell holds a score from 0 to 3 for how well that level covers that threat. Every tier includes the controls of the tiers below it.
+
+You use it to answer three questions:
+
+1. Where am I weak right now? (Look for 0s and 1s in your column.)
+2. What is the cheapest thing that raises that score? (Look at the controls table.)
+3. Is the next tier worth paying for? (Only if it raises a score on a threat that is real for you.)
+
+New to the terms? See the [glossary](glossary.md).
 
 | Score | Meaning |
 | --- | --- |
@@ -47,3 +55,58 @@ Each cell scores how well a tier covers a threat, from 0 to 3. Every tier includ
 - Tiers 3 and 4 mostly add business email protection, access control that depends on device health, and people who watch alerts.
 
 Charts built from these scores: [protection charts](protection-charts.md).
+
+## Part 2: scams that happen in conversation
+
+The ten threats above reach a person through a device, so technology can block them. Many of the costliest scams never touch a technical control. They happen in a phone call or a long chat, and the victim sends the money willingly. Higher tiers barely help here. The free [scenario packs](scenarios.md) do.
+
+For these rows, a 2 means an agreed rule plus a safeguard at the bank or carrier that still works when the person has been convinced. A 3 means the safeguard blocks the fraud outright.
+
+| # | Threat | Tier 0 | Tier 1 | Tier 1 plus packs | Pack that raises the score |
+| --- | --- | --- | --- | --- | --- |
+| A | Impersonation calls (bank, government, "grandchild in trouble," cloned voices) | 0 | 1 | 2 | [Family verification](scenarios.md#family-verification-pack) |
+| B | Romance and investment scams | 0 | 1 | 2 | [Relationship and investment](scenarios.md#relationship-and-investment-pack), [Money and identity](scenarios.md#money-and-identity-pack) |
+| C | Payment pressure (gift cards, wires, crypto, payment apps) | 0 | 1 | 2 | [Money and identity](scenarios.md#money-and-identity-pack) |
+| D | Identity theft and accounts opened in your name | 0 | 0 | 3 | [Money and identity](scenarios.md#money-and-identity-pack) |
+| E | Phone number takeover (SIM swap, port-out) | 0 | 1 | 3 | [Phone number](scenarios.md#phone-number-pack) |
+| F | Fake shops, jobs, rentals, and marketplace deals | 0 | 2 | 2 | [Money and identity](scenarios.md#money-and-identity-pack) |
+| | **Total (out of 18)** | **0** | **6** | **14** | |
+
+The packs cost nothing. For most households they are the best use of the next hour after Tier 1.
+
+## Build your own matrix
+
+The scores above describe a typical household. Yours will differ. Building your own takes about 30 minutes and gives you a plan you can defend.
+
+1. **List the people and their devices.** One row per device in [templates/device-inventory.csv](../templates/device-inventory.csv).
+2. **Pick the threats that apply.** Start from the 16 rows on this page. Strike the ones that do not apply (a retiree has no business email). Add any of your own.
+3. **Weigh each threat: low, medium, or high.** Ask two things. How likely is it for this person? How bad would it be? A threat that has already happened once is high.
+4. **Score today honestly, 0 to 3,** using the scale at the top of this page. Score what is switched on and working, not what is planned. If the person could turn the control off, it cannot score above 2.
+5. **Find the gaps.** A high-weight threat with a score of 0 or 1 is a gap. Rank the gaps.
+6. **Choose the cheapest control that raises each gap by one point.** Use the controls table, the [scenario packs](scenarios.md), and [free tools](free-tools.md). Prefer controls that also help other rows.
+7. **Write down the owner and the date** for each control. Then do them.
+8. **Re-score every three months,** and after any scam attempt that got further than it should have.
+
+Use [templates/protection-matrix-worksheet.csv](../templates/protection-matrix-worksheet.csv), or ask an AI assistant to interview you with the [matrix builder prompt](../prompts/helper-prompts.md#build-my-protection-matrix).
+
+### A filled-in example
+
+A retired parent with an Android phone and a Windows laptop, at Tier 1, who was recently called by a fake "bank fraud department":
+
+| Threat | Weight | Score today | Gap? | Next control | Cost |
+| --- | --- | --- | --- | --- | --- |
+| A. Impersonation calls | High | 1 | Yes | Family code word, call-back rule, call screening | Free |
+| C. Payment pressure | High | 1 | Yes | Transaction alerts, lower transfer limits | Free |
+| 4. Remote-access takeover | High | 1 | Yes | Tier 2 approved apps only | About $132 per year |
+| D. Identity theft | Medium | 0 | Yes | Credit freeze at three bureaus | Free |
+| 1. Phishing links | Medium | 2 | No | Keep training | Free |
+| 9. Business email compromise | Not applicable | | | | |
+
+Reading it: three free controls close three of the four gaps this week. Tier 2 is worth its cost only for the remote-access row, so it can wait a month to see whether the free controls are enough.
+
+## Keeping the matrix honest
+
+- **Score outcomes, not purchases.** A license nobody configured scores 0.
+- **Test it.** The [dry run](../playbooks/dry-run.md) and the exit checks in each tier exist to prove a control works.
+- **A score of 3 needs three things:** more than one layer, enforcement the person cannot switch off, and someone who is told when it triggers.
+- **These numbers are judgment, not measurement.** They are for comparing options, not for promising safety.

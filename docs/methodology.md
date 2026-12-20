@@ -26,6 +26,15 @@ This method protects non-technical people with layers that are cheap first and s
 | 9 | Business email compromise | A fake invoice or "change our bank details" email (mostly small businesses) |
 | 10 | Unsafe networks | Rogue Wi-Fi, fake certificates, captive portals that phish |
 
+These ten reach a person through a device, so technology can block them. Six more happen mostly in conversation (impersonation calls, romance and investment scams, payment pressure, identity theft, phone number takeover, and fake shops or jobs). They are scored separately in [part 2 of the protection matrix](protection-matrix.md#part-2-scams-that-happen-in-conversation) and handled by the free [scenario packs](scenarios.md).
+
+## Two kinds of upgrade
+
+- **Up a tier:** more technical control, more cost, more helper time. Do this when a device threat stays weak.
+- **Sideways into a scenario pack:** free habits and safeguards at the bank, the carrier, and inside the family. Do this for a specific worry, at any tier.
+
+Most households should go sideways before they go up.
+
 ## Choosing a tier
 
 ```mermaid
@@ -56,4 +65,8 @@ flowchart TD
 
 - Physical safety, stalking, or abusive situations. If a device may be monitored by someone harmful, contact a local support organization before changing anything.
 - Legal advice about managing another adult's device. Get clear consent and keep it simple.
-- Incident response for an active compromise. If money has moved, call the bank first, then report it (in the US: ReportFraud.ftc.gov).
+- Full incident response for an active compromise. If money has moved, call the bank first, then follow [If you were scammed](if-you-were-scammed.md).
+
+## Not tied to one vendor
+
+The playbooks use Microsoft products as a [worked example](microsoft-tenant-example.md). The method is the tiers, the matrix, and the roles. Any platform that can do the same jobs fits. See [alternatives](alternatives.md).

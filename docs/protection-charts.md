@@ -74,3 +74,4 @@ Find the protected user's current tier, then look for the threats still scoring 
 | Tier 1 | Malicious apps, remote-access takeover, lost device | Managed devices with approved apps only (Tier 2) |
 | Tier 2 | Business email compromise | For a business: Tier 3 email protection and a payment call-back rule. For a family: training is enough |
 | Tier 3 | Unsafe networks, invoice fraud at scale | Secure web gateway, phishing simulation, MDR |
+| Any tier | Impersonation calls, payment pressure, identity theft, phone number takeover | The free [scenario packs](scenarios.md). They raise the conversation-scam score from 6 to 14 out of 18 at no cost |

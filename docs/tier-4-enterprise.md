@@ -26,3 +26,25 @@ This tier is rarely worth it for a family. It fits regulated businesses, larger 
 
 - Attack Simulation Training only targets mailboxes in your own tenant. It cannot send simulations to a protected user's personal email address.
 - On Android, the Global Secure Access client ships inside the Microsoft Defender app, alongside Defender's web protection. Test how the two interact (and how a filtering Private DNS behaves with them) on a test phone before rollout.
+
+## Do you really need this tier?
+
+Ask these before spending:
+
+1. Does a law, contract, or insurer require specific controls or 24-hour monitoring?
+2. Is there a threat in your [protection matrix](protection-matrix.md) that still scores 2 or lower at Tier 3 and would be costly if it happened?
+3. Does anyone have the time to act on the extra alerts? If not, buy the people (an MDR service) before the product.
+
+For one high-risk person, as opposed to a whole organization, start with the free [high-risk person pack](scenarios.md#high-risk-person-pack).
+
+## On another platform
+
+See [alternatives](alternatives.md#the-same-tiers-on-each-ecosystem) for the equivalent on Google Workspace, Apple, and independent tools, and for MDR providers.
+
+## Official documentation
+
+- [Microsoft Defender XDR overview](https://learn.microsoft.com/en-us/defender-xdr/microsoft-365-defender)
+- [Attack simulation training](https://learn.microsoft.com/en-us/defender-office-365/attack-simulation-training-get-started)
+- [Microsoft Entra ID Protection](https://learn.microsoft.com/en-us/entra/id-protection/overview-identity-protection)
+- [Global Secure Access](https://learn.microsoft.com/en-us/entra/global-secure-access/overview-what-is-global-secure-access)
+- [Remote Help on Android](https://learn.microsoft.com/en-us/intune/intune-service/fundamentals/remote-help-android)

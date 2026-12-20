@@ -1,0 +1,112 @@
+# Learner prompts
+
+For anyone who wants to get better at spotting scams. No technical skill needed. Paste the [context pack](context-pack.md) first, then copy any prompt below. Read the [safety rules](README.md#safety-rules-for-using-ai-with-this-topic) once before you start.
+
+## Explain it simply
+
+```text
+Explain [filtering DNS / a password manager / a passkey / a credit freeze] to me as if I have never heard of it.
+Use an everyday comparison. Then tell me in three steps how I would start using it for free on a [type of phone or computer].
+End by telling me where the official instructions are so I can check your steps.
+```
+
+## Where do I start?
+
+```text
+Interview me to find out where I should start. Ask one question at a time, no more than eight questions.
+Find out what devices I use, how old they are, how I sign in to email and my bank, whether I have been targeted before, and who I could call for help.
+Then give me a list of the five most useful free things to do this week, in order, with about how long each takes.
+```
+
+## Quiz me
+
+```text
+Quiz me on spotting scams. Give me one realistic message, email, or phone call script at a time.
+Mix real-looking legitimate messages with scams, about half and half.
+After I answer "scam" or "real" and say why, tell me if I was right and point out the clues I missed.
+Keep score. After ten rounds, tell me which kinds of scam I am weakest at and give me one habit to fix it.
+Do not use real company phone numbers or real links.
+```
+
+## Practice a scam phone call
+
+```text
+Let us role-play so I can practice. You play a scam caller. I play myself.
+Choose one of these without telling me which: a bank fraud department, a tech support agent who says my computer has a virus, a government agency, or a grandchild in trouble.
+Use the pressure real scammers use: hurry, fear, secrecy, and a request for a code, a payment, or remote access.
+Stay in character until I say "pause" or I clearly end the call the right way.
+Then step out of character, tell me what I did well, the exact moment I should have hung up, and one sentence I can use next time.
+Keep it realistic but never give instructions that would help someone run a scam.
+```
+
+Tip: do this out loud with a family member listening. Then swap roles.
+
+## Is this a scam?
+
+Remove names, addresses, and account numbers first. Do not click the link to copy it. Type it or screenshot it.
+
+```text
+I received the message below and I am not sure about it. I have removed my personal details.
+Tell me:
+1. The warning signs you see, and any signs that it could be genuine.
+2. How confident you are, and what you cannot tell from the text alone.
+3. A safe way to check that does not use any link or phone number in the message.
+Do not tell me it is safe. If it could go either way, say so.
+
+Message:
+[paste the message text here]
+```
+
+Remember: this is a second opinion. If you still feel uneasy, check through a path you already know.
+
+## What should I have done?
+
+```text
+Something happened and I want to understand it without being judged.
+Here is what happened, with personal details removed: [describe it].
+First tell me if there is anything urgent I should do right now.
+Then explain which scam pattern this matches, what the warning signs were, and what single habit or setting would have stopped it.
+```
+
+## Make it stick
+
+```text
+Make me a one-page reminder I can print and keep by my phone.
+Large-print friendly: no more than eight short lines, plain words, no technical terms.
+It should cover unexpected links, callers who ask for codes or payments, pop-ups that say I have a virus, and who to call.
+Leave a blank line for my helper's name and phone number.
+```
+
+Compare what you get with this repository's [one-page guide](../training/one-page-guide.md).
+
+## Monthly ten-minute lesson
+
+```text
+Be my monthly scam-awareness coach. Each time I say "lesson," give me a ten-minute session:
+1. One scam that is common right now, in two short paragraphs.
+2. One real-looking example, with the clues marked.
+3. One small thing to check or switch on this month.
+4. Three quick questions to see if it stuck.
+Start with tech support and remote-access scams.
+```
+
+Pair this with the free [six-month curriculum](../training/curriculum.md), which uses official sources.
+
+## Talk to a family member about scams
+
+```text
+I want to talk to my [relative] about scams without making them feel foolish or controlled.
+They are [age range], they use [devices], and recently [what prompted this].
+Help me plan a ten-minute conversation: how to open it, two things to ask them, the one rule I want us to agree on, and how to offer to be their helper.
+Give me words I can actually say.
+```
+
+## Set up a family code word
+
+```text
+Help my family set up a code word for emergency phone calls.
+Explain in five sentences why we need one now that voices can be faked.
+Give us rules for choosing a good one, how to share it safely, and what to do when a caller cannot say it.
+Then write a short practice script: one person calls pretending to be in trouble, the other asks for the word.
+Do not suggest a specific code word for us to use.
+```

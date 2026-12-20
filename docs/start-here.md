@@ -1,0 +1,78 @@
+# Start here
+
+New to all of this? Good. This page assumes no technical background. Everything on it is free.
+
+You do not need to read the whole repository. Do the first 15 minutes today, the first hour this week, and the first weekend when you can.
+
+> Already lost money or gave someone access to your device? Stop and go to [If you were scammed](if-you-were-scammed.md).
+
+## Three ideas to hold on to
+
+1. **Scams work on pressure, not stupidity.** Smart, careful people get caught every day. The scammer's main tools are hurry, fear, and secrecy.
+2. **Slow down and check through a second path.** Hang up and call the number on the back of your card. Close the message and open the real app. Ask someone you trust.
+3. **Layers beat willpower.** Nobody spots every scam. A few free settings stop most of them before you ever have to decide.
+
+## The first 15 minutes (free)
+
+Do these on your own phone first. Then do them with the person you are helping.
+
+| # | Do this | Why it matters | How |
+| --- | --- | --- | --- |
+| 1 | Install pending updates and turn on automatic updates | Updates close the holes attackers use | [Android](https://support.google.com/android/answer/7680439), [iPhone and iPad](https://support.apple.com/en-us/118575), [Windows](https://support.microsoft.com/en-us/windows/install-windows-updates-3c5ae7fc-9fb6-9af1-1984-b5e0412c556a), [Mac](https://support.apple.com/en-us/108382) |
+| 2 | Set a screen lock (6 digits or more, or fingerprint or face) | A lost phone should not be an open wallet | Settings, then search for "screen lock" or "passcode" |
+| 3 | Turn on two-step sign-in for your main email account | Whoever controls your email can reset every other password | [Google](https://myaccount.google.com/security-checkup), [Apple](https://support.apple.com/en-us/102660), [Microsoft](https://account.microsoft.com/security) |
+| 4 | Learn the one rule: **nobody who contacts you first gets a code, a password, a payment, or access to your device** | This single rule defeats most phone and pop-up scams | Say it out loud. Write it down |
+| 5 | Pick a trusted helper and save their number as a favorite | Panic is easier to beat with one person to call | Contacts app, mark as favorite |
+
+That is a real improvement already. In the [protection matrix](protection-matrix.md) terms, you have started Tier 0.
+
+## The first hour (free): finish Tier 0
+
+Follow [Tier 0: Foundation](tier-0-foundation.md). In short:
+
+1. Check that every device still gets security updates. Use the [device health check](../playbooks/device-health-check.md). If a device is too old, plan to replace it before doing anything else.
+2. Turn on backups for photos and contacts, and confirm one finished today.
+3. Make sure the recovery phone number and recovery email on the main account are current.
+4. Turn on the "find my device" feature.
+
+## The first weekend (free, or a few dollars): Tier 1
+
+Follow [Tier 1: Family basics](tier-1-family-basics.md). In short:
+
+1. Start using a password manager. The one built into your phone is fine to begin with.
+2. Turn on two-step sign-in for the bank and the main Google, Apple, or Microsoft account.
+3. Switch on a filtering DNS service. It blocks known scam sites in every app. Free options are listed in [free tools](free-tools.md).
+4. Keep one browser and remove the rest.
+5. Print the [one-page guide](../training/one-page-guide.md) and put it by the phone.
+6. Do month 1 of the [training plan](../training/curriculum.md) together. It takes ten minutes.
+
+## Add the free money and phone protections
+
+These are not tied to a tier. Most take five to twenty minutes each and cost nothing. They are listed in [scenario packs](scenarios.md):
+
+- Freeze your credit (US) so nobody can open accounts in your name.
+- Turn on bank alerts for every transaction.
+- Agree on a family code word for "emergency" calls.
+- Lock your phone number against being moved to another carrier.
+
+## When to go further
+
+Stop at Tier 1 if things are quiet. Most households should.
+
+Move up only when the [protection matrix](protection-matrix.md) shows a threat that is real for you and still scores low:
+
+| What is happening | Where to go |
+| --- | --- |
+| The person you help keeps installing junk apps or keeps letting "support agents" connect | [Tier 2: Managed family](tier-2-managed-family.md) |
+| You run a business that sends invoices, pays bills, or holds customer data | [Tier 3: Small business](tier-3-small-business.md) |
+| You handle regulated data, or someone on the team is a likely target | [Tier 4: Enterprise grade](tier-4-enterprise.md) |
+| You are on Apple or Google, not Microsoft | [Alternatives](alternatives.md) |
+| You have a specific worry (an aging parent, a teen, a recent scam, a business that pays invoices) | [Scenario packs](scenarios.md) |
+
+## Learn with an AI assistant
+
+If you use an AI chat assistant, the [prompts folder](../prompts/README.md) has ready-made prompts that turn this repository into a tutor: quizzes, practice scam calls, and a personal plan builder.
+
+## Words you do not know
+
+See the [glossary](glossary.md).

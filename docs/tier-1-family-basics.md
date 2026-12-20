@@ -39,3 +39,31 @@
 - [ ] A test lookup shows the filtering DNS is active on every device.
 - [ ] The protected user is a standard user on every computer.
 - [ ] The one-page guide is printed and the protected user can repeat the trusted-helper rule.
+
+## Free ways to do every control in this tier
+
+| Control | Free option | Paid upgrade, if you want one |
+| --- | --- | --- |
+| Password manager | The one built into the phone (Google Password Manager, Apple Passwords), or [Bitwarden](https://bitwarden.com/) free | A family plan, for sharing and emergency access |
+| MFA | Any authenticator app, or passkeys. Look up a site at [2FA Directory](https://2fa.directory/) | A pair of security keys |
+| Filtering DNS | [Quad9](https://www.quad9.net/) or [Cloudflare for Families](https://one.one.one.one/family/) (no account, no limits) | A customizable service with ad blocking and logs, such as NextDNS |
+| One safe browser | Any current browser with its protection on, plus [uBlock Origin Lite](https://github.com/uBlockOrigin/uBOL-home) | None needed |
+| Message scam protection | Built into the phone's messaging app | None needed |
+| Training | The [six-month curriculum](../training/curriculum.md) | None needed |
+
+The full list is in [free tools](free-tools.md).
+
+## Official how-to guides
+
+- Turn on two-step sign-in: [Google](https://support.google.com/accounts/answer/185839), [Apple](https://support.apple.com/en-us/102660), [Microsoft](https://support.microsoft.com/en-us/account-billing/how-to-use-two-step-verification-with-your-microsoft-account-c7910146-672f-01e9-50a0-93b4585e7eb4).
+- Passkeys explained: [FIDO Alliance](https://fidoalliance.org/passkeys/).
+- Android Private DNS: [Google's instructions](https://support.google.com/android/answer/9654714#zippy=%2Cprivate-dns).
+- Make a Windows account a standard user: [Microsoft's instructions](https://support.microsoft.com/en-us/windows/manage-user-accounts-in-windows-104dc19f-6430-4b49-6a2b-e4dbd1dcdf32).
+- Block scam calls and texts: [FTC guide](https://consumer.ftc.gov/articles/how-block-unwanted-calls).
+
+## Next
+
+- Add the free [scenario packs](scenarios.md) that fit: money and identity, family verification, phone number.
+- Stay here if things are quiet. Move to [Tier 2](tier-2-managed-family.md) only if junk apps or "support" calls keep getting through.
+
+**Ask your AI assistant:** "Explain filtering DNS as if I have never heard of it, then help me pick a free one for an [Android phone / iPhone / home router] and show me how to test that it is working." More in the [prompts folder](../prompts/README.md).

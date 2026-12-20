@@ -16,6 +16,8 @@ The protected user learns one rule: **only the trusted helper connects, only thr
 
 Intune Remote Help is not an option for personal phones: on Android it supports only dedicated (kiosk) devices.
 
+Other tools that can fill the same role (Quick Assist, Chrome Remote Desktop, Apple screen sharing, and commercial tools) are listed in [alternatives](../docs/alternatives.md#the-jobs-and-who-can-do-them). Whatever you choose, the rule is the same: the user starts every session, and nothing allows unattended access.
+
 ## Option A: TeamViewer free tier
 
 1. The helper uses a TeamViewer account with 2FA, only from personal devices. The free tier is for personal, non-commercial use.

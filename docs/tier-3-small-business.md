@@ -27,3 +27,28 @@ Use this tier for a business with staff, customer data, invoices, or payments. B
 ## Licensing trap
 
 Defender for Business does not support mixed licensing with Defender for Endpoint Plan 2. Pick one endpoint product per tenant, or plan to license everyone for Plan 2 and ask Microsoft Support to switch the experience.
+
+## Free steps to take before you buy anything
+
+1. Turn on MFA for every mailbox. It is included in every Microsoft 365 and Google Workspace plan.
+2. Write the payment call-back rule and teach it. See the [small business payments pack](scenarios.md#small-business-payments-pack).
+3. Publish SPF, DKIM, and DMARC for your domain.
+4. Remove admin rights from everyday accounts.
+5. Confirm backups exist and that someone has restored a file from them.
+
+## On another platform
+
+Business Premium is the worked example. The same tier on Google Workspace, Apple, or independent tools is in [alternatives](alternatives.md#the-same-tiers-on-each-ecosystem).
+
+## Official documentation and free guidance
+
+- [Microsoft 365 Business Premium security overview](https://learn.microsoft.com/en-us/microsoft-365/business-premium/m365bp-security-overview)
+- [Conditional Access overview](https://learn.microsoft.com/en-us/entra/identity/conditional-access/overview)
+- [Microsoft Defender for Business](https://learn.microsoft.com/en-us/defender-business/mdb-overview)
+- [Safe Links in Defender for Office 365](https://learn.microsoft.com/en-us/defender-office-365/safe-links-about)
+- [Set up DMARC](https://learn.microsoft.com/en-us/defender-office-365/email-authentication-dmarc-configure)
+- [FTC cybersecurity for small business](https://www.ftc.gov/business-guidance/small-businesses/cybersecurity)
+- [NIST small business cybersecurity corner](https://www.nist.gov/itl/smallbusinesscyber)
+- [CISA free cyber hygiene services](https://www.cisa.gov/cyber-hygiene-services)
+
+**Ask your AI assistant:** "Write a one-paragraph payment verification rule for my [type of business] that staff can follow without asking me." More in the [small business prompts](../prompts/small-business-prompts.md).

@@ -21,6 +21,10 @@ Celebrate every scam the protected user reports. Never shame a click.
 - FTC consumer alerts: pick one new scam alert a month to share.
 - Report real scams: forward spam texts to 7726 and report fraud at ReportFraud.ftc.gov (US).
 
+## Learn with an AI assistant
+
+The [learner prompts](../prompts/learner-prompts.md) add practice between monthly items: a quiz that mixes real and fake messages, a role-play scam call, and a ten-minute coach.
+
 ## Small businesses
 
 Add a 15-minute session on invoice and payment fraud for anyone who pays bills, and a written rule that any change to bank details is confirmed by a phone call to a known number.

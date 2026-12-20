@@ -11,7 +11,8 @@ My trusted helper is: ______________________  Phone: ______________________
 5. **Someone wants to connect to your phone or computer to fix it?** Only your helper, only through the approved app, and only after you asked for help.
 6. **Your passwords live in your password manager.** If a site asks for one, the password manager fills it in. If it does not, the site may be fake.
 7. **A sign-in or approval prompt pops up?** Only approve it if your helper told you one is coming. If not, tap Deny and tell your helper.
-8. **Money already moved?** Call your bank first, using the number on your card. Then call your helper.
+8. **Someone calls with an emergency and needs money?** Ask for the family code word. Hang up and call them back on the number you already have.
+9. **Money already moved?** Call your bank first, using the number on your card. Then call your helper.
 
 ## QR codes to print on this page (for the helper)
 

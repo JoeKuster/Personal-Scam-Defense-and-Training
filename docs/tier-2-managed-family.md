@@ -14,7 +14,9 @@ Use this tier when Tier 1 is in place and the protected user still ends up with 
 | Filtering DNS | Carried over from Tier 1, now locked by policy | Users cannot change it |
 | Remote assist | TeamViewer (free personal-use tier) or self-hosted RustDesk | The helper connects only when the protected user asks |
 
-Any comparable MDM and endpoint product can follow the same pattern. Microsoft is used here because one license pair covers Android and Windows and many helpers already know it.
+Any comparable MDM and endpoint product can follow the same pattern. Microsoft is used here because one license pair covers Android and Windows and many helpers already know it. The design is explained in the [Microsoft tenant worked example](microsoft-tenant-example.md), and the same tier on Google, Apple, and independent tools is in [alternatives](alternatives.md).
+
+**Before you start:** this tier is for an adult who has agreed to it. It needs a factory reset of the phone and about 30 minutes a week from the helper afterward. Try the free [scenario packs](scenarios.md), especially the [simple device pack](scenarios.md#simple-device-pack), first.
 
 ## Key design decisions
 
@@ -51,3 +53,16 @@ Full steps: [managed enrollment playbook](../playbooks/managed-enrollment.md). B
 - [ ] A test of Defender's web protection is blocked.
 - [ ] The helper completed a remote-assist session with full control.
 - [ ] A remote wipe was tested on a test device.
+
+## Official documentation
+
+- [Set up Intune enrollment for Android Enterprise fully managed devices](https://learn.microsoft.com/en-us/intune/intune-service/enrollment/android-fully-managed-enroll)
+- [Connect Intune to Managed Google Play](https://learn.microsoft.com/en-us/intune/intune-service/enrollment/connect-intune-android-enterprise)
+- [Android Enterprise device restriction settings](https://learn.microsoft.com/en-us/intune/intune-service/configuration/device-restrictions-android-for-work)
+- [Microsoft Defender for Endpoint on Android](https://learn.microsoft.com/en-us/defender-endpoint/microsoft-defender-endpoint-android)
+- [Defender for Endpoint Plan 1 overview](https://learn.microsoft.com/en-us/defender-endpoint/defender-endpoint-plan-1)
+- [Attack surface reduction rules](https://learn.microsoft.com/en-us/defender-endpoint/attack-surface-reduction)
+- [Security defaults in Microsoft Entra](https://learn.microsoft.com/en-us/entra/fundamentals/security-defaults)
+- [What the organization can see on an enrolled device](https://learn.microsoft.com/en-us/intune/intune-service/user-help/what-info-can-your-company-see-when-you-enroll-your-device-in-intune)
+
+**Ask your AI assistant:** "Help me plan a respectful conversation with my [relative] about managing their phone. Cover what changes for them, what I can and cannot see, and that it is their choice." More in the [helper prompts](../prompts/helper-prompts.md).
