@@ -38,7 +38,7 @@ Checked December 2026. Baselines are revised often, so check the linked pages fo
 | Baseline | What it is | Cost |
 | --- | --- | --- |
 | [SCAP Security Guide and OpenSCAP](https://www.open-scap.org/security-policies/scap-security-guide/) | Machine-checkable rules with fix scripts, including STIG and CIS-based profiles | Free, open source |
-| [Red Hat STIG support](https://access.redhat.com/compliance/disa-stig) | STIG profiles for Red Hat Enterprise Linux. Red Hat notes "the result is not full compliance - you always need to review the results" | With a Red Hat subscription |
+| [Red Hat STIG support](https://access.redhat.com/compliance/disa-stig) | STIG profiles for Red Hat Enterprise Linux. Red Hat notes that running the profile is not full compliance, and "you always need to review the results" | With a Red Hat subscription |
 | [Ubuntu Security Guide](https://documentation.ubuntu.com/security/docs/compliance/usg/) | CIS and DISA STIG profiles for Ubuntu, with tailoring | Needs Ubuntu Pro |
 
 ### Cross-platform and government

@@ -78,7 +78,7 @@ Read [using AI tools safely](ai-safety.md) before connecting any of these to you
 | [Claude](https://claude.ai/) | AI assistant from Anthropic | Learning, drafting, checking a suspicious message, and working through this guide with the [prompts](../prompts/README.md) | Free plan |
 | [ChatGPT](https://chatgpt.com/) | AI assistant from OpenAI | The same uses. A second assistant is a useful cross-check on the first | Free plan |
 | [Hermes Agent](https://hermesagent.com/) | Open-source AI agent from Nous Research that runs on your own machine and can use local models | Private or sensitive work can stay on hardware you control. An agent that can act for you needs the cautions in [agents and connectors](ai-safety.md#ai-agents-browser-assistants-and-connectors) | Free and open source |
-| [Plaud](https://www.plaud.ai/) | AI voice recorder and note-taker | Turning meetings and thoughts into notes. Tell people before you record, check the law where you are, and never record a passphrase or account details. See [AI note-takers](ai-safety.md) | Paid hardware, with a limited free plan |
+| [Plaud](https://www.plaud.ai/) | AI voice recorder and note-taker | Turning meetings and thoughts into notes. Tell people before you record, check the law where you are, and never record a family passcode or account details. See [AI note-takers](ai-safety.md) | Paid hardware, with a limited free plan |
 
 ## Notes and work
 

@@ -2,6 +2,8 @@
 
 ![Coverage and cost by tier, and what to do first.](../assets/headers/docs-protection-charts.svg)
 
+Checked December 2026.
+
 All charts use the scores from the [protection matrix](protection-matrix.md) and list prices from [costs.md](costs.md). Scores are judgment calls for planning, not lab measurements. The rows are not equally important, and your own weights matter more than any total.
 
 Product names on this page come from the Microsoft worked example. Other platforms use other names. See [alternatives](alternatives.md#translating-the-worked-example).
@@ -38,7 +40,7 @@ The first step and the free packs raise the most rows for the least money. Each 
 
 ## Controls by cost and impact
 
-![Chart of controls by cost and impact. Low cost and high impact, so do these first: Approved apps only, Device health check, Credit freeze and bank alerts, Unplugged backup drive, Password manager, Passkeys on main accounts, Trusted-helper rule, Automatic updates, Family code word, Standard user on PC, Filtering DNS, Router update and guest network, Monthly training.](../assets/chart-do-these-first.svg)
+![Chart of controls by cost and impact. Low cost and high impact, so do these first: Approved apps only, Device health check, Credit freeze and bank alerts, Unplugged backup drive, Password manager, Passkeys on main accounts, Trusted-helper rule, Automatic updates, Family passcode, Standard user on PC, Filtering DNS, Router update and guest network, Monthly training.](../assets/chart-do-these-first.svg)
 
 Positions are judgment calls for a household or a business with a handful of users, not measurements.
 

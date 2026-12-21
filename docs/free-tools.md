@@ -2,6 +2,8 @@
 
 ![Free tools and services, grouped by the job they do.](../assets/headers/docs-free-tools.svg)
 
+Checked December 2026.
+
 Everything on this page is free at the time of writing (December 2026), or has a free version that is good enough to start with. Free plans change. Check the provider's site before you rely on one.
 
 None of these are sponsored. Where several options do the same job, pick one. More tools is not more safety.
@@ -94,7 +96,7 @@ A clean result does not prove a link is safe. Brand-new scam sites are often not
 
 | Tool | Notes |
 | --- | --- |
-| Forward spam texts to 7726 | Free with most carriers in the US, UK, and Canada |
+| Forward spam texts to 7726 | Free with most carriers in the US, UK, Canada, and New Zealand. Australia differs: see [reporting](reporting.md) |
 | Your carrier's free scam blocking (US) | AT&T ActiveArmor, T-Mobile Scam Shield, and Verizon Call Filter all have free tiers |
 | [National Do Not Call Registry](https://www.donotcall.gov/) (US) | Stops lawful telemarketers, which makes the remaining calls easier to recognize as scams |
 | Phone number lock (US) | Free from US carriers. Stops your number being moved without your approval. Search your carrier's site for "number lock" or "port-out protection" |

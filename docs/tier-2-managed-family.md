@@ -2,6 +2,8 @@
 
 ![A trusted helper manages the device, with the person's agreement.](../assets/headers/docs-tier-2-managed-family.svg)
 
+Checked December 2026.
+
 **Cost:** about $11 per protected user per month at list price ($132 per year paid upfront, about $139 if an annual term is paid monthly). **Time:** about one day of setup plus a half-day dry run. **Goal:** the protected user can only install approved apps, every device has managed endpoint protection, and the helper can lock, wipe and assist remotely.
 
 **Who this page is for:** a helper who is comfortable with administrator tools, or willing to learn them. If that is not you, stay at Tier 1, add the free [scenario packs](scenarios.md), and consider asking a technical relative or a local IT provider to run this tier for you.
@@ -28,9 +30,10 @@ Any comparable MDM and endpoint product can follow the same pattern. Microsoft i
 
 1. **Android fully managed, not a work profile.** A work profile only protects the work container, so junk on the personal side keeps arriving. Fully managed controls the whole phone, but needs a factory reset to enroll.
 2. **Approved apps only.** Fully managed devices show only apps the helper approves in Managed Google Play. The protected user asks, and the helper approves. Sideloading stays blocked.
-3. **Windows: MDM-only enrollment.** The protected user keeps their existing local or Microsoft account and profile. The helper becomes a separate local admin, and the protected user becomes a standard user.
-4. **Background account.** The protected user never needs to know the tenant password. The helper signs in once at enrollment, and apps renew tokens silently after that.
-5. **Skip simple-sign-in methods meant for frontline workers.** QR code sign-in needs an Entra ID P1 or frontline license, works only on shared mobile devices, and is single-factor. SMS sign-in needs the same licenses, and Microsoft retires its SMS and voice sign-in methods starting 1 February 2027. Neither fits a personal device.
+3. **Windows needs the Pro edition or higher.** Defender for Endpoint supports Windows 10 and 11 Pro, Enterprise, and Education, not Home ([Microsoft](https://learn.microsoft.com/defender-endpoint/minimum-requirements)), and BitLocker management needs the same editions ([Microsoft](https://learn.microsoft.com/windows/security/operating-system-security/data-protection/bitlocker/configure#windows-edition-and-licensing-requirements)). Most family laptops ship with Home. Check Settings > System > About first, and budget for the upgrade to Pro in Settings > System > Activation (about $99 in the US; the price shown there is the one that applies).
+4. **Windows: MDM-only enrollment.** The protected user keeps their existing local or Microsoft account and profile. The helper becomes a separate local admin, and the protected user becomes a standard user.
+5. **Background account.** The protected user never needs to know the tenant password. The helper signs in once at enrollment, and apps renew tokens silently after that.
+6. **Skip simple-sign-in methods meant for frontline workers.** QR code sign-in needs an Entra ID P1 or frontline license, works only on shared mobile devices, and is single-factor. SMS sign-in needs the same licenses, and Microsoft's own SMS and voice delivery for sign-in codes is retired from 1 February 2027 ([Microsoft](https://learn.microsoft.com/entra/identity/authentication/concept-sms-voice-retirement)); only a separately contracted text provider keeps it working. Neither fits a personal device.
 
 ## Licensing traps
 

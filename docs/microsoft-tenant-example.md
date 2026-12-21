@@ -2,6 +2,8 @@
 
 ![A worked example: one Microsoft tenant protecting a family or a small business.](../assets/headers/docs-microsoft-tenant-example.svg)
 
+Checked December 2026.
+
 This page explains the design behind the Microsoft-based playbooks in this repository. It is one working example of the method, written for a helper who is comfortable in an admin portal. If you are on Apple or Google, read [alternatives](alternatives.md) alongside it.
 
 You do not need any of this for Tier 0 or Tier 1.
@@ -16,6 +18,8 @@ Nothing stops a tenant from also looking after a few family members. The helper 
 - **Managed protection** that reports to the helper, not only to the person holding the phone.
 - **Remote lock, reset, and erase** if a device is lost.
 - **One place to see** whether every device is updated and healthy.
+
+In words: the helper administers one Microsoft tenant. Entra ID holds the accounts and sign-in rules, Intune holds the device rules and approved apps, and Defender for Endpoint protects devices and sends alerts to the helper. Intune manages the family's phones and laptops and any small business devices. Filtering DNS is a separate service on the family devices.
 
 ```mermaid
 %%{init: {'theme':'base','themeVariables':{'primaryColor':'#11111f','primaryTextColor':'#e8e8f5','primaryBorderColor':'#5ab3ff','lineColor':'#9664ff','secondaryColor':'#1a1a2e','tertiaryColor':'#050510','edgeLabelBackground':'#11111f','clusterBkg':'#050510','clusterBorder':'#9664ff','titleColor':'#5ab3ff','fontFamily':'Inter, Segoe UI, system-ui, sans-serif'}}}%%
@@ -74,10 +78,12 @@ A tenant that manages other people's devices is worth attacking. Before enrollin
 
 1. Use a **separate admin account** for administration, with a passkey or security key. Do not do daily email from it.
 2. Keep two **emergency access accounts** with a long random password stored offline. See [emergency access accounts](https://learn.microsoft.com/en-us/entra/identity/role-based-access-control/security-emergency-access).
-3. Turn on **security defaults**, or Conditional Access if you are licensed for it. Do not plan on text-message codes for MFA: Microsoft retires its SMS and voice sign-in methods starting February 2027. Register an authenticator app or a passkey.
+3. Turn on **security defaults**, or Conditional Access if you are licensed for it. Do not plan on text-message codes for MFA: Microsoft's own SMS and voice delivery for sign-in codes is retired from 1 February 2027 ([Microsoft](https://learn.microsoft.com/entra/identity/authentication/concept-sms-voice-retirement)); only a separately contracted text provider keeps it working. Register an authenticator app or a passkey.
 4. Give the protected user's account **no admin roles**.
 5. Treat the enrollment QR code and any tokens like passwords.
-6. Write down how a second trusted person would take over if you could not. A tenant with one admin is a single point of failure for the whole family.
+6. **Turn off user consent to apps,** or allow it only for verified publishers and low-risk permissions, so a phishing page cannot trick someone into granting an app access to their mail. [Microsoft](https://learn.microsoft.com/entra/identity/enterprise-apps/configure-user-consent).
+7. **Block automatic forwarding to outside addresses** by setting the outbound spam policy's forwarding rule to Off. Microsoft notes the default "can differ by organization". [Microsoft](https://learn.microsoft.com/defender-office-365/outbound-spam-policies-external-email-forwarding).
+8. Write down how a second trusted person would take over if you could not. A tenant with one admin is a single point of failure for the whole family.
 
 ## What the helper can and cannot see
 

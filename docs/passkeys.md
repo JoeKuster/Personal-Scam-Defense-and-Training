@@ -2,6 +2,8 @@
 
 ![Sign in without a password that a fake site can steal.](../assets/headers/docs-passkeys.svg)
 
+Checked December 2026.
+
 Most account break-ins start with a stolen password or a sign-in code that the owner was tricked into handing over. A passkey removes both. There is nothing to type, nothing to read out, and nothing a fake website can capture.
 
 This page explains the idea, then shows how to get started with the tools you already have.
@@ -36,7 +38,7 @@ The first six are still worth having. Any second step beats a password alone. Th
 
 | Place | What it means | Good for |
 | --- | --- | --- |
-| **Your phone or computer's built-in manager:** Apple Passwords, Google Password Manager, Windows Hello | The passkey is created on the device. Apple and Google sync it to your other devices on the same account. On Windows, a passkey saved to Windows Hello stays on that PC unless you save it to a syncing manager | Most people. It is free and already installed |
+| **Your phone or computer's built-in manager:** Apple Passwords, Google Password Manager, Windows Hello | The passkey is created on the device. Apple and Google sync it to your other devices on the same account. On Windows, Microsoft Edge 142 and later can save passkeys to Microsoft Password Manager and sync them across your Windows PCs on the same personal Microsoft account, unlocked with a Password Manager PIN you set up once ([Microsoft](https://blogs.windows.com/msedgedev/2025/11/03/microsoft-edge-introduces-passkey-saving-and-syncing-with-microsoft-password-manager/)). Keep that PIN in your password manager or on paper. A passkey saved only to Windows Hello stays on that PC | Most people. It is free and already installed |
 | **A separate password manager:** Bitwarden, 1Password, Proton Pass, and others | The passkey is stored in the manager's locked store (its vault) and works on every device where the manager is installed | Families using mixed devices (for example an iPhone and a Windows PC) |
 | **A hardware security key:** YubiKey, Google Titan, Feitian, Token2, and others | The passkey lives on a small USB or tap-to-phone key. It cannot be copied or synced | The highest-value accounts, helpers' admin accounts, and anyone at higher risk |
 
@@ -76,8 +78,8 @@ A hardware key is a passkey you can hold. You plug it in or tap it on your phone
 
 1. **Buy two.** One for daily use and one spare kept at home. With only one key, losing it locks you out.
 2. **Buy from the maker or a reseller the maker lists.** Avoid marketplace sellers and second-hand keys.
-3. **Choose a key with FIDO2 on the box.** That is the name of the standard passkeys use. Pick the plug that fits your devices (USB-C for most newer devices), with NFC (the same tap feature as tap-to-pay) if you want to tap it on a phone. A basic key costs about $25 to $60.
-4. **Set a PIN on the key** when asked. A stolen key is then useless without it. Write the PIN on paper kept at home. Do not guess the PIN. After eight wrong tries in a row the key locks and has to be wiped, which is another reason for the spare.
+3. **Choose a key with FIDO2 on the box.** That is the name of the standard passkeys use. Pick the plug that fits your devices (USB-C for most newer devices), with NFC (the same tap feature as tap-to-pay) if you want to tap it on a phone. A basic key costs about $25 to $60; for example, Yubico's Security Key C NFC is listed at $29. [Yubico](https://www.yubico.com/product/security-key-c-nfc-by-yubico-black/).
+4. **Set a PIN on the key** when asked. A stolen key is then useless without it. Write the PIN on paper kept at home. Do not guess the PIN. After eight wrong tries in a row a YubiKey locks and has to be reset, which wipes it ([Yubico](https://docs.yubico.com/hardware/yubikey/yk-tech-manual/yk5-apps-fido.html)), another reason for the spare.
 5. **Register both keys on each account** in the same sitting. Test both.
 6. **Keep the spare somewhere else,** not on the same key ring.
 

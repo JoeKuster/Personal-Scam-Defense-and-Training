@@ -2,6 +2,8 @@
 
 ![Three copies, one unplugged, and a restore you have tested.](../assets/headers/docs-backups.svg)
 
+Checked December 2026.
+
 A good backup turns a disaster into an inconvenience. Ransomware, a stolen phone, a failed drive, a house fire, a mistaken delete, and a locked cloud account all have the same answer: a copy somewhere the problem cannot reach.
 
 Most people who lose everything had a backup of some kind. It was plugged in when the ransomware ran, or it was a sync folder that faithfully copied the damage, or nobody had ever tried to restore from it.

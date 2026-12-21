@@ -2,6 +2,8 @@
 
 ![Blue team and red team paths, training worth the time, and a certificate tier list.](../assets/headers/docs-careers.svg)
 
+Checked December 2026.
+
 This page is for people who want to learn security as a skill or a job. To protect a household you do not need it. Go to [Start here](start-here.md).
 
 If helping your family stay safe made you curious about doing this for a living, this page is a starting map: the two main sides of the field, what to learn first, which training is worth paying for, and which certificates employers ask for.

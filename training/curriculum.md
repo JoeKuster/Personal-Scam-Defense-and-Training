@@ -2,6 +2,8 @@
 
 ![Ten minutes a month for six months, plus optional extra sessions.](../assets/headers/training-curriculum.svg)
 
+Checked December 2026.
+
 One short item a month, about 10 to 15 minutes each, from government agencies and nonprofits. Do month 1 together. Afterward, send one link a month and talk about it for five minutes.
 
 Celebrate every scam the protected user reports. Never shame a click.
@@ -10,7 +12,7 @@ Celebrate every scam the protected user reports. Never shame a click.
 | --- | --- | --- |
 | 1 | [Phishing Quiz by Google Jigsaw](https://phishingquiz.withgoogle.com/), done together. Made-up name and email are fine | Interactive starting point. Write down the score to compare in month 6. It is not a grade |
 | 2 | [FTC: How To Recognize and Avoid Phishing Scams](https://consumer.ftc.gov/articles/how-recognize-and-avoid-phishing-scams) | The core warning signs in emails and texts |
-| 3 | [Deepfakes and cloned voices](../docs/deepfakes.md), [FTC: family emergency scams](https://consumer.ftc.gov/articles/scammers-use-fake-emergencies-steal-your-money) and [government impersonation scams](https://consumer.ftc.gov/articles/how-avoid-government-impersonation-scam). Then agree on a family code word | Impersonation calls: fake banks, agencies, and relatives in trouble |
+| 3 | [Deepfakes and cloned voices](../docs/deepfakes.md), [FTC: family emergency scams](https://consumer.ftc.gov/articles/scammers-use-fake-emergencies-steal-your-money) and [government impersonation scams](https://consumer.ftc.gov/articles/how-avoid-government-impersonation-scam). Then agree on a family passcode | Impersonation calls: fake banks, agencies, and relatives in trouble |
 | 4 | [FTC: How To Spot, Avoid, and Report Tech Support Scams](https://consumer.ftc.gov/articles/how-spot-avoid-and-report-tech-support-scams), plus the [fake CAPTCHA rule](../docs/scenarios.md#fake-captcha-and-paste-this-command-pages) | Fake virus pop-ups, remote-access tricks, and pages that tell you to paste a command |
 | 5 | [FTC: gift card scams](https://consumer.ftc.gov/articles/avoiding-and-reporting-gift-card-scams) and [romance scams](https://consumer.ftc.gov/articles/what-know-about-romance-scams) | Payment pressure, and scams that build a relationship first |
 | 6 | Retake the [Phishing Quiz](https://phishingquiz.withgoogle.com/), then do one practice scam call together using the [practice call prompt](../prompts/learner-prompts.md#practice-a-scam-phone-call) or a family member | Compare with month 1, and rehearse hanging up |

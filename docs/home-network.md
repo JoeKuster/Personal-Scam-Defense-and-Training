@@ -2,6 +2,8 @@
 
 ![Update the router, separate smart devices, and keep everything patched.](../assets/headers/docs-home-network.svg)
 
+Checked December 2026.
+
 Every device on your home network can see, and be seen by, the others. A cheap camera that never gets an update sits next to the laptop you bank on. This page shows how to separate them, how to keep everything updated without it becoming a chore, and what to do with devices that can no longer be updated.
 
 None of this replaces the [two rules](methodology.md#the-two-rules). Most losses come from a phone call or a message, not from a hacked light bulb. Do [Tier 0](tier-0-foundation.md) first. This page is for when the basics are done.
@@ -107,7 +109,7 @@ Before buying a new smart device, check how long the maker promises updates. A d
 
 ## Keeping everything updated without the chore
 
-Most successful attacks on devices use flaws that already had a fix available. Updating is the single most effective technical habit, and it can be mostly automatic.
+Many attacks use flaws that already had a fix available: the US CISA keeps a catalog of flaws known to be exploited, and lists one only "when there is a clear action for the affected organization to take", usually an update. [CISA](https://www.cisa.gov/known-exploited-vulnerabilities). Updating is the single most effective technical habit, and it can be mostly automatic.
 
 **1. Make a list once.** Walk round the house and write down everything that connects: computers, phones, tablets, the router, TVs, speakers, cameras, doorbells, printers, consoles, watches, the car. Use the [device inventory template](../templates/device-inventory.csv). You cannot update what you forgot you own.
 
@@ -194,7 +196,7 @@ TVs and streaming boxes get their own page: [smart TVs and streaming devices](sm
 
 ## Learn more
 
-- [NSA: best practices for securing your home network](https://media.defense.gov/2023/Feb/22/2003165170/-1/-1/0/CSI_BEST_PRACTICES_FOR_SECURING_YOUR_HOME_NETWORK.PDF)
+- [NSA: best practices for securing your home network](https://media.defense.gov/2023/Feb/22/2003165170/-1/-1/0/CSI_BEST_PRACTICS_FOR_SECURING_YOUR_HOME_NETWORK.PDF)
 - [UK NCSC: smart devices in the home](https://www.ncsc.gov.uk/guidance/smart-devices-in-the-home)
 - [CISA: Zero Trust Maturity Model](https://www.cisa.gov/zero-trust-maturity-model)
 - [NIST: Zero Trust Architecture (SP 800-207)](https://csrc.nist.gov/pubs/sp/800/207/final)

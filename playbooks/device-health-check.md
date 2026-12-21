@@ -2,6 +2,8 @@
 
 ![Decide whether a device is safe to keep, fix, or replace.](../assets/headers/playbooks-device-health-check.svg)
 
+Checked December 2026.
+
 Run this before spending money on anything else. A device that no longer gets security updates stays exploitable whatever you put on top of it.
 
 ## Steps

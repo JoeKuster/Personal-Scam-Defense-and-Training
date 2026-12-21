@@ -20,8 +20,10 @@ It starts with basics that cost nothing and take 15 minutes. It climbs, one leve
 | --- | --- | --- |
 | New to this and want to protect myself | [Start here](docs/start-here.md) (15 minutes, free) | [Free tools](docs/free-tools.md), [Scenario packs](docs/scenarios.md) |
 | Helping a parent, relative, or friend | [Start here](docs/start-here.md), then the [one-page guide](training/one-page-guide.md) | [Scenario packs](docs/scenarios.md), [Tier 2](docs/tier-2-managed-family.md) if problems continue |
+| Caring for an older relative | [Caregiver and older relative pack](docs/scenarios.md#caregiver-and-older-relative-pack) | [Scams families hit most](docs/scenarios.md#scams-families-hit-most-a-quick-list) |
+| Worried someone is tracking or watching my phone | [Stalkerware and trackers pack](docs/scenarios.md#stalkerware-and-trackers-pack) | [Trusted communication plan](docs/trusted-communication.md) |
 | A parent of children or teens | [Children and teens pack](docs/scenarios.md#children-and-teens-pack) | [Free tools](docs/free-tools.md#family-controls-for-children) |
-| Running a small business | [Small business payments pack](docs/scenarios.md#small-business-payments-pack) (free, one hour) | [Tier 3: Small business](docs/tier-3-small-business.md) |
+| Running a small business | [Small business payments pack](docs/scenarios.md#small-business-payments-pack) (free, one hour) | [Tier 3: Small business](docs/tier-3-small-business.md), then the [30/60/90-day rollout](playbooks/small-business-rollout.md) and an [incident response plan](playbooks/business-incident-response.md) |
 | The "family IT person" with a Microsoft tenant | [Worked example: Microsoft tenant](docs/microsoft-tenant-example.md) | [Managed enrollment playbook](playbooks/managed-enrollment.md) |
 | On Apple or Google, not Microsoft | [Alternatives](docs/alternatives.md) | The same tiers, different tools |
 
@@ -43,6 +45,7 @@ It starts with basics that cost nothing and take 15 minutes. It climbs, one leve
 | Pushing settings to many machines, or managing a relative's home server | [Systems management: Ansible and Azure Arc](docs/systems-management.md) | [Device hardening](docs/device-hardening.md) |
 | Choosing a hardening standard for a business | [Security baselines](docs/security-baselines.md) | [Device hardening](docs/device-hardening.md) |
 | Turning on encryption, or signing my own scripts and code | [Encryption, keys, and your own PKI](docs/encryption-and-pki.md) | [Backups](docs/backups.md) |
+| Wondering how accounts get taken over even with two-step sign-in | [Beyond the password](docs/beyond-the-password.md) | [Passkeys](docs/passkeys.md) |
 | Tired of passwords and codes | [Passkeys and phishing-resistant sign-in](docs/passkeys.md) | [Tier 1](docs/tier-1-family-basics.md) |
 | Wondering whether to pay for credit monitoring | [Credit freezes, and the limits of monitoring](docs/credit-freeze.md) | [Myths and marketing tricks](docs/myths.md) |
 | Traveling abroad | [International travel and border crossings](docs/travel-and-borders.md) | [Phone number pack](docs/scenarios.md#phone-number-pack) |
@@ -63,7 +66,7 @@ Want to report a scam, even one that did not work? See [How to report a scam](do
 
 Not sure what a word means? See the [glossary](docs/glossary.md).
 
-Status: version 2.3, December 2026. Products, menus, and prices change. Every price has an as-of date and a source in [docs/costs.md](docs/costs.md). Check before you buy. This is general guidance, not professional advice.
+Status: version 2.4, December 2026. Products, menus, and prices change. Every price has an as-of date and a source in [docs/costs.md](docs/costs.md). Check before you buy. This is general guidance, not professional advice.
 
 ![The four moves behind almost every scam: pretend to be someone you trust, rush you, get you to do the work, and cash out with a payment that cannot be undone](assets/diagram-four-moves.svg)
 
@@ -121,7 +124,7 @@ That is an example, not a requirement. The [alternatives](docs/alternatives.md) 
 ## The whole path in six steps
 
 1. Do the [first 15 minutes](docs/start-here.md).
-2. Run the [device health check](playbooks/device-health-check.md). If a device no longer gets security updates, fix that first. Nothing else matters as much.
+2. Run the [device health check](playbooks/device-health-check.md). If a device no longer gets security updates, fix that first. In this guide's view, nothing else matters as much.
 3. Put [Tier 0](docs/tier-0-foundation.md) and [Tier 1](docs/tier-1-family-basics.md) in place.
 4. Add the free [scenario packs](docs/scenarios.md) that fit.
 5. Start the [six-month training plan](training/curriculum.md) and print the [one-page guide](training/one-page-guide.md).
@@ -188,6 +191,7 @@ That is an example, not a requirement. The [alternatives](docs/alternatives.md) 
 | Path | What is in it | Level |
 | --- | --- | --- |
 | [docs/current-tactics.md](docs/current-tactics.md) | The most common attacker tactics, dated, with sources | Beginner |
+| [docs/beyond-the-password.md](docs/beyond-the-password.md) | Consent phishing, device codes, fake sign-in pages, prompt bombing, infostealers, SIM swaps, and what stops each | Beginner to helper |
 | [docs/myths.md](docs/myths.md) | Busted myths, and marketing tricks used to sell security | Beginner |
 | [docs/deepfakes.md](docs/deepfakes.md) | Cloned voices and fake video, and what still works | Beginner |
 | [docs/ai-safety.md](docs/ai-safety.md) | Using AI tools safely, including prompt injection | Beginner to helper |
@@ -203,6 +207,9 @@ That is an example, not a requirement. The [alternatives](docs/alternatives.md) 
 | [docs/microsoft-tenant-example.md](docs/microsoft-tenant-example.md) | The worked example: a Microsoft tenant for family or a small business | Advanced |
 | [docs/interaction-diagrams.md](docs/interaction-diagrams.md) | Six diagrams: a blocked link, an app request, a scam call, a remote-assist session, enrollment, and how the layers stack | Helper |
 | [playbooks/](playbooks/) | Step-by-step guides: device health check, managed enrollment, app allow-list, remote assist, dry run, ongoing operations | Helper to advanced |
+| [playbooks/business-incident-response.md](playbooks/business-incident-response.md) | A small business incident response plan and contact sheet | Business |
+| [playbooks/joiner-leaver.md](playbooks/joiner-leaver.md) | Setting up and removing staff accounts safely | Business |
+| [playbooks/small-business-rollout.md](playbooks/small-business-rollout.md) | Tier 3 in order over 90 days, with exit tests | Business |
 | [templates/](templates/) | CSV templates: device inventory, app allow-list, protection matrix worksheet | Helper |
 
 ### Learn and build
@@ -222,7 +229,7 @@ That is an example, not a requirement. The [alternatives](docs/alternatives.md) 
 - **Consent first.** Only manage devices with the owner's clear agreement. Explain what you will see by default, what you could see as an administrator, and what you promise not to look at. They can end it at any time.
 - **Least privilege.** The protected user gets a standard account, approved apps only, and no admin rights they do not need.
 - **Two rules for the protected user.** The contact-first rule: nobody who contacts you first gets a code, a password, a payment, or access to your device. The trusted-helper rule: only your named helper connects to your device, and only after you asked for help.
-- **Five habits behind the rules.** Fall back to the number or address you already had. Use a passphrase that never appears in a message or on a device. Never do what a web page tells you to do outside the page. Never install an app that lets someone see or control your screen unless your helper named it on a call you started. Treat a voice or a face as no proof, because both can be faked.
+- **Five habits behind the rules.** Fall back to the number or address you already had. Use a family passcode that is never sent in a message, and kept off phones and computers except in a helper's password manager. Never do what a web page tells you to do outside the page. Never install an app that lets someone see or control your screen unless your helper named it on a call you started. Treat a voice or a face as no proof, because both can be faked.
 - **Checks on the helper.** The helper never holds bank passwords, and a second trusted person knows the arrangement. See [methodology](docs/methodology.md#checks-on-the-helper).
 - **Prefer prevention over cleanup.** Stopping an app or a link at the door is cheaper than removing adware later.
 - **Never shame a click.** People who fear blame stop reporting. Reports are the best early warning you have.

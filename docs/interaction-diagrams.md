@@ -2,11 +2,15 @@
 
 ![Step-by-step pictures of how each layer stops a scam.](../assets/headers/docs-interaction-diagrams.svg)
 
+Checked December 2026.
+
 How the layers work together in everyday situations. "Helper" is the trusted helper. "User" is the protected user.
 
 Product names in these diagrams come from the Microsoft worked example. Other platforms use other names. See [alternatives](alternatives.md#translating-the-worked-example).
 
 ## 1. A scam link is tapped
+
+In words: a scam text arrives, and the user taps the link anyway. Filtering DNS may block the address. If not, web protection may show a warning. If neither knows the site yet, the fake page loads, but the password manager does not offer to fill it, so the user stops. The user sends the helper a screenshot. The helper confirms it was a scam and asks the user to report it (forward to 7726 where the carrier supports it, see [reporting](reporting.md)) and delete it.
 
 ```mermaid
 sequenceDiagram
@@ -33,10 +37,12 @@ sequenceDiagram
         User->>User: Password manager does not offer to fill, so the user stops
     end
     User->>Helper: Screenshot of the message and the warning
-    Helper-->>User: Thanks, it was a scam. Delete it and forward it to 7726
+    Helper-->>User: Thanks, it was a scam. Forward it to 7726, then delete it
 ```
 
 ## 2. The user wants a new app
+
+In words: the app is not in the managed store, so the user asks the helper. The helper checks the publisher, reviews, permissions, and ads. A safe app is approved in Intune and appears in the store. A risky one is declined with a safer option.
 
 ```mermaid
 sequenceDiagram
@@ -60,6 +66,8 @@ sequenceDiagram
 
 ## 3. Someone calls about a "virus"
 
+In words: a caller says the computer is infected and asks the user to install a support tool. The user remembers that only the helper connects, and hangs up. If the user tries to install the tool anyway, the device blocks it because it is not an approved app and the user is not an administrator. The user tells the helper, who confirms it was a scam.
+
 ```mermaid
 sequenceDiagram
     autonumber
@@ -82,6 +90,8 @@ sequenceDiagram
 
 ## 4. A real remote-assist session
 
+In words: the user contacts the helper first. The helper asks the user to open the approved remote tool. The user reads out the session ID and one-time code, allows screen sharing, and watches while the helper fixes the problem and ends the session. There is no permanent password and no unattended access.
+
 ```mermaid
 sequenceDiagram
     autonumber
@@ -100,6 +110,8 @@ sequenceDiagram
 ```
 
 ## 5. Enrolling a phone in managed mode
+
+In words, in order: pass the device health check; back up everything; record the apps; prove accounts work without this phone and remove its accounts; factory reset; scan the enrollment QR code; the helper signs in and sets the PIN with the user; required apps install; add the user's account and restore data; run the tests. If any test fails, fix it and test again before handing the phone back and revoking the enrollment token.
 
 ```mermaid
 %%{init: {'theme':'base','themeVariables':{'primaryColor':'#11111f','primaryTextColor':'#e8e8f5','primaryBorderColor':'#5ab3ff','lineColor':'#9664ff','secondaryColor':'#1a1a2e','tertiaryColor':'#050510','edgeLabelBackground':'#11111f','clusterBkg':'#050510','clusterBorder':'#9664ff','titleColor':'#5ab3ff','fontFamily':'Inter, Segoe UI, system-ui, sans-serif'}}}%%
@@ -120,6 +132,8 @@ flowchart TD
 ```
 
 ## 6. How the layers stack on one device
+
+In words: the people layer (the trusted-helper rule, training, the printed guide) sits on top of the app layer (approved apps, one safe browser, a password manager), the network layer (filtering DNS, web protection), and the device and account layers below them. Each layer catches some of what the others miss.
 
 ```mermaid
 %%{init: {'theme':'base','themeVariables':{'primaryColor':'#11111f','primaryTextColor':'#e8e8f5','primaryBorderColor':'#5ab3ff','lineColor':'#9664ff','secondaryColor':'#1a1a2e','tertiaryColor':'#050510','edgeLabelBackground':'#11111f','clusterBkg':'#050510','clusterBorder':'#9664ff','titleColor':'#5ab3ff','fontFamily':'Inter, Segoe UI, system-ui, sans-serif'}}}%%

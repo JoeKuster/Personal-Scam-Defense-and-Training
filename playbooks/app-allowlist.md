@@ -2,7 +2,11 @@
 
 ![List the apps in use, then allow only those.](../assets/headers/playbooks-app-allowlist.svg)
 
+Checked December 2026.
+
 On a fully managed phone, only approved apps come back after the reset. Inventory first, then sort every app into Sanctioned, Unsanctioned or Review.
+
+This playbook covers Android phones. For Windows PCs, the equivalent is to list installed programs (`winget list` shows most of them), keep daily users as standard users so they cannot install software, and consider Microsoft's App Control for Business in audit mode first, then enforced. [Microsoft](https://learn.microsoft.com/windows/security/application-security/application-control/app-control-for-business/appcontrol).
 
 ## Inventory
 

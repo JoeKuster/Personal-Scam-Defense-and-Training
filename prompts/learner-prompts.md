@@ -2,6 +2,8 @@
 
 ![Prompts for learning the basics at your own pace.](../assets/headers/prompts-learner-prompts.svg)
 
+Checked December 2026.
+
 For anyone who wants to get better at spotting scams. No technical skill needed. Read the [safety rules](README.md#safety-rules-for-using-ai-with-this-topic) once before you start.
 
 These prompts work on their own. For answers that match this guide, paste the [context pack](context-pack.md) as your first message.
@@ -126,15 +128,15 @@ Help me plan a ten-minute conversation: how to open it, two things to ask them, 
 Give me words I can actually say.
 ```
 
-## Set up a family code word
+## Set up a family passcode
 
 ```text
-Help my family set up a code word for emergency phone calls.
+Help my family set up a family passcode for emergency phone calls.
 Explain in five sentences why we need one now that voices can be faked.
 Give us rules for choosing a good one, how to share it safely, and what to do when a caller cannot say it.
 Include these rules: it is for family and our helper only, never a bank. It can only rule a caller out, never in, so we still hang up and call back on the number we already had. It changes only face to face.
 Then write a short practice script: one person calls pretending to be in trouble, the other asks for the word.
-Do not suggest a specific code word for us to use, and do not ask us to tell you ours. We must never type it into a chat.
+Do not suggest a specific passcode for us to use, and do not ask us to tell you ours. We must never type it into a chat.
 ```
 
 ## Pick my scenario packs

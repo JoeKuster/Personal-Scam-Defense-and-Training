@@ -2,6 +2,8 @@
 
 ![Ten device threats scored against five tiers, and how to build your own.](../assets/headers/docs-protection-matrix.svg)
 
+Checked December 2026.
+
 New here? You do not need this page yet. Go to [Start here](start-here.md). This page is for the helper who is planning what to add next.
 
 The protection matrix is the core of this method. It is a table with **threats down the side** and **protection levels across the top**. Each cell holds a score from 0 to 3 for how well that level covers that threat. Every tier includes the controls of the tiers below it.
@@ -87,7 +89,7 @@ For these rows, a 2 means an agreed rule plus a safeguard at the bank or carrier
 Notes on these scores:
 
 - **Row B stays at 1.** A person who has been convinced over weeks will raise their own limits. It reaches 2 only if a second person receives the account alerts, or the bank requires a second approver for large transfers.
-- **Row D is 2, not 3.** A credit freeze blocks most new credit. It does not stop misuse of accounts you already have.
+- **Row D is 2, not 3.** A credit freeze blocks most new credit. It does not stop misuse of accounts you already have. [FTC](https://consumer.ftc.gov/articles/what-know-about-credit-freezes-fraud-alerts).
 - **Row E is 3 only when email and bank no longer use text-message codes.** With the carrier lock alone, score 2.
 
 The packs in this table cost nothing. For most households they are the best use of the next hour after Tier 1.
@@ -113,7 +115,7 @@ A retired parent with an Android phone and a Windows laptop, at Tier 1, who was 
 
 | Threat | Weight | Score today | Gap? | Next control | Cost |
 | --- | --- | --- | --- | --- | --- |
-| A. Impersonation calls | High | 1 | Yes | Family code word, call-back rule, call screening | Free |
+| A. Impersonation calls | High | 1 | Yes | Family passcode, call-back rule, call screening | Free |
 | C. Payment pressure | High | 1 | Yes | Transaction alerts, lower transfer limits | Free |
 | 4. Remote-access takeover | High | 1 | Yes | Tier 2 approved apps only | About $132 per year |
 | D. Identity theft and new accounts | Medium | 0 | Yes | Credit freeze at three bureaus | Free |

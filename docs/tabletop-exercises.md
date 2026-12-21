@@ -2,6 +2,8 @@
 
 ![Practice a bad day out loud, from your own phone to a whole company.](../assets/headers/docs-tabletop-exercises.svg)
 
+Checked December 2026.
+
 A tabletop exercise is a talk-through of a bad day. Nobody touches a real system. One person describes a made-up incident, a piece at a time, and everyone else says what they would do. You find the gaps while it is cheap to find them.
 
 Not sure what a word means? See the [glossary](glossary.md).
@@ -11,6 +13,8 @@ Not sure what a word means? See the [glossary](glossary.md).
 This page climbs four levels: yourself, your family, your small business, and an enterprise. Each level has ten scenario prompts. An AI assistant can run the exercise for you as the coordinator.
 
 > **Before you start: keep real secrets out.** A tabletop works with made-up details. Never type a real password, code, recovery key, account number, customer record, or network address into an AI tool. Use fake names and round numbers. In a business, check your AI policy first. See [using AI tools safely](ai-safety.md).
+
+> **Families:** read "How a tabletop works", then do [Level 1](#level-1-yourself-20-minutes) and [Level 2](#level-2-your-family-30-to-45-minutes). You can stop there. The frameworks, Level 3, and Level 4 are for businesses.
 
 ## How a tabletop works
 
@@ -130,9 +134,11 @@ Sit around a table. One person reads the coordinator's lines, or lets the AI run
 9. `Scenario: a child's game account was taken over and there are charges on the family card.`
 10. `Scenario: a relative has died. Scam calls and fake invoices start arriving within a week of the notice being published.`
 
-What you are looking for: does everyone know the passphrase and the helper's number? Who is the second person? Does anyone know where the paper list of accounts is?
+What you are looking for: does everyone know the family passcode and the helper's number? Who is the second person? Does anyone know where the paper list of accounts is?
 
 Read after: the [family verification pack](scenarios.md#family-verification-pack), [deepfakes](deepfakes.md), the [one-page guide](../training/one-page-guide.md).
+
+**Families can stop here.** The rest of this page is for businesses.
 
 ## Level 3: your small business (60 to 90 minutes)
 
@@ -200,13 +206,13 @@ These show the rhythm. The coordinator gives a little, asks, and waits.
 >
 > **Coordinator:** Of course you would. He says a lawyer will come on the line. The lawyer wants 4,000 today, in cash, and a courier will collect it. What do you do now?
 >
-> **Grandma:** Ask him the family code word.
+> **Grandma:** Ask him the family passcode.
 >
 > **Coordinator:** 2 points, and a bonus point: nobody prompted you. He says he is too upset to remember. What does that tell you?
 >
 > **Grandson (playing himself):** That it is not me. And even if he got it right, she should still hang up and ring my real number.
 >
-> **Coordinator:** 2 points. The passphrase can say no. It can never say yes. Inject: Grandma rings the real number and it goes to voicemail. Who is next on the list?
+> **Coordinator:** 2 points. The family passcode can say no. It can never say yes. Inject: Grandma rings the real number and it goes to voicemail. Who is next on the list?
 
 ### Level 3: the changed bank details
 

@@ -2,6 +2,8 @@
 
 ![Device management, sign-in rules, and payment checks for a small team.](../assets/headers/docs-tier-3-small-business.svg)
 
+Checked December 2026.
+
 **Cost:** about $22 per user per month at list price for Microsoft 365 Business Premium (about $264 per year paid upfront). **Goal:** everything in Tier 2, plus access that depends on device health, endpoint detection and response, and protection for business email.
 
 Use this tier for a business with staff, customer data, invoices, or payments. Business Premium is sold for organizations of up to 300 users.
@@ -23,10 +25,33 @@ Use this tier for a business with staff, customer data, invoices, or payments. B
 3. **Devices:** everything from Tier 2, plus Windows Autopilot or Entra join for company laptops, BitLocker, local admin rights removed.
 4. **Email:** Defender for Office 365 Safe Links and Safe Attachments on, impersonation protection for owners and finance staff, SPF, DKIM and DMARC on every domain the business owns (including parked ones).
 5. **Payments:** a written rule that any change to bank details is confirmed by a phone call to a known number, never by replying to the email. This is free and belongs in place before you buy anything. Email filtering does not help when a vendor's real mailbox has been broken into.
-6. **Backups:** OneDrive known folder move for laptops, plus a separate backup of Microsoft 365 data if the business cannot afford to lose it.
+6. **Backups:** OneDrive known folder move for laptops, plus a separate backup of Microsoft 365 data. Backing up that data is the business's job, not Microsoft's. See [backups](backups.md).
 7. **Training:** the [six-month curriculum](../training/curriculum.md) for everyone, plus a 15-minute session on invoice and payment fraud for anyone who pays bills.
 8. **Read alongside:** [passkeys for a small business](passkeys.md#for-a-small-business), [backups for a small business](backups.md#for-a-small-business), [how Conditional Access decides](device-hardening.md#linking-the-tools-together-conditional-access), [AI rules](ai-safety.md#for-a-small-business), and [physical security](physical-security.md#for-a-small-business).
 9. **Practice:** run a [tabletop exercise](tabletop-exercises.md#level-3-your-small-business-60-to-90-minutes) twice a year, and write up the gaps.
+
+## Low-cost hardening that is easy to miss
+
+- **Windows LAPS:** a unique, rotated local administrator password on every PC, "available at no cost". [Microsoft](https://learn.microsoft.com/windows-server/identity/laps/laps-overview).
+- **Restrict user consent to apps,** so a phishing link cannot get an app into someone's mailbox. [Microsoft](https://learn.microsoft.com/entra/identity/enterprise-apps/configure-user-consent). See [beyond the password](beyond-the-password.md).
+- **Block automatic external forwarding** explicitly. [Microsoft](https://learn.microsoft.com/defender-office-365/outbound-spam-policies-external-email-forwarding).
+- **Protect the domain:** MFA on the registrar account, registrar lock on, and a periodic review of DNS records. [ICANN](https://www.icann.org/news/blog/do-you-have-a-domain-name-here-s-what-you-need-to-know-part-4).
+- **A business password manager** with shared vaults by role, so leavers can be removed cleanly. See [costs](costs.md) and the [joiner and leaver playbook](../playbooks/joiner-leaver.md).
+- **Secure Score** as the monthly measure. [Microsoft](https://learn.microsoft.com/defender-xdr/microsoft-secure-score).
+
+For the order to do all of this in, see the [30/60/90-day rollout](../playbooks/small-business-rollout.md). For the bad day, see the [incident response plan](../playbooks/business-incident-response.md).
+
+## Compliance and insurance basics
+
+Not legal advice. These are pointers to the official starting places.
+
+| If your business | Look at | Source |
+| --- | --- | --- |
+| Prepares taxes, brokers mortgages, lends, or finances car sales, among others (US) | The FTC Safeguards Rule: a written security program, and notice to the FTC as soon as possible, and no later than 30 days after discovery, of a breach of unencrypted information about 500 or more people | [FTC](https://www.ftc.gov/business-guidance/resources/ftc-safeguards-rule-what-your-business-needs-know) |
+| Handles patient health information (US) | The HIPAA Security Rule and its risk analysis. A free Security Risk Assessment tool is aimed at small practices | [HHS](https://www.hhs.gov/hipaa/for-professionals/security/guidance/guidance-risk-analysis), [HealthIT.gov tool](https://www.healthit.gov/security-risk-assessment-tool/) |
+| Takes card payments | PCI DSS. The self-assessment questionnaire you need depends on how you take cards; ask your bank or payment provider | [PCI SSC](https://www.pcisecuritystandards.org/faq/articles/Frequently_Asked_Question/which-self-assessment-questionnaire-saq-should-i-complete) |
+| Holds personal data of customers anywhere in the US | State breach notification laws, which exist in all 50 states | [NCSL](https://www.ncsl.org/technology-and-communication/security-breach-notification-laws) |
+| Is thinking about cyber insurance | First-party and third-party coverage, and what the insurer requires before and after an incident | [FTC](https://www.ftc.gov/business-guidance/small-businesses/cybersecurity/cyber-insurance) |
 
 ## Licensing trap
 

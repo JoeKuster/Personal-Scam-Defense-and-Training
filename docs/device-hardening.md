@@ -2,6 +2,8 @@
 
 ![Lock down phones and computers by hand, and what a management tool adds.](../assets/headers/docs-device-hardening.svg)
 
+Checked December 2026.
+
 "Hardening" means changing a device's settings so there are fewer ways in. You can do a great deal of it by hand, for free, on the phones and computers you already own. A management tool does the same job across many devices at once, and keeps checking that the settings stay put.
 
 This page covers both, and where the line between them sits.
@@ -39,7 +41,7 @@ Everything here is free and done by hand on each device. For the exact menu path
 2. **A screen lock,** with a PIN of six digits or more, or a strong password, and a short auto-lock time.
 3. **Turn on disk encryption.** It scrambles the drive so a thief cannot read it. Phones do this once a passcode is set. On computers, turn on BitLocker or Device Encryption (Windows) or FileVault (Mac). Before you turn it on, or today if it is already on, find the recovery key and write it down on paper. On Windows it is usually saved to your Microsoft account. A firmware update or repair can ask for it without warning, and without it the data is gone.
 4. **Find-my-device on,** so a lost device can be locked or erased.
-5. **Daily use on a standard account, not an administrator account.** This one change blocks a large share of malware and most "just type your password to continue" tricks. First create a separate administrator account, sign in to it once, and save its password in your password manager. Only then change your daily account to standard. Never leave a computer with no administrator account you can sign in to.
+5. **Daily use on a standard account, not an administrator account.** In the guide's experience this one change stops many installers and most "just type your password to continue" tricks, because anything that needs administrator rights must ask for the separate administrator password. First create a separate administrator account, sign in to it once, and save its password in your password manager. Only then change your daily account to standard. Never leave a computer with no administrator account you can sign in to.
 6. **Apps only from the official store** or the maker's own site.
 7. **Remove apps and browser add-ons you do not use.**
 8. **Built-in protection left on:** Windows Security, Gatekeeper and XProtect on Mac, Play Protect on Android.
@@ -98,7 +100,7 @@ The real gain comes when the tools talk to each other.
 
 ![How Conditional Access decides: a device is checked for compliance, then the sign-in service allows, asks for stronger sign-in, or blocks](../assets/diagram-conditional-access.svg)
 
-The result: a device that is infected, out of date, or unknown is locked out of your email and files automatically, until it is fixed. A stolen password used from a stranger's laptop gets nowhere, because that laptop is not one of yours. This is [zero trust](home-network.md#the-idea-do-not-trust-a-device-because-of-where-it-is) working as intended: access depends on who you are and on the state of the device, checked each time.
+The result: a device that is infected, out of date, or unknown is locked out of your email and files automatically, until it is fixed. A stolen password used from a stranger's laptop gets nowhere, because that laptop is not one of yours, provided the policy requires a compliant device for every app. It does not stop an attacker who steals a sign-in token or session cookie that was already issued to your device, for example through a fake sign-in page or malware. Microsoft's token protection binds tokens to the device to close that gap, but it needs Entra ID P2 and covers only some apps. [Microsoft](https://learn.microsoft.com/entra/identity/devices/protecting-tokens-microsoft-entra-id), [token protection](https://learn.microsoft.com/entra/identity/conditional-access/concept-token-protection). This is [zero trust](home-network.md#the-idea-do-not-trust-a-device-because-of-where-it-is) working as intended: access depends on who you are and on the state of the device, checked each time.
 
 Conditional Access can also require phishing-resistant sign-in for sensitive roles, block sign-ins from countries you never visit, and limit what an unmanaged device may download.
 
@@ -121,7 +123,7 @@ This is an opinion, offered with affection, from someone who uses the product da
 What that means in practice:
 
 - **Expect many portals.** Entra, Intune, Defender, Purview, and the Microsoft 365 admin center each have their own, with settings that overlap.
-- **Names and menus change often.** Instructions more than a year old are frequently wrong. Check the date on any guide, including this one.
+- **Names and menus change often.** In the author's experience, instructions more than a year old are often out of date. Check the date on any guide, including this one.
 - **Licensing decides what you can turn on.** The same feature can sit in different plans. See [costs](costs.md).
 - **Start small.** Turn on one policy, in report-only mode where that is offered, and watch it for a week before enforcing it.
 - **Always keep two emergency admin accounts** outside your Conditional Access policies, with hardware keys stored separately. A wrong policy can lock everyone out, including you.

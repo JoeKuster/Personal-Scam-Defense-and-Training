@@ -2,6 +2,8 @@
 
 ![Settings for Windows, Mac, Linux, Android, and iPhone.](../../assets/headers/docs-platforms-readme.svg)
 
+Checked December 2026.
+
 Settings that matter for scam defense on each system, in the order worth doing. Everything here is built in and free.
 
 | Your device | Guide |

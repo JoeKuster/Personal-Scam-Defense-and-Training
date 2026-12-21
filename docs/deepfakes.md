@@ -2,7 +2,9 @@
 
 ![Cloned voices and fake video, and the checks that still work.](../assets/headers/docs-deepfakes.svg)
 
-A deepfake is audio, video, or a picture made by a computer to look or sound like a real person. A few seconds of someone's voice from a video or a voicemail greeting is enough to copy it. Live video can be faked too.
+Checked December 2026.
+
+A deepfake is audio, video, or a picture made by a computer to look or sound like a real person. A short clip of someone's voice from a video or a voicemail greeting can be enough to copy it: the FTC warns scammers need only "a short audio clip" ([FTC](https://consumer.ftc.gov/consumer-alerts/2023/03/scammers-use-ai-enhance-their-family-emergency-schemes)), and McAfee's own test got a close match from three seconds of audio ([McAfee](https://www.mcafee.com/content/dam/consumer/en-us/resources/cybersecurity/artificial-intelligence/rp-beware-the-artificial-impostor-report.pdf)). Live video can be faked too.
 
 This changes one old habit. **Recognizing a voice or a face no longer proves who you are talking to.** What still works is checking through something the scammer does not have.
 
@@ -25,7 +27,7 @@ Each of these has a simple answer below. For the extortion case, go straight to 
 None of these depend on spotting the fake.
 
 1. **Hang up and call back on the old number.** Use the number already saved in your phone, the number on the back of your card, or a paper bill. A real emergency survives a two-minute call back. This is the check that always works.
-2. **A code word or passphrase,** for family and your helper only. It can only say no, never yes: a caller who cannot say it is a scammer, and a caller who can say it still gets a call back. Never say it on a call that is recorded, transcribed, or joined by an AI note-taker, and never type it into an AI chat. See the [family verification pack](scenarios.md#family-verification-pack) and the [trusted communication plan](trusted-communication.md).
+2. **A family passcode,** for family and your helper only. It can only say no, never yes: a caller who cannot say it is a scammer, and a caller who can say it still gets a call back. Never say it on a call that is recorded, transcribed, or joined by an AI note-taker, and never type it into an AI chat. See the [family verification pack](scenarios.md#family-verification-pack) and the [trusted communication plan](trusted-communication.md).
 3. **Do not trust a "new number" or "new email."** "I lost my phone, this is my new number" is the opening line of the scam. Check on the old number first.
 4. **Ask something only the real person would know.** A wrong answer proves it is fake. A right answer proves nothing, because the scammer may be reading the real person's messages. Still call back.
 5. **A second person only counts if you called them yourself.** Anyone the caller puts on the line is part of the call.

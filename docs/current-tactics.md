@@ -2,6 +2,8 @@
 
 ![The most common scam tactics as of December 2026, with sources.](../assets/headers/docs-current-tactics.svg)
 
+Checked December 2026.
+
 **Snapshot date: 20 December 2026.** Tactics change every few months. This page is dated on purpose, and it will go stale. The defenses in the right-hand column change far more slowly than the tricks do.
 
 Each row is drawn from a public source. Where a row rests on news coverage and not on an agency's or company's own report, it says so.
@@ -48,16 +50,21 @@ If you remember the [two rules](methodology.md#the-two-rules), you already have 
 
 Rows 11, 13, 14 (the crypto kiosk part), 16, 18, and 19 rest partly on news coverage or older data. The others come from the agency or company reports listed below.
 
+**Sources by row:**
+[1](https://www.ukfinance.org.uk/policy-and-guidance/reports/half-year-fraud-report-2026), [2](https://www.ic3.gov/PSA/2024/PSA241203), [3](https://www.ic3.gov/PSA/2026/PSA260917), [4](https://www.microsoft.com/en-us/security/blog/2026/08/28/terminalfix-campaign-deploys-reverse-tunnel-through-multistage-intrusion), [5](https://www.microsoft.com/en-us/security/blog/2026/09/02/impersonating-it-support-threat-actors-turn-remote-session-into-enterprise-wide-access), [6](https://blog.google/innovation-and-ai/technology/safety-security/fraud-scams-advisory-december-2026/), [7](https://www.ic3.gov/PSA/2026/PSA260901), [8](https://www.okta.com/blog/threat-intelligence/when-enrollment-isnt-enough/), [9](https://www.ic3.gov/PSA/2024/PSA240412), [10](https://www.malwarebytes.com/blog/mobile/2026/08/new-android-malware-lets-criminals-use-your-bank-card-in-real-time), [11](https://www.ic3.gov/PSA/2024/PSA241203), [12](https://blog.google/innovation-and-ai/technology/safety-security/fraud-scams-advisory-december-2026/), [13](https://www.ic3.gov/PSA/2024/PSA240911), [14](https://www.ic3.gov/PSA/2026/PSA260615), [15](https://www.ic3.gov/PSA/2026/PSA260720), [16](https://cloud.google.com/blog/topics/threat-intelligence/cybercriminals-weaponize-fake-ai-websites/), [17](https://www.ftc.gov/news-events/data-visualizations/data-spotlight/2026/04/reported-losses-scams-social-media-eight-times-higher-2020), [18](https://www.ftc.gov/news-events/data-visualizations/data-spotlight/2024/12/paying-get-paid-gamified-job-scams-drive-record-losses), [19](https://www.microsoft.com/en-us/security/blog/2025/03/13/phishing-campaign-impersonates-booking-com-delivers-a-suite-of-credential-stealing-malware/), [20](https://consumer.ftc.gov/consumer-alerts/2026/03/how-avoid-scams-while-applying-esta).
+The Trend column is the guide's judgment from these reports.
+
+
 ![Labeled example of a scam: a text claiming to be from a bank, with a deadline and a look-alike link. Never tap a link in a text](../assets/mock-scam-text.svg)
 
 ## What changed in the second half of 2026
 
-- **A short video call no longer proves identity.** Live face and voice swapping is now cheap enough to be used in ordinary fraud.
-- **Attackers are going round strong sign-in, not through it.** As passkeys spread, the tricks moved to "your passkey is broken, use a text code," to app approvals, and to codes typed into the real sign-in page.
-- **Fake support numbers are being planted for AI answers and search summaries to repeat.**
-- **Branded business profiles in messaging apps are being faked,** often with a QR code in place of a link.
-- **Help-desk impersonation moved into workplace chat.** A message from "IT" in Teams feels internal even when it comes from outside.
-- **Some old tactics are being displaced, not ended.** After a large fake-login service was disrupted in early 2026, activity shifted toward app-approval and code-entry tricks.
+- **A short video call no longer proves identity.** The FBI warns criminals use AI-generated video in real-time video chats. [FBI](https://www.ic3.gov/PSA/2024/PSA241203), [Google](https://blog.google/innovation-and-ai/technology/safety-security/fraud-scams-advisory-december-2026/).
+- **Attackers are going round strong sign-in, not through it.** As passkeys spread, the tricks moved to "your passkey is broken, use a text code," to app approvals, and to codes typed into the real sign-in page. [Okta](https://www.okta.com/blog/threat-intelligence/when-enrollment-isnt-enough/), [FBI](https://www.ic3.gov/PSA/2026/PSA260901).
+- **Fake support numbers are being planted for AI answers and search summaries to repeat.** [Google](https://blog.google/innovation-and-ai/technology/safety-security/fraud-scams-advisory-december-2026/).
+- **Branded business profiles in messaging apps are being faked.** [Google](https://blog.google/innovation-and-ai/technology/safety-security/fraud-scams-advisory-december-2026/).
+- **Help-desk impersonation moved into workplace chat.** A message from "IT" in Teams feels internal even when it comes from outside. [Microsoft](https://www.microsoft.com/en-us/security/blog/2026/09/02/impersonating-it-support-threat-actors-turn-remote-session-into-enterprise-wide-access).
+- **Some old tactics are being displaced, not ended.** After the Tycoon 2FA fake-login service was disrupted in March 2026, its activity returned within days in a smaller, scattered form. [CrowdStrike](https://www.crowdstrike.com/en-us/blog/tycoon2fa-phishing-as-a-service-platform-persists-following-takedown/), [Barracuda](https://blog.barracuda.com/2026/04/16/threat-spotlight-tycoon-2fa-scattered-everywhere).
 
 ## The numbers
 

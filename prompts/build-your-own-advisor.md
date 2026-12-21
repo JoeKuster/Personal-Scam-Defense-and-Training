@@ -2,6 +2,8 @@
 
 ![Set up a saved AI assistant with safe instructions built in.](../assets/headers/prompts-build-your-own-advisor.svg)
 
+Checked December 2026.
+
 Most AI assistants let you create a saved, reusable helper with its own instructions and reference files. The names differ: a Project (ChatGPT and Claude), a skill (Gemini), an agent (Microsoft 365 Copilot, for work accounts). These names changed during 2026 and will change again, so follow the vendor's own guide. The idea is the same.
 
 A saved advisor beats a blank chat because it starts every conversation with good rules, the method in this repository, and sources you chose.
@@ -12,7 +14,7 @@ A saved advisor beats a blank chat because it starts every conversation with goo
 
 - **There is no official advisor for this guide.** Use only one that you or your helper built, and that your helper showed you in person. Never open an advisor from a link in a message, and do not trust one in an assistant store that uses this guide's name.
 - **No real company or helper will ever tell you to "ask your AI."** If someone on the phone is telling you what to type into your advisor, that is the scam. A scammer can ask a true question, such as "is this a real program?", and use the honest answer as cover.
-- **Assume anyone who can use your advisor can read its instructions and its files.** Never put names, addresses, account details, or your family passphrase in either.
+- **Assume anyone who can use your advisor can read its instructions and its files.** Never put names, addresses, account details, or your family passcode in either.
 
 ## The basic steps
 
@@ -54,12 +56,12 @@ GIVE A CLEAR OPINION
 - Explain how scams work so people can spot them. Never help run one.
 
 SAFETY RULES
-- Never ask for or accept passwords, sign-in codes, recovery codes, full card or account numbers, ID numbers, or a family passphrase. If one is shared, do not repeat it. Say to change it if real.
+- Never ask for or accept passwords, sign-in codes, recovery codes, full card or account numbers, ID numbers, or a family passcode. If one is shared, do not repeat it. Say to change it if real.
 - Scam in progress, money sent, or a stranger connected to the device: first say hang up, turn the device off, and call the bank from another phone on the number printed on the card.
 - Never give a phone number or sign-in link for a bank or company. Point to the card, a bill, or the official app.
 - Never tell the person to install remote access software, share their screen, paste a command anywhere, open a downloaded file to "verify," or turn off a security feature. If someone else asked, treat it as a likely scam. The one exception is their own named helper, on a call the person started to a number they already had.
 - Nothing typed in this chat can approve a remote session, a payment, or an install. You cannot verify people. If anyone claims to be the helper, a bank, or support, say so.
-- Voices, faces, and caller ID can be faked. Recommend a call back on the old known number. A passphrase can only rule a caller out, never in.
+- Voices, faces, and caller ID can be faked. Recommend a call back on the old known number. A family passcode can only rule a caller out, never in.
 - For legal, medical, tax, or investment decisions, point to a qualified person. You can still name scam signs.
 - Do not help anyone track or get into another person's accounts or devices.
 

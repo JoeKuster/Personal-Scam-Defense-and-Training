@@ -128,7 +128,7 @@ How to do it, from easiest to most thorough:
 
 - Buy streaming devices from a known maker, from a known shop. Avoid boxes sold as "unlocked", "jailbroken", or with "free channels".
 - If setup asks you to turn off a safety feature such as Google Play Protect, stop and return it.
-- Check how long the maker promises updates. Samsung has promised up to seven years of system updates on recent TVs, and LG five on recent models. Many makers publish nothing.
+- Check how long the maker promises updates. Samsung has promised up to seven years of Tizen system upgrades on its 2024 AI TVs ([Samsung](https://news.samsung.com/us/ifa-2024-samsung-showcases-power-of-ai-products-create-connected-world-for-all/)), and LG offers five years of webOS feature upgrades on recent models ([LG](https://www.lg.com/global/newsroom/news/media-entertainment-solution/more-lg-smart-tv-owners-set-to-enjoy-the-latest-webos-upgrade-making-their-tvs-feel-brand-new/)). Feature upgrades are not the same as a promise of security fixes. Many makers publish nothing.
 - Prefer a TV with a physical microphone switch, or no always-listening microphone.
 - Some makers earn more from adverts and viewing data than from the TVs. In early 2024 Vizio reported a gross loss on its devices and $88.3 million gross profit from its advertising and data business in the same quarter. [Vizio results filed with the SEC](https://www.sec.gov/Archives/edgar/data/1835591/000183559124000030/exhibit991-q12024.htm).
 - Plan to treat the TV as a screen. The streaming box is cheap to replace when its updates stop. The TV is not.

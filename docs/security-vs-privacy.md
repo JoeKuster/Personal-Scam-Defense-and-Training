@@ -118,7 +118,7 @@ To be fair, some claims have held up when tested. Private Internet Access produc
 
 The VPN market looks crowded and is not.
 
-- One company, Kape Technologies, owns ExpressVPN, CyberGhost, Private Internet Access, and ZenMate. [The Register](https://www.theregister.com/2021/09/14/expressvpn_bought/).
+- One company, Kape Technologies, owns ExpressVPN, CyberGhost, and Private Internet Access, and folded ZenMate into CyberGhost in 2023. [Comparitech](https://www.comparitech.com/blog/vpn-privacy/best-zenmate-vpn-alternatives/). [The Register](https://www.theregister.com/2021/09/14/expressvpn_bought/).
 - A 2025 study by Citizen Lab researchers found three groups of Android VPN apps that looked independent, shared hidden ownership and the same security flaws, and had more than 700 million downloads between them. [Citizen Lab: Hidden Links](https://citizenlab.ca/2025/08/hidden-links-analyzing-secret-families-of-vpn-apps/).
 - The seven apps in the 2020 leak above appeared to be one white-labeled service: the same product sold under seven names. [Comparitech](https://www.comparitech.com/blog/information-security/ufo-vpn-data-exposure/).
 

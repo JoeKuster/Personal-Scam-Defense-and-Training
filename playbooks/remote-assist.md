@@ -2,6 +2,8 @@
 
 ![Help someone remotely without teaching them a scammer's moves.](../assets/headers/playbooks-remote-assist.svg)
 
+Checked December 2026.
+
 The protected user learns one rule: **only the trusted helper connects, only through the approved tool, and only after the user asked for help.** They never install anything, share their screen, or read out numbers from an app unless they called the helper first, on the helper's printed number. A text, an email, or an incoming call is never enough, even if it shows the helper's name or voice. See the [family verification pack](../docs/scenarios.md#family-verification-pack).
 
 Prefer a tool where the user taps Accept on a named helper over a tool where the user reads out an ID and password. Reading out numbers is exactly what a cloned voice asks for. If your tool needs it, the numbers are read out only on a call the user started.
@@ -25,6 +27,8 @@ Intune Remote Help is not an option for personal phones: on Android it supports 
 
 Other tools that can fill the same role (Quick Assist, Chrome Remote Desktop, Apple screen sharing, and commercial tools) are listed in [alternatives](../docs/alternatives.md#the-jobs-and-who-can-do-them). Whatever you choose, the rule is the same: the user starts every session, and nothing allows unattended access.
 
+**For a small business:** commercial use of TeamViewer's free tier is not allowed, so use a paid plan, a self-hosted tool, or Quick Assist for occasional help. Microsoft's Intune Remote Help is a paid add-on aimed at managed company devices. [TeamViewer](https://www.teamviewer.com/en-us/legal/product-descriptions/teamviewer-remote/), [Microsoft](https://learn.microsoft.com/intune/remote-help/).
+
 **Selection rule:** choose a tool that can be limited to accept connections only from the helper's account or the helper's server. If your tool or plan cannot do that, pick another tool.
 
 ## Option A: TeamViewer free tier
@@ -45,6 +49,8 @@ Other tools that can fill the same role (Quick Assist, Chrome Remote Desktop, Ap
 6. **Avoid** running the relay on a security-critical host (for example a VPN or zero-trust connector), and avoid putting a VPN client on the phone just for remote assist: Android allows one VPN at a time, and Defender web protection already uses it.
 
 Because every client is pinned to your server, a stranger using the public service cannot reach the protected user's device. Pinning does not stop a scammer talking the user into a different tool or a screen share, so the rule still matters.
+
+**Back up the server's key pair** (the id_ed25519 files that hbbs creates) somewhere offline and encrypted. Every client is pinned to that public key: if the server is rebuilt with a new key, every client must be updated by hand.
 
 RustDesk sessions are end-to-end encrypted, so the relay cannot read the traffic. RustDesk Server Pro adds an audit log, access control, 2FA and centralized settings for a yearly fee, which is usually more than a family needs.
 

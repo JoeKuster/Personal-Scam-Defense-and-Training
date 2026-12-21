@@ -2,6 +2,8 @@
 
 ![Where and how to report a scam, by type and by country.](../assets/headers/docs-reporting.svg)
 
+Checked December 2026.
+
 Reporting takes a few minutes and it matters. Reports get scam sites and phone numbers shut down, help banks and police connect cases, and sometimes help you get money back. You can report a scam even if you did not lose anything.
 
 > Lost money or gave someone access? Do the urgent steps in [If you were scammed](if-you-were-scammed.md) first. Call your bank before you fill in any form.
@@ -29,7 +31,7 @@ Never include your passwords or sign-in codes in a report. No real agency needs 
 
 | What you received | How to report it | What happens |
 | --- | --- | --- |
-| Scam text message | Forward it to **7726** (it spells SPAM). This works for ordinary texts, not for messages inside chat apps such as WhatsApp. Free with most carriers in the US, UK, Canada, Australia, and New Zealand. Then use "Report junk" or "Block and report spam" in your messaging app | Your carrier can block the sender |
+| Scam text message | Forward it to **7726** (it spells SPAM). This works for ordinary texts, not for messages inside chat apps such as WhatsApp. Free with most carriers in the US, UK, Canada, and New Zealand. In Australia, Telstra customers forward to 7226 instead, and others report to [Scamwatch](https://www.scamwatch.gov.au/report-a-scam). [Telstra](https://www.telstra.com.au/exchange/keep-snitching-on-scammers--how-our-new-7226-reporting-number-is). Then use "Report junk" or "Block and report spam" in your messaging app | Your carrier can block the sender |
 | Scam phone call | Hang up. Block the number in your phone app. In the US, report it at [ReportFraud.ftc.gov](https://reportfraud.ftc.gov/) | Feeds call-blocking lists |
 | Phishing email | Use the **Report phishing** or **Report junk** button in your email app. You can also forward it to reportphishing@apwg.org, an industry anti-phishing group | Trains the filter and gets the fake site taken down |
 | Fake or dangerous website | Report it to [Google Safe Browsing](https://safebrowsing.google.com/safebrowsing/report_phish/) and [Microsoft](https://www.microsoft.com/en-us/wdsi/support/report-unsafe-site) | Browsers start warning other people |
@@ -46,7 +48,7 @@ If a scam abused a specific payment service (a payment app, a wire service, a gi
 | Report to | Use it for |
 | --- | --- |
 | [ReportFraud.ftc.gov](https://reportfraud.ftc.gov/) | Any scam or bad business practice. The main consumer report. Shared with thousands of law enforcement agencies |
-| [IC3.gov](https://www.ic3.gov/) (FBI Internet Crime Complaint Center) | Online crime with a loss: business email fraud, investment and romance scams, ransomware, extortion. For a wire transfer, file as fast as you can. The first one to three days give the best chance of a recall |
+| [IC3.gov](https://www.ic3.gov/) (FBI Internet Crime Complaint Center) | Online crime with a loss: business email fraud, investment and romance scams, ransomware, extortion. For a wire transfer, file as fast as you can. Reporting within 72 hours gives the best chance of a recall ([FinCEN](https://www.fincen.gov/system/files/2026-04/RRPFactSheet.pdf)) |
 | [IdentityTheft.gov](https://www.identitytheft.gov/) | Someone used your identity. Gives you a personal recovery plan and an official report |
 | Your local police | Any loss. Ask for a report number. Banks and insurers often want one |
 | Your state attorney general | Scams by or against local businesses. Find yours at [naag.org](https://www.naag.org/find-my-ag/) |

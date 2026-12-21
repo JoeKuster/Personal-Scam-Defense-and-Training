@@ -29,7 +29,7 @@ The ten lines above are true at every tier. Before you print, fill in the blanks
 
 | If you have set up | Add this line |
 | --- | --- |
-| A code word or passphrase ([family verification pack](../docs/scenarios.md#family-verification-pack)) | "No passphrase, no money, no code, no access. Even with the passphrase: hang up and call back first." Do not print the passphrase itself |
+| A family passcode ([family verification pack](../docs/scenarios.md#family-verification-pack)) | "No passcode, no money, no code, no access. Even with the family passcode: hang up and call back first." Do not print the family passcode itself |
 | A password manager | "Your passwords live in your password manager. If it does not offer to fill one in, the site may be fake." |
 | Tier 2 approved apps | "New apps you asked for will show up in your app store." |
 | Tier 2 remote assist | "Your helper connects only through the approved app." |

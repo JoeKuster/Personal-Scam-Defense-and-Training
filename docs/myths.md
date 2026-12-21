@@ -2,6 +2,8 @@
 
 ![What is true, what is marketing, and how to judge a security product.](../assets/headers/docs-myths.svg)
 
+Checked December 2026.
+
 Two things make people less safe than they think. One is old advice that is no longer true. The other is advertising from companies that sell security products. Both lead to money spent in the wrong place and risks left open.
 
 There is no one product that makes anyone safe. Treat any advert that says so as a warning sign.
@@ -9,6 +11,16 @@ There is no one product that makes anyone safe. Treat any advert that says so as
 Not sure what a word means? See the [glossary](glossary.md).
 
 For VPN claims, "no logs" promises, and what privacy tools really do, see [security versus privacy](security-vs-privacy.md).
+
+## The five to remember
+
+In this guide's view, these five cause the most harm. The full table follows.
+
+1. **"If it sounds like them, it is them."** Voices and faces can be faked. Call back on the number you already had.
+2. **"Caller ID shows who is calling."** It can be faked. Hang up and call the number on your card.
+3. **"The bank will just refund me."** Payments you approved yourself are often not refunded.
+4. **"If it were a scam, the call would not know my details."** Scammers buy and look up details.
+5. **"Two-step sign-in makes me unhackable."** It helps a lot, but never approve a prompt or share a code you did not start.
 
 ## Busted myths
 
@@ -18,7 +30,7 @@ For VPN claims, "no logs" promises, and what privacy tools really do, see [secur
 | **"Macs do not get viruses, so I need nothing."** | Macs have good built-in protection, and password-stealing software for Mac is common anyway. It arrives when the user is talked past the Mac's own warnings | Keep the Mac updated and leave its built-in protection on. Never follow instructions to bypass a warning. See the [Mac guide](platforms/macos.md) |
 | **"iPhones cannot be hacked."** | Installing junk on an iPhone is hard. Tricking the owner is not. Calls, texts, fake websites, and screen sharing work on any phone | Follow the [iPhone guide](platforms/ios.md), and the two rules |
 | **"I can trust the From line in an email."** | The name shown can be anything the sender types. The address can be forged, or be a look-alike with one letter changed. A real colleague's account can also be taken over and used | Judge the request, not the sender. Anything about money, codes, or access gets checked another way |
-| **"If it sounds like them, it is them."** | A voice can be copied from a few seconds of audio. Live video can be faked too | Hang up and call back on the number you already had. See [deepfakes](deepfakes.md) |
+| **"If it sounds like them, it is them."** | A voice can be copied from a short audio clip ([FTC](https://consumer.ftc.gov/consumer-alerts/2023/03/scammers-use-ai-enhance-their-family-emergency-schemes)). Live video can be faked too ([FBI](https://www.ic3.gov/PSA/2024/PSA241203)) | Hang up and call back on the number you already had. See [deepfakes](deepfakes.md) |
 | **"Caller ID shows who is calling."** | The number and name shown can be faked, including your bank's real number | Hang up and call the number on your card |
 | **"The padlock means the site is safe."** | The padlock only means the connection is private. Nearly every scam site has one, and some browsers no longer show a padlock at all | Check the address, or better, use a saved bookmark or the official app |
 | **"It was the top search result, so it is official."** | The top results are often adverts. Scammers buy them for bank names, software downloads, and support numbers | Type the address yourself, or use the app. Never search for a support number |
@@ -30,7 +42,7 @@ For VPN claims, "no logs" promises, and what privacy tools really do, see [secur
 | **"Change your password every 90 days."** | Forced changes lead to weaker passwords. Current US government guidance (NIST) tells organizations not to require regular changes, and to require one only when there is a sign the password was exposed | Use unique passwords, and change one when a breach or a scam touches it |
 | **"I have nothing worth stealing."** | Attacks are automated, and your email account and device are worth money to a criminal | See [why you are a target](methodology.md#why-you-are-a-target) |
 | **"I would know if I had been hacked."** | Password-stealing software is built to be silent. Many people find out when a friend gets a scam message from their account | Check sign-in activity on your email now and then, and turn on sign-in alerts |
-| **"Only careless or older people fall for scams."** | Reported losses are spread across every age group and level of education. Younger adults report losing money more often. Older adults tend to lose more each time. Source: US Federal Trade Commission fraud reports | Drop the shame. Anyone in a hurry can be caught |
+| **"Only careless or older people fall for scams."** | Reported losses are spread across every age group and level of education. "People aged 20-29 reported losing money more often than people 70+", but "when older adults lost money, they lost far more". [FTC](https://consumer.ftc.gov/consumer-alerts/2025/03/top-scams-2024) | Drop the shame. Anyone in a hurry can be caught |
 | **"Private or incognito mode hides me."** | It only stops the browser saving history on that device. Websites, your internet provider, and your employer see the same as before | Use it for shared computers, not for safety |
 | **"Public Wi-Fi is always dangerous."** | Most sites and apps now use a secure connection, so the old risk is much smaller. The real dangers are fake sign-in pages and being told to install something | Never install anything to get online. See [travel](travel-and-borders.md#while-you-are-away) |
 | **"It is in the app store, so it is safe."** | Stores remove many bad apps, and still miss some. Fake copies of popular apps appear regularly | Go to the company's own website and follow its link to the app. Be wary of an app with a famous name but few reviews, or one that asks for more access than its job needs |

@@ -2,6 +2,8 @@
 
 ![Free. Updates, screen locks, and the two rules.](../assets/headers/docs-tier-0-foundation.svg)
 
+Checked December 2026.
+
 **Cost:** $0. **Time:** about 1 hour per device. **Goal:** a supported, updated, locked, backed-up device with a working way to recover accounts.
 
 Nothing in higher tiers can fix a device that no longer gets security updates. Do this tier first, for every device.

@@ -2,6 +2,8 @@
 
 ![Paste this first, so the assistant knows the method.](../assets/headers/prompts-context-pack.svg)
 
+Checked December 2026.
+
 Paste everything in the box below as your first message to an AI assistant, or save it as the instructions for a project. It summarizes this repository so the assistant can teach from it. Then use any prompt from the other pages.
 
 ```text
@@ -26,7 +28,7 @@ METHOD SUMMARY
 Roles: a "trusted helper" does the technical work for one or more "protected users." The protected user learns two rules.
 The contact-first rule: nobody who contacts me first gets a code, a password, a payment, or access to my device.
 The trusted-helper rule: only my named helper connects to my device, and only after I called them. Sharing my screen in a chat or video call counts.
-Five habits behind the rules: fall back to the number or address I already had, and confirm any "new number" or "new email" on the old one; use a passphrase with family and helper that is never texted, emailed, said on a recorded or AI-transcribed call, or typed into an AI chat (the passphrase can only rule a caller out, never in, so a call back still follows); never paste a command because a web page, caller, or chat said to (fake "prove you are human" pages do this). Also: never install an app that lets someone see or control my screen unless my helper named it on a call I started; and a voice or a face is not proof, because both can be faked.
+Five habits behind the rules: fall back to the number or address I already had, and confirm any "new number" or "new email" on the old one; use a family passcode with family and helper that is never texted, emailed, said on a recorded or AI-transcribed call, or typed into an AI chat (the family passcode can only rule a caller out, never in, so a call back still follows); never paste a command because a web page, caller, or chat said to (fake "prove you are human" pages do this). Also: never install an app that lets someone see or control my screen unless my helper named it on a call I started; and a voice or a face is not proof, because both can be faked.
 A voice, a face, caller ID, and the From line of an email are not proof. All can be faked.
 No single product makes anyone safe. A VPN does not stop phishing or scam calls. Macs and iPhones are targeted too. Passkeys and hardware security keys are the sign-in methods a fake site cannot capture, and they still do not stop malware, weak recovery options, or being talked into sending money.
 Be wary of fear-based security marketing. For any product, ask which threat it covers, what already covers it for free, and how I would know it worked.
@@ -86,7 +88,7 @@ Totals out of 18: 0, 5, 12. For these rows a 2 means an agreed rule plus a bank 
 
 Scenario packs (mostly free):
 - Money and identity: credit freeze at all three bureaus (US), alerts on every transaction, lower transfer limits, trusted contact on investment accounts, tax identity PIN. Anyone who contacts me and insists on gift cards, a wire, crypto, a payment app, gold, or cash by courier is a scammer. So is anyone who tells me to keep it secret or to lie to the bank.
-- Family verification: a code word or passphrase shared only in person, hang up and call back on the old known number, never trust a new number or email until the old one confirms it, voices and video can be deepfaked, let unknown numbers go to voicemail.
+- Family verification: a family passcode shared only in person, hang up and call back on the old known number, never trust a new number or email until the old one confirms it, voices and video can be deepfaked, let unknown numbers go to voicemail.
 - Fake CAPTCHA and paste-this-command pages: a real check stays inside the web page. It never asks you to press key combinations, paste anything, open a downloaded file, install an add-on, or scan a code. If it happened, treat it as a break-in and change passwords from another device.
 - Phone number: carrier number lock, carrier account PIN, move important accounts off text-message codes.
 - Simple device: remove unused apps, simplified mode, block browser notifications, helper's number on the home screen.
@@ -95,7 +97,7 @@ Scenario packs (mostly free):
 - Buying, selling, and jobs: pay strangers by credit card, never pay to get a job, never send back part of a check, never read out a code to a buyer, never pay a rental deposit unseen.
 - Small business payments: confirm any new payee or bank detail change by phone on a known number, two approvers for large payments, SPF, DKIM, DMARC, MFA on every mailbox.
 - High-risk person: two security keys, the account provider's advanced protection program, device theft protections.
-- Travel: backups and find-my-device confirmed, public Wi-Fi is usually fine but never install anything a network offers, code word for "lost phone" messages.
+- Travel: backups and find-my-device confirmed, public Wi-Fi is usually fine but never install anything a network offers, family passcode for "lost phone" messages.
 
 To build a personal matrix: list people and devices, pick the threats that apply, weigh each low, medium, or high, score today honestly, find high-weight threats scoring 0 or 1, choose the cheapest control that raises each by one point, assign an owner and date, re-score every three months.
 

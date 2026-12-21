@@ -46,7 +46,7 @@ Write the answers on paper, keep it at home, and give a copy to each person in t
 
 ## Passcodes: simple and free
 
-A passcode is a word or short phrase that only the people in the plan know. The FBI recommends one for families because cloned voices are now cheap to make. [FBI](https://www.ic3.gov/PSA/2024/PSA241203).
+A family passcode is a word or short phrase that only the people in the plan know. It is not the passcode that unlocks your phone. The FBI recommends one for families because cloned voices are now cheap to make. [FBI](https://www.ic3.gov/PSA/2024/PSA241203).
 
 ### Choosing one
 
@@ -75,7 +75,7 @@ Scammers rarely know everything. They get you to supply the missing piece, then 
 
 **The classic version.** A caller says "Hi Grandma, do you know who this is?" and waits for the grandparent to guess a name. [Nebraska Department of Banking and Finance](https://ndbf.nebraska.gov/node/900). Once you have said "Is that you, Danny?", the scammer is Danny.
 
-**The professional version.** The FBI's guide to elicitation lists the same moves that intelligence officers use: making a deliberately wrong statement so that you correct it with the true one, and pretending to know things you have in common so that you fill in the details. [FBI elicitation brochure (PDF)](https://www.fbi.gov/file-repository/elicitation-brochure.pdf).
+**The professional version.** The FBI's guide to elicitation lists the same moves that intelligence officers use: making a deliberately wrong statement so that you correct it with the true one, and pretending to know things you have in common so that you fill in the details. [FBI elicitation brochure (PDF)](https://www.fbi.gov/file-repository/counterintelligence/elicitation-brochure.pdf).
 
 What it sounds like on a call (made-up examples):
 
@@ -84,7 +84,7 @@ What it sounds like on a call (made-up examples):
 | "It's me, your favorite grandson" | "Danny?" | A name |
 | "I'm calling about your Chase card" | "I don't have Chase, I'm with Wells" | Your bank |
 | "We sent the code to your number ending 44" | "No, it ends 71" | Your real number |
-| "Is the code word still the bird one?" | "No, it's..." | Your passcode |
+| "Is the passcode still the bird one?" | "No, it's..." | Your passcode |
 | "Mom said you moved to Denver" | "No, we're still in Tulsa" | Your city |
 
 Ten minutes later, or on the next call, those details come back to you as if the caller always knew them. It feels like proof. It is your own words.

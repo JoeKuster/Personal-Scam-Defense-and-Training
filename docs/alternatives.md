@@ -2,6 +2,8 @@
 
 ![The same protection jobs on Google, Apple, independent, and free tools.](../assets/headers/docs-alternatives.svg)
 
+Checked December 2026.
+
 This repository's worked example uses Microsoft products because that is the setup this guide was tested on. The method does not depend on Microsoft. Every job in the [protection matrix](protection-matrix.md) can be done with Google, Apple, or independent tools.
 
 Choose by **job**, not by brand. For each job you need one tool that does it well, and the best choice is usually the one that matches the devices and accounts the family or business already has.

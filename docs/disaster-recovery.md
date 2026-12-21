@@ -92,12 +92,26 @@ Your email resets every other account, so it comes first. This runbook starts fr
 
 Preparing for this scenario is mostly the testing above: a restore that fails in a drill is a gift.
 
+## Runbook 3: information-stealing malware
+
+Information stealers copy saved passwords, browser cookies, card details, and crypto wallets, then send them to criminals. [CISA](https://www.cisa.gov/news-events/cybersecurity-advisories/aa25-141b). Signs: a warning from your antivirus, a "free" program or game cheat you ran recently, or several accounts taken over at once. See [beyond the password](beyond-the-password.md).
+
+1. **Disconnect the infected device** from the internet. Do not use it to change passwords: anything typed there may be captured.
+2. **From a clean device, change the password on your main email first,** then the password manager, banks, and anything that stored a card.
+3. **Sign out of all sessions** on every important account. A password change alone does not end stolen sessions: "A password reset alone doesn't revoke all refresh tokens". [Microsoft](https://learn.microsoft.com/entra/fundamentals/users-reset-password-azure-portal).
+4. **Remove unknown connected apps, forwarding rules, and recovery details,** as in runbook 1.
+5. **Move crypto to a new wallet** created on a clean device, because the old wallet's keys may have been copied.
+6. **Call your card issuers** about any cards saved in the browser.
+7. **Wipe and reinstall the device,** or restore from a backup made before the infection. Scan the backup before restoring. See [runbook 2](#runbook-2-the-restore-fails-or-the-backup-is-corrupted).
+8. **Move key accounts to passkeys,** which a stealer cannot reuse on another device. See [passkeys](passkeys.md).
+9. **Report it** to [IC3](https://www.ic3.gov/) in the US, or your national agency. See [reporting](reporting.md).
+
 ## For a small business
 
 - Use immutable or offline copies for at least one backup, and keep backup admin accounts separate from everyday accounts.
 - Consider a separate backup service for Microsoft 365 or Google Workspace data. In this guide's view, the service's own retention and recycle bins are a safety net, not a backup you control.
 - Run a full drill yearly and time it against your recovery time objective.
-- Keep this page's runbooks with your [incident contacts](tier-3-small-business.md).
+- Keep this page's runbooks with your [incident response plan and contact sheet](../playbooks/business-incident-response.md).
 
 ## Learn more
 

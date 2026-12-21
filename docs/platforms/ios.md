@@ -2,6 +2,8 @@
 
 ![The iPhone and iPad settings that matter most, in order.](../../assets/headers/docs-platforms-ios.svg)
 
+Checked December 2026.
+
 An iPhone is hard to fill with junk software, because in most countries apps come only from the App Store. That shifts the attack. Almost all iPhone harm comes through calls, texts, fake websites, fake calendar alerts, screen sharing, and theft of the unlocked phone.
 
 Check the device still gets updates: Settings > General > About, then compare with [Apple security releases](https://support.apple.com/en-us/100100). Paths here are for iOS 27. Apple moved many menus in recent versions, so if a path does not match, search Settings for the setting's name.

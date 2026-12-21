@@ -2,6 +2,8 @@
 
 ![The Windows settings that matter most, in order.](../../assets/headers/docs-platforms-windows.svg)
 
+Checked December 2026.
+
 For Windows 11. Windows 10 reached end of support on October 14, 2025. A Windows 10 PC can still get security fixes until October 12, 2027 by enrolling in Microsoft's [Extended Security Updates](https://www.microsoft.com/windows/extended-security-updates) program (Settings > Update and Security > Windows Update > Enroll now). That buys time, not a future. If the PC cannot run Windows 11, plan to replace it, or see the [Linux guide](linux.md) for ways to keep old hardware safe.
 
 Most scam software reaches a Windows PC in one of three ways: the user installs it, the user is talked into letting someone connect, or the user pastes a command. The settings below target those three.

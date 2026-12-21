@@ -2,6 +2,8 @@
 
 ![Every price in this guide, with a source and an as-of date.](../assets/headers/docs-costs.svg)
 
+Checked December 2026.
+
 All prices are US list prices per user, checked in December 2026. They exclude tax, and your agreement or reseller may differ. Check current pricing before you buy.
 
 ## Microsoft licenses
@@ -23,6 +25,10 @@ All prices are US list prices per user, checked in December 2026. They exclude t
 
 | Service | Price | Used in | Source |
 | --- | --- | --- | --- |
+| Windows Home to Pro upgrade | About $99 in the US, one time per PC. The price shown in Settings > System > Activation is the one that applies | Tier 2 and up: Defender for Endpoint and BitLocker management need Pro ([Microsoft](https://learn.microsoft.com/defender-endpoint/minimum-requirements)) | Microsoft Store, in Windows Settings |
+| Microsoft 365 Backup | $0.15 per GB of protected content per month, restores free | Tier 3 backup of Microsoft 365 data | [Microsoft](https://learn.microsoft.com/microsoft-365/backup/backup-pricing) |
+| Bitwarden Teams | $4 per user per month, billed annually | Tier 3 business password manager | [Bitwarden pricing](https://bitwarden.com/pricing/business/) |
+| 1Password Teams Starter Pack, 1Password Business | $24.95 per month for up to 10 users; Business $8.99 per user per month, billed annually | Tier 3 business password manager | [1Password pricing](https://1password.com/business-pricing) |
 | NextDNS Free | $0, capped at 300,000 queries a month. Past the cap the internet keeps working but nothing is blocked until the month resets | Tier 1 | [NextDNS pricing](https://nextdns.io/pricing) |
 | NextDNS Pro | $19.90 per year, unlimited queries | Tier 1 | [NextDNS pricing](https://nextdns.io/pricing) |
 | TeamViewer free | $0 for personal, non-commercial use; Android support is limited | Tier 2 remote assist | [TeamViewer product description](https://www.teamviewer.com/en-us/legal/product-descriptions/teamviewer-remote/) |

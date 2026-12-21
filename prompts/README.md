@@ -2,6 +2,8 @@
 
 ![Copy-and-paste prompts for learning this guide with an AI assistant.](../assets/headers/prompts-readme.svg)
 
+Checked December 2026.
+
 If you use an AI chat assistant (Claude, ChatGPT, Copilot, Gemini, or another), you can turn this repository into a patient tutor. These prompts are written to be copied and pasted.
 
 ## How to use them

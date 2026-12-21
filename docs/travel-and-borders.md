@@ -2,6 +2,8 @@
 
 ![Travel scams, and what to expect when a border officer asks for your phone.](../assets/headers/docs-travel-and-borders.svg)
 
+Checked December 2026.
+
 Travel changes your risks. You are tired, on unfamiliar networks, away from your helper, and carrying everything on one phone. Scammers know the travel calendar. And at a border, an officer may ask to look through your devices.
 
 This page covers both: scams aimed at travelers, and what to expect at border control.
@@ -27,16 +29,16 @@ Not sure what a word means? See the [glossary](glossary.md).
 
 | Scam | What it looks like | What to do |
 | --- | --- | --- |
-| Fake visa and travel authorization sites | A site that looks official charges several times the real fee for a US ESTA, a UK ETA, or an e-visa. Some steal the passport details. Europe's ETIAS is not open yet (checked December 2026), so any site selling one now is fake. Europe's Entry/Exit System is done at the border, free, with nothing to buy in advance | Apply only on the government's own site. Type the address yourself. Never use a search advert |
-| Fake booking messages | A message inside a booking app, or an email, says your payment failed and gives a link | Open the booking app or site yourself. Hotels' own accounts get hijacked, so a message in the app is not proof |
-| Fake airline help on social media | You post about a delay. A "support" account replies and asks for your booking code, or sends a link | Use the airline's app or the number on your ticket. Real airlines do not ask for card details in direct messages |
-| "Customs fee" and "parcel held" texts | A text says a fee is due before you can enter, or before luggage is released | Border fees are not collected by text. Delete it |
-| Fake Wi-Fi sign-in pages | A network named like the hotel or airport asks for your email password, or tells you to install an app, a "certificate", or a "profile" to connect | A real sign-in page asks for a room number or a tick box. Never install anything to get online. Use your phone's mobile data for banking |
-| eSIM and roaming offers | Cheap travel eSIMs (a phone plan you download in place of a plastic SIM card) from unknown sellers, or a text saying your roaming plan expired | Buy from your own carrier or a well-known provider, through their app or site |
-| Card and cash machine tricks | A loose card slot, a "helpful" stranger at the machine, or a payment terminal taken out of sight | Use machines inside banks. Cover the keypad. Tap to pay where you can |
-| QR codes on meters, menus, and tourist signs | A sticker placed over the real code leads to a fake payment page | Treat a QR code like a link from a stranger. Pay at the machine or in the official app |
-| The stranded traveler | Your family gets a message "from you" asking for money, sent while you are in the air | The plan in step 8 covers this. Tell family you will never ask for money by message |
-| Fake police and fines | Someone in plain clothes shows a badge and asks to check your wallet or fine you on the spot | Offer to go to the police station. Call your embassy if pressed |
+| Fake visa and travel authorization sites | A site that looks official charges several times the real fee for a US ESTA, a UK ETA, or an e-visa. Some steal the passport details. [FTC](https://consumer.ftc.gov/consumer-alerts/2026/03/how-avoid-scams-while-applying-esta). Europe's ETIAS is not open yet (checked December 2026; check [travel-europe.europa.eu](https://travel-europe.europa.eu/en/etias) before you go), so any site selling one now is fake. [European Commission](https://home-affairs.ec.europa.eu/policies/schengen/smart-borders/european-travel-information-authorisation-system_en). Europe's Entry/Exit System is done at the border, free, with nothing to buy in advance. [GOV.UK](https://www.gov.uk/government/news/ees-new-eu-border-checks-for-brits-this-easter) | Apply only on the government's own site. Type the address yourself. Never use a search advert |
+| Fake booking messages | A message inside a booking app, or an email, says your payment failed and gives a link | Open the booking app or site yourself. Hotels' own accounts get hijacked, so a message in the app is not proof. [Microsoft](https://www.microsoft.com/en-us/security/blog/2025/03/13/phishing-campaign-impersonates-booking-com-delivers-a-suite-of-credential-stealing-malware/) |
+| Fake airline help on social media | You post about a delay. A "support" account replies and asks for your booking code, or sends a link | Use the airline's app or the number on your ticket. Real airlines do not ask for card details in direct messages. [FTC](https://consumer.ftc.gov/consumer-alerts/2024/07/scammers-impersonate-airline-customer-service-representatives) |
+| "Parcel held" and unpaid toll texts | A text says a fee is due before a parcel or bag is released, or for a road toll | Do not tap the link. Check in the carrier's or toll agency's own app or site. [FBI](https://www.ic3.gov/PSA/2024/PSA240412) |
+| Fake Wi-Fi sign-in pages | A network named like the hotel or airport asks for your email password, or tells you to install an app, a "certificate", or a "profile" to connect | A real sign-in page asks for a room number or a tick box. Never install anything to get online. Use your phone's mobile data for banking. Police in Australia have charged a man over fake airport and in-flight Wi-Fi networks that harvested logins. [AFP](https://www.afp.gov.au/news-centre/media-release/man-charged-over-creation-evil-twin-free-wifi-networks-access-personal) |
+| eSIM and roaming offers | Cheap travel eSIMs (a phone plan you download in place of a plastic SIM card) from unknown sellers, or a text saying your roaming plan expired | This guide's advice: buy from your own carrier or a well-known provider, through their app or site |
+| Card and cash machine tricks | A loose card slot, a "helpful" stranger at the machine, or a payment terminal taken out of sight | Use machines inside banks. Cover the keypad. Tap to pay where you can. [FBI on skimming](https://www.fbi.gov/how-we-can-help-you/scams-and-safety/common-frauds-and-scams/skimming) |
+| QR codes on meters, menus, and tourist signs | A sticker placed over the real code leads to a fake payment page | Treat a QR code like a link from a stranger. Pay at the machine or in the official app. [FTC](https://consumer.ftc.gov/consumer-alerts/2026/09/see-qr-code-parked-somewhere-dont-scan-ityet) |
+| The stranded traveler | Your family gets a message "from you" asking for money, sent while you are in the air | The plan in step 8 covers this. Tell family you will never ask for money by message. [FTC](https://consumer.ftc.gov/scams/family-emergency-scams) |
+| Fake police and fines | Someone in plain clothes shows a badge and asks to check your wallet or fine you on the spot | Common traveler advice: offer to go to the police station, and call your embassy if pressed. [US State Department on scams abroad](https://travel.state.gov/content/travel/en/international-travel/emergencies/international-financial-scams.html) |
 
 ## At the border: what to expect
 
@@ -59,8 +61,8 @@ An independent guide, written in 2017, so check the official page for current ru
 
 1. **Be calm, polite, and truthful.** Lying to a border officer is a serious offense almost everywhere. If you do not want to answer, say so. Never invent an answer.
 2. **Never hide data in a way that requires lying about it.** A second, hidden account that you then deny having can turn a delay into a crime.
-3. **Power your devices fully off before you reach the checkpoint.** A phone or laptop that has been switched off is in its most protected state, and needs the passcode, not a face or fingerprint, to open. Do this before you join the queue, not at the desk. Keep the device charged, because security staff can ask you to switch it on.
-4. **Know how to switch off face and fingerprint unlock.** On an iPhone, hold the side button and either volume button for two seconds, then tap Cancel. On Android, open the power menu (on many phones, press power and volume up together) and tap Lockdown. If you do not see Lockdown, switching the phone off does the same job.
+3. **Power your devices fully off before you reach the checkpoint.** A phone that has been switched off needs the passcode, not a face or fingerprint, to open. [Apple](https://support.apple.com/guide/security/sec9479035f1/web). Do this before you join the queue, not at the desk. Keep the device charged, because security staff can ask you to switch it on.
+4. **Know how to switch off face and fingerprint unlock.** On an iPhone, hold the side button and either volume button for two seconds, then tap Cancel. [Apple](https://support.apple.com/en-us/102381). On Android, open the power menu (on many phones, press power and volume up together) and tap Lockdown, which turns off fingerprint and face unlock. [Google](https://support.google.com/android/answer/9075927). If you do not see Lockdown, switching the phone off does the same job.
 5. **If asked to unlock, decide knowing the trade-off.** Agreeing is quickest. Declining may mean a long delay or the device being kept. For a visitor, it can also mean being refused entry, having a visa cancelled, and questions on every later trip. In some countries, refusing is itself a crime. The decision is yours. You can ask whether it is required, and you can ask for a supervisor.
 6. **If you agree, unlock it yourself.** Some countries can require the passcode itself. If asked for it, you can ask whether that is required.
 7. **Stay with the device if you can.** If it is taken out of your sight, write down the time, the officer's name or badge number, and ask for a receipt.
@@ -82,16 +84,32 @@ Data that is not on the device cannot be searched, lost, or stolen.
 - **Clear old messages, downloads, and photos** you would not want a stranger to read. Do it before the trip, not in the queue.
 - **For high-risk travel, carry a separate travel phone or laptop** with only what the trip needs, and reset it when you return.
 
-Do not wipe a device at the checkpoint. It draws attention and may be treated as obstruction.
+Do not wipe a device at the checkpoint. It draws attention and you may be charged: in 2026 US prosecutors charged a traveler accused of wiping his phone during a border search. [TechCrunch](https://techcrunch.com/2026/07/24/us-accuses-american-of-allegedly-wiping-his-phone-using-a-duress-password-during-border-search/).
 
 ## While you are away
 
 - **Public Wi-Fi is usually fine** for sites and apps that use a secure connection, which is nearly all of them now. The real risks are fake sign-in pages and being told to install something.
 - **A VPN is optional.** It hides your traffic from the hotel or cafe network. It does not stop phishing, scam calls, or malware. See [myths](myths.md).
-- **Public USB charging ports are a small risk.** Modern phones ask before sharing data over a cable. Use your own charger and plug, and tap "Charge only" or "Don't Trust" if asked.
-- **Keep the phone in your hand or a zipped pocket** in crowds. Phone snatching for the unlocked phone is common in tourist areas.
+- **Public USB charging ports are a small risk.** Modern phones ask before sharing data over a cable. Use your own charger and plug, or a [USB data blocker](#usb-data-blockers), and tap "Charge only" or "Don't Trust" if asked. [Apple](https://support.apple.com/en-us/109054).
+- **Keep the phone in your hand or a zipped pocket** in crowds, so a thief cannot snatch it while it is unlocked.
 - **Do not let a stranger "help" with your phone,** type their number into it, or borrow it for a call.
 - **Use a credit card, not a debit card, for deposits and bookings.** A credit card charge is easier to dispute.
+
+## USB data blockers
+
+A USB cable carries power and data on separate wires. "Juice jacking" is the idea that a tampered public charging port or cable could use the data wires to read a phone or install something on it. The US FCC advises using a wall outlet or your own power bank, carrying a charge-only cable, and choosing "charge only" when the phone asks. [FCC](https://www.fcc.gov/juice-jacking-tips-to-avoid-it).
+
+**How a data blocker works.** It is a small adapter that sits between your cable and the port. Inside, it connects only the two power wires and leaves the two data wires unconnected, so power flows but no data can. Some add a resistor so the phone still recognizes it as a charger. [Plugable](https://plugable.com/products/usb-mc1).
+
+**Where to get one.** Data blockers are widely sold, including on Amazon, usually for a few dollars each or about $10 for a multi-pack. [Afar](https://www.afar.com/magazine/avoid-juice-jacking-at-airports-by-using-a-usb-data-blocker), [PCWorld](https://www.pcworld.com/article/3454899/traveling-this-7-gadget-protects-your-phone-from-treacherous-usb-charging-ports.html). Buy one that matches your cable (USB-A or USB-C). A charge-only cable does the same job.
+
+**How big is the risk?** Small. When the FBI and FCC issued warnings in 2023, the FCC said it was not aware of confirmed cases. [CBS News](https://www.cbsnews.com/news/fbi-warns-against-juice-jacking-what-is-it), [Krebs on Security](https://krebsonsecurity.com/?p=63369). But in 2025 researchers showed a malicious charger that fakes your tap on the "allow data?" prompt on phones from eight makers. [TU Graz research, USENIX Security 2025](https://www.usenix.org/conference/usenixsecurity25/presentation/draschbacher). A blocker defends against that kind of trick without relying on the prompt, because the data wires are never connected.
+
+**Caveats:**
+
+- Some USB-C blockers may stop fast charging, because fast charging needs a conversation between charger and phone. Expect slower charging, or buy one sold for USB-C fast charging.
+- A blocker does nothing against a tampered wall plug or a tampered borrowed cable. Your own plug and cable remain the best option.
+- Never let a public kiosk "sync" or "back up" your phone, and never tap "Trust" or "Allow" on a public charger.
 
 ## If your phone is lost or stolen abroad
 

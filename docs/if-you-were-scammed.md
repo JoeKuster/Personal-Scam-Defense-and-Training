@@ -2,6 +2,8 @@
 
 ![What to do in the first ten minutes, the first day, and the first week.](../assets/headers/docs-if-you-were-scammed.svg)
 
+Checked December 2026.
+
 Take a breath. This happens to careful people every day, and acting fast matters more than anything else. Work down this list in order. Skip steps that do not apply.
 
 Steps 1 to 10 work in any country. Phone numbers and reporting sites marked (US) are for the United States. [Jump to other countries](#outside-the-united-states).
@@ -12,7 +14,7 @@ Steps 1 to 10 work in any country. Phone numbers and reporting sites marked (US)
 2. **If someone is connected to your device, turn it off now.** Hold the power button until it shuts down. On a phone you can also turn on airplane mode. On a computer you can also unplug the internet cable. Do not turn it back on to bank or shop until a helper has checked it.
 3. **Call your bank or card company.** Use a different phone from the one the scammer called or touched, if you can. Use the number printed on your card, not a number from a message, a voicemail, or a search result. If you have no card, use the number on a statement or go to a branch. Say: "I am reporting fraud. Please stop or reverse this payment." Ask them to block the card and watch the account. Tell the bank everything, including if the caller told you what to say to the bank.
 4. **If you paid another way,** act on that now:
-   - Wire or bank transfer: call your bank's fraud line and ask for a recall. Then file a report with the national cybercrime agency the same day (US: [IC3.gov](https://www.ic3.gov/)). Banks and police can sometimes freeze a transfer in the first one to three days. After that the chance drops fast.
+   - Wire or bank transfer: call your bank's fraud line and ask for a recall. Then file a report with the national cybercrime agency the same day (US: [IC3.gov](https://www.ic3.gov/)). Recovery is most likely when a fraudulent wire is reported to law enforcement "within 72 hours of the transaction". [FinCEN](https://www.fincen.gov/system/files/2026-04/RRPFactSheet.pdf). After that the chance drops fast.
    - Gift card: call the gift card company on the number on the back of the card. Keep the card and the receipt.
    - Payment app: report it in the app and to the bank or card linked to it.
    - Cryptocurrency, including a crypto ATM: it usually cannot be reversed. Report it to the exchange or ATM operator and to the cybercrime agency today anyway.
@@ -43,7 +45,7 @@ Reporting helps investigators and sometimes helps you recover money. The full gu
 | [ReportFraud.ftc.gov](https://reportfraud.ftc.gov/) (US) | Any scam |
 | [IC3.gov](https://www.ic3.gov/) (US) | Internet crime. File the same day if money moved by wire or crypto |
 | Your local police | Get a report number. Banks and insurers may ask for it |
-| Forward scam texts to 7726 | Free with most carriers in the US, UK, and Canada |
+| Forward scam texts to 7726 | Free with most carriers in the US, UK, Canada, and New Zealand. Australia differs: see [reporting](reporting.md) |
 | Your state attorney general or consumer protection office (US) | Local scams and businesses |
 
 The FTC has a plain-language walkthrough: [What to do if you were scammed](https://consumer.ftc.gov/articles/what-do-if-you-were-scammed).

@@ -2,6 +2,8 @@
 
 ![How to freeze your credit for free, and what paid monitoring cannot do.](../assets/headers/docs-credit-freeze.svg)
 
+Checked December 2026.
+
 A credit freeze is one of the few security steps that is free, takes under an hour, and blocks a whole type of fraud. Credit monitoring is the product more often advertised. They are not the same thing, and neither covers as much as people assume.
 
 This page describes the United States. Other countries have different systems. See the note at the end.
@@ -23,7 +25,7 @@ When someone applies for a loan or a credit card in your name, the lender checks
 
 1. **Freeze at all three main bureaus.** Each is separate, so one is not enough.
    - [Equifax](https://www.equifax.com/personal/credit-report-services/credit-freeze/)
-   - [Experian](https://www.experian.com/help/credit-freeze/)
+   - [Experian](https://www.experian.com/freeze/center.html)
    - [TransUnion](https://www.transunion.com/credit-freeze)
 2. **Type each address yourself, or use the links from the [FTC's explainer](https://consumer.ftc.gov/articles/what-know-about-credit-freezes-fraud-alerts).** Do not search for them. Adverts for look-alike sites are common.
 3. **Decline the paid extras.** Each bureau will offer a paid "lock" or monitoring plan on the way. The free freeze is what the law gives you, and it is enough.

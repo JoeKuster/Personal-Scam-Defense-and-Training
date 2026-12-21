@@ -1,5 +1,24 @@
 # Changelog
 
+## Version 2.4, December 2026
+
+Changes from an AI-assisted committee review (family, practitioner, small business, and editor perspectives). No independent human audit.
+
+- Corrections: Windows Pro or higher is now stated as a requirement for Tier 2 and Tier 3 (Home cannot onboard to Defender for Endpoint or have BitLocker managed); Australia's spam reporting differs from 7726; Edge now syncs passkeys between Windows PCs; the "gets nowhere" claim on device hardening now notes token theft; Microsoft's SMS sign-in code retirement is dated; the Tier 3 backup wording now matches the backups page.
+- One name for the family secret: "family passcode", with one storage rule everywhere. Glossary entries updated.
+- Citation pass: sources added for AI safety, current tactics, travel, TVs, passkeys, methodology, myths, deepfakes, and reporting. The wire recall window now cites FinCEN's 72 hours. Claims without a source were dropped or labeled as this guide's judgment.
+- Added [beyond the password](docs/beyond-the-password.md): consent phishing, device code phishing, fake sign-in pages, prompt bombing, infostealers, browser extensions, SIM swaps, callback scams, and AI coding supply chain risks.
+- Added runbook 3 for information-stealing malware to [disaster recovery](docs/disaster-recovery.md).
+- Added USB data blockers to [travel](docs/travel-and-borders.md#usb-data-blockers), with sources for every row of the travel scam table.
+- Scenario packs: a caregiver and older relative pack, a quick list of the scams families hit most (Medicare, payment apps, tolls, charity, lottery, jury duty, utilities, immigration), a stalkerware and trackers pack, and game currency and grooming items for children and teens.
+- Start here: the first 15 minutes are now three steps; the first weekend is split into must do and nice to have; help in other languages and for different needs.
+- Small business: new playbooks for [incident response](playbooks/business-incident-response.md), [joiners and leavers](playbooks/joiner-leaver.md), and a [30/60/90-day rollout](playbooks/small-business-rollout.md); Tier 3 adds low-cost hardening and compliance and insurance pointers; the payments pack adds forwarding rule alerts and a vendor change log; costs add business password managers, Microsoft 365 Backup, and the Windows Pro upgrade.
+- Microsoft tenant example: turn off or limit user consent to apps, and set outbound forwarding to Off explicitly.
+- Playbooks: a pass or reschedule table for the dry run, a Windows note on the app allow-list, a RustDesk key backup note, a small business remote support note, and yearly emergency access account checks.
+- Readability: text descriptions for every diagram, a "five to remember" list on myths, a short version on the family verification pack, a family stopping point on tabletop exercises, and A to Z sections in the glossary.
+- Every page now carries a "Checked" date.
+- The link check workflow now also checks page anchors and fails on non-ASCII characters.
+
 ## Version 2.3, December 2026
 
 - Added a support note to the README. The author's Amazon author page is the only commercial link in this guide.
@@ -57,7 +76,7 @@
 - Family verification pack: passphrase handling that leaves no record, fall back to the old number, never trust a new number or email.
 - Methodology: no single fix, why everyone is a target, and the locksmith's advice.
 - Second AI-assisted review pass, with an adversarial viewpoint. Main changes:
-  - The passphrase can only say no, never yes. It is for family and the helper only, changes only face to face, and never replaces the call back.
+  - The family passcode can only say no, never yes. It is for family and the helper only, changes only face to face, and never replaces the call back.
   - A second person is named on the printed sheet, with rules for what the helper never asks.
   - New guidance for when the call back does not settle it, and for real emergencies.
   - The fake CAPTCHA rule now covers anything a page asks you to do outside the page.

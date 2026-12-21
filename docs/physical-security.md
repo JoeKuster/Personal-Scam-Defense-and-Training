@@ -2,6 +2,8 @@
 
 ![Doors, mail, paper, and smart home tools that help.](../assets/headers/docs-physical-security.svg)
 
+Checked December 2026.
+
 Scams and break-ins overlap more than people expect. A stolen phone, a letter taken from a mailbox, or a stranger at the door can start the same losses as a phishing email. This is a short page of basics, with pointers to smart home tools that help.
 
 The locksmith's advice applies here in its original form: you do not need the best lock in the world, and you do want a better one than the easy targets. See [the locksmith's advice](methodology.md#the-locksmiths-advice).
