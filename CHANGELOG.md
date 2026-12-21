@@ -17,7 +17,7 @@ Changes from an AI-assisted committee review (family, practitioner, small busine
 - Playbooks: a pass or reschedule table for the dry run, a Windows note on the app allow-list, a RustDesk key backup note, a small business remote support note, and yearly emergency access account checks.
 - Readability: text descriptions for every diagram, a "five to remember" list on myths, a short version on the family verification pack, a family stopping point on tabletop exercises, and A to Z sections in the glossary.
 - Every page now carries a "Checked" date.
-- The link check workflow now also checks page anchors and fails on non-ASCII characters.
+- The link check workflow now also checks page anchors and fails on non-ASCII characters. It also runs weekly (Mondays 16:00 UTC) and emails only on failure; the automation record is at the top of the workflow file. Hosts that block automated checkers are listed in `.lycheeignore` and need a manual check before each release.
 
 ## Version 2.3, December 2026
 

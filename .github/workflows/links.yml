@@ -1,9 +1,27 @@
+# Recurring automation record (weekly schedule approved December 2026)
+#   Owner: repository owner
+#   Purpose: catch links and anchors that break between edits
+#   Trigger: Mondays 16:00 UTC (09:00 MST, 10:00 MDT), plus push, PR and manual
+#   Notification class: failure (silent when every link works)
+#   Hidden or non-interactive: yes, GitHub-hosted runner, nothing runs locally
+#   Logging: Actions tab run logs and lychee job summary (90-day retention)
+#   Notification path: GitHub workflow-failure email to the owner, failures only
+#   Disable path: Actions > Check links and style > Disable workflow, or delete
+#     the schedule lines below
+#   Review cadence: at each version release
+#   Expiry or sunset: remove if the repo is archived or after two false alarms
+#     in a row
+#   Quiet hours: runs at 09:00 or 10:00 Mountain, outside 21:00 to 08:00
+#   Note: hosts in .lycheeignore are not checked; check them by hand before a
+#     release.
 name: Check links and style
 on:
   push:
     branches: [main]
   pull_request:
   workflow_dispatch:
+  schedule:
+    - cron: '0 16 * * 1'
 permissions:
   contents: read
 jobs:
