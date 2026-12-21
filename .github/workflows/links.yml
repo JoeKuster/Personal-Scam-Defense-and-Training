@@ -13,7 +13,7 @@ jobs:
       - uses: actions/checkout@v4
       - uses: lycheeverse/lychee-action@v2
         with:
-          args: --no-progress --include-fragments --accept 200,403,429 --exclude-mail "**/*.md"
+          args: --no-progress --include-fragments --accept 200,403,429 "**/*.md"
           fail: true
   style:
     runs-on: ubuntu-latest
