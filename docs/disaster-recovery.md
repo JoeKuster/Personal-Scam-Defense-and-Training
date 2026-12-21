@@ -50,7 +50,7 @@ A restore test passes only when you open the files and they are right, not when 
 
 ## Runbook 1: a phished email account
 
-Your email resets every other account, so it comes first. This runbook starts from Microsoft's response steps for a compromised business mailbox and adds the home and follow-up steps. [Microsoft: respond to a compromised cloud email account](https://learn.microsoft.com/en-us/defender-office-365/responding-to-a-compromised-email-account).
+Your email resets every other account, so it comes first. This runbook starts from Microsoft's response steps for a compromised business mailbox and adds the home and follow-up steps. The longer version, with sign-in log checks and blocking, is [recovering an account after phishing](account-compromise-recovery.md). [Microsoft: respond to a compromised cloud email account](https://learn.microsoft.com/en-us/defender-office-365/responding-to-a-compromised-email-account).
 
 **Signs** (from Microsoft's list): missing or deleted mail, inbox rules you did not make that forward mail or move it to odd folders, strange messages in Sent Items such as "I'm stuck in London, send money", new forwarding, a changed signature, password resets or lockouts you did not cause, and the mailbox being blocked from sending.
 
@@ -102,7 +102,7 @@ Information stealers copy saved passwords, browser cookies, card details, and cr
 4. **Remove unknown connected apps, forwarding rules, and recovery details,** as in runbook 1.
 5. **Move crypto to a new wallet** created on a clean device, because the old wallet's keys may have been copied.
 6. **Call your card issuers** about any cards saved in the browser.
-7. **Wipe and reinstall the device,** or restore from a backup made before the infection. Scan the backup before restoring. See [runbook 2](#runbook-2-the-restore-fails-or-the-backup-is-corrupted).
+7. **Wipe and reinstall the device,** or restore from a backup made before the infection. See [cleaning up after malware](malware-recovery.md). Scan the backup before restoring. See [runbook 2](#runbook-2-the-restore-fails-or-the-backup-is-corrupted).
 8. **Move key accounts to passkeys,** which a stealer cannot reuse on another device. See [passkeys](passkeys.md).
 9. **Report it** to [IC3](https://www.ic3.gov/) in the US, or your national agency. See [reporting](reporting.md).
 

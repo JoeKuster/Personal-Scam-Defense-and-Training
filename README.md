@@ -46,6 +46,8 @@ It starts with basics that cost nothing and take 15 minutes. It climbs, one leve
 | Choosing a hardening standard for a business | [Security baselines](docs/security-baselines.md) | [Device hardening](docs/device-hardening.md) |
 | Turning on encryption, or signing my own scripts and code | [Encryption, keys, and your own PKI](docs/encryption-and-pki.md) | [Backups](docs/backups.md) |
 | Wondering how accounts get taken over even with two-step sign-in | [Beyond the password](docs/beyond-the-password.md) | [Passkeys](docs/passkeys.md) |
+| Got a malware alert, or a device a scammer controlled | [Cleaning up after malware](docs/malware-recovery.md) | [Recovering an account after phishing](docs/account-compromise-recovery.md) |
+| Typed a password into a fake page, or an account is acting strangely | [Recovering an account after phishing](docs/account-compromise-recovery.md) | [Beyond the password](docs/beyond-the-password.md) |
 | Tired of passwords and codes | [Passkeys and phishing-resistant sign-in](docs/passkeys.md) | [Tier 1](docs/tier-1-family-basics.md) |
 | Wondering whether to pay for credit monitoring | [Credit freezes, and the limits of monitoring](docs/credit-freeze.md) | [Myths and marketing tricks](docs/myths.md) |
 | Traveling abroad | [International travel and border crossings](docs/travel-and-borders.md) | [Phone number pack](docs/scenarios.md#phone-number-pack) |
@@ -66,7 +68,7 @@ Want to report a scam, even one that did not work? See [How to report a scam](do
 
 Not sure what a word means? See the [glossary](docs/glossary.md).
 
-Status: version 2.4, December 2026. Products, menus, and prices change. Every price has an as-of date and a source in [docs/costs.md](docs/costs.md). Check before you buy. This is general guidance, not professional advice.
+Status: version 2.5, December 2026. Products, menus, and prices change. Every price has an as-of date and a source in [docs/costs.md](docs/costs.md). Check before you buy. This is general guidance, not professional advice.
 
 ![The four moves behind almost every scam: pretend to be someone you trust, rush you, get you to do the work, and cash out with a payment that cannot be undone](assets/diagram-four-moves.svg)
 
@@ -192,6 +194,8 @@ That is an example, not a requirement. The [alternatives](docs/alternatives.md) 
 | --- | --- | --- |
 | [docs/current-tactics.md](docs/current-tactics.md) | The most common attacker tactics, dated, with sources | Beginner |
 | [docs/beyond-the-password.md](docs/beyond-the-password.md) | Consent phishing, device codes, fake sign-in pages, prompt bombing, infostealers, SIM swaps, and what stops each | Beginner to helper |
+| [docs/malware-recovery.md](docs/malware-recovery.md) | Caught, cleanable, or reset: deciding after a malware alert, cleaning a PC, factory resets, and what a reset does not remove | Beginner to helper |
+| [docs/account-compromise-recovery.md](docs/account-compromise-recovery.md) | Rolling passwords, killing sessions and app trusts, removing forwarding, delegates, and inbox rules, reading sign-in logs, and blocking attackers | Beginner to admin |
 | [docs/myths.md](docs/myths.md) | Busted myths, and marketing tricks used to sell security | Beginner |
 | [docs/deepfakes.md](docs/deepfakes.md) | Cloned voices and fake video, and what still works | Beginner |
 | [docs/ai-safety.md](docs/ai-safety.md) | Using AI tools safely, including prompt injection | Beginner to helper |

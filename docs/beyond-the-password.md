@@ -13,7 +13,7 @@ Checked December 2026.
 1. **Never approve a sign-in you did not start,** whether it is a phone prompt, a code, or a "grant access" screen.
 2. **Never type a code from a message or a meeting invite into a sign-in page.** A real colleague never needs you to do that.
 3. **Passkeys stop fake sign-in pages.** They only work on the real site. See [passkeys](passkeys.md).
-4. **If malware may have been on a device, changing your password is not enough.** You must also sign out of everything. See [runbook 3](disaster-recovery.md#runbook-3-information-stealing-malware).
+4. **If malware may have been on a device, changing your password is not enough.** You must also sign out of everything. See [runbook 3](disaster-recovery.md#runbook-3-information-stealing-malware), [cleaning up after malware](malware-recovery.md), and [recovering an account after phishing](account-compromise-recovery.md).
 5. **Search ads and unexpected "call us" invoices are common traps.** Type the address you know, or call the number on your card or account.
 
 ## Tricks that skip the password

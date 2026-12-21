@@ -1,5 +1,11 @@
 # Changelog
 
+## Version 2.5, December 2026
+
+- Added [cleaning up after malware](docs/malware-recovery.md): how to tell whether the antivirus caught it, the device is cleanable, or it is time to factory reset; cleaning a Windows PC; factory reset steps for Windows, Mac, iPhone, Android, Chromebook, and smart devices; and what a reset does not remove (synced and policy-installed extensions, infected backups, account persistence, firmware and boot rootkits).
+- Added [recovering an account after phishing](docs/account-compromise-recovery.md): rolling passwords, ending sessions, removing connected apps, forwarding, delegates, and malicious inbox rules, reading sign-in and audit logs at Google, Microsoft, Apple, Meta, Microsoft 365, and Google Workspace, a read-only Microsoft 365 hunting checklist, and blocking attackers.
+- Linked both pages from the recovery runbooks, the scam first-aid page, beyond the password, and the business incident response playbook.
+
 ## Version 2.4, December 2026
 
 Changes from an AI-assisted committee review (family, practitioner, small business, and editor perspectives). No independent human audit.

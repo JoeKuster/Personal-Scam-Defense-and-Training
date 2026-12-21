@@ -30,7 +30,7 @@ Also record **where the admin accounts are,** without the passwords: the email t
 1. **Write down the time and what you saw.** Keep notes as you go: who did what, and when.
 2. **Contain, do not destroy.** Disconnect affected computers from the network but do not wipe them yet; they are evidence.
 3. **Money first.** If a payment went out, call the bank's fraud line now and ask for a recall. Recovery is most likely when a fraudulent wire is reported to law enforcement within 72 hours. [FinCEN](https://www.fincen.gov/system/files/2026-04/RRPFactSheet.pdf). File at [IC3](https://www.ic3.gov/).
-4. **Accounts next.** For a taken-over mailbox, follow [runbook 1](../docs/disaster-recovery.md#runbook-1-a-phished-email-account). For malware that steals sign-ins, follow [runbook 3](../docs/disaster-recovery.md#runbook-3-information-stealing-malware).
+4. **Accounts next.** For a taken-over mailbox, follow [runbook 1](../docs/disaster-recovery.md#runbook-1-a-phished-email-account). For malware that steals sign-ins, follow [runbook 3](../docs/disaster-recovery.md#runbook-3-information-stealing-malware). For the full mailbox checklist and log review, see [recovering an account after phishing](../docs/account-compromise-recovery.md); for devices, see [cleaning up after malware](../docs/malware-recovery.md).
 5. **Call the insurer** before engaging an incident response firm or paying anything.
 6. **Use a clean channel.** If email may be compromised, coordinate by phone or a separate account.
 

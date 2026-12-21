@@ -24,8 +24,8 @@ Steps 1 to 10 work in any country. Phone numbers and reporting sites marked (US)
 ## Today
 
 6. **Call your trusted helper** or someone you trust. Scammers rely on secrecy.
-7. **If you installed an app or program because someone told you to,** do not open it again. Ask your helper to remove it. If you have no helper, leave the device switched off and take it to a repair shop you choose yourself.
-8. **If you shared a sign-in code, or approved a prompt you did not start,** sign in to that account, open its security settings, and look for "sign out everywhere" or "your devices." Sign out of every device you do not recognize, then change the password.
+7. **If you installed an app or program because someone told you to,** do not open it again. Ask your helper to remove it. If you have no helper, leave the device switched off and take it to a repair shop you choose yourself. Helpers: see [cleaning up after malware](malware-recovery.md).
+8. **If you shared a sign-in code, or approved a prompt you did not start,** sign in to that account, open its security settings, and look for "sign out everywhere" or "your devices." Sign out of every device you do not recognize, then change the password. The full checklist is [recovering an account after phishing](account-compromise-recovery.md).
 9. **Check what the scammer may have changed:**
    - In your email account, look for forwarding rules, filters, and recovery phone numbers or addresses you did not add. Remove them.
    - In your bank and payment apps, look for new payees or linked accounts you did not add.
