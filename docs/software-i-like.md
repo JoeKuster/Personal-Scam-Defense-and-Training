@@ -80,6 +80,28 @@ Read [using AI tools safely](ai-safety.md) before connecting any of these to you
 | [Hermes Agent](https://hermesagent.com/) | Open-source AI agent from Nous Research that runs on your own machine and can use local models | Private or sensitive work can stay on hardware you control. An agent that can act for you needs the cautions in [agents and connectors](ai-safety.md#ai-agents-browser-assistants-and-connectors) | Free and open source |
 | [Plaud](https://www.plaud.ai/) | AI voice recorder and note-taker | Turning meetings and thoughts into notes. Tell people before you record, check the law where you are, and never record a family passcode or account details. See [AI note-takers](ai-safety.md) | Paid hardware, with a limited free plan |
 
+## Backup and recovery
+
+| Tool | What it is | Why it is here | Free option |
+| --- | --- | --- | --- |
+| [Kopia and KopiaUI](https://kopia.io/) | Open-source backup with encryption, version history, and deduplication, to a drive or cloud storage | Encrypted, versioned backups of a PC or Mac without a subscription to a backup company. Save the repository password safely: without it, nothing can be restored. See [backups](backups.md#a-free-tool-for-versioned-encrypted-backups-kopiaui) | Free and open source. Cloud storage is paid separately |
+| [Hiren's BootCD PE](https://www.hirensbootcd.org/) | A bootable rescue USB with a Windows PE desktop and many repair and data recovery tools | Getting files off a PC that will not start, and fixing boot problems. Download only from the official site. See the [recovery toolkit](recovery-toolkit.md) | Free |
+| [Rufus](https://rufus.ie/en/) and [Ventoy](https://www.ventoy.net/en/index.html) | Tools that make bootable USB sticks from ISO files | Making Windows installation and rescue drives. Ventoy holds several on one stick | Free and open source |
+| [Microsoft Sysinternals](https://learn.microsoft.com/sysinternals/) (Autoruns, Process Explorer) | Free Microsoft utilities that show what runs and what starts automatically | Finding a remote-access tool or unwanted startup item a scanner missed, with VirusTotal checks built in | Free |
+
+## Second-opinion scanners
+
+None of these replaces the rule in [phishing triage](phishing-triage.md): verify a request through a channel you already trust. A clean result is not proof of safety.
+
+| Tool | What it is | Why it is here | Free option |
+| --- | --- | --- | --- |
+| [VirusTotal](https://www.virustotal.com/) | Checks a file, link, or file hash against more than 70 security scanners | The quickest second opinion. Search by hash where you can: "The contents of submitted files or pages may also be shared with premium VirusTotal customers". [VirusTotal](https://docs.virustotal.com/docs/how-it-works) | Free for non-commercial use |
+| [urlscan.io](https://urlscan.io/) | Loads a web page on its servers and shows what it does | Seeing where a link really goes without visiting it. Use Unlisted or Private for anything personal | Free tier |
+| [URLhaus](https://urlhaus.abuse.ch/) | "a platform from abuse.ch and Spamhaus dedicated to sharing malicious URLs" | A quick check of whether a link is already known to spread malware | Searchable on the web |
+| [PhishTool](https://www.phishtool.com/) | "a forensic phishing email analysis platform" | Pulls apart a suspicious email's headers, links, and attachments in one view, for helpers and small teams | Free Community edition, limited |
+| [Malwarebytes Free](https://www.malwarebytes.com/mwb-download) | On-demand scanner and cleanup tool | A second scan from a different company after Microsoft Defender. See the [recovery toolkit](recovery-toolkit.md#step-2-second-opinion-scanners) | Free cleanup. Real-time protection is paid |
+| [Microsoft Safety Scanner](https://learn.microsoft.com/defender-endpoint/safety-scanner-download) | Microsoft's on-demand scanner | A fresh, portable scan that does not conflict with Defender | Free |
+
 ## Notes and work
 
 | Tool | What it is | Why it is here | Free option |

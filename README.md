@@ -52,6 +52,7 @@ It starts with basics that cost nothing and take 15 minutes. It climbs, one leve
 | Wanting to open a suspicious link or file without risking my computer | [Opening suspicious links and files safely](docs/safe-detonation.md) | [An AI firewall for messages](docs/ai-firewall.md) |
 | Using AI to check messages, or putting guardrails on an AI agent | [An AI firewall for messages](docs/ai-firewall.md) | [Triage prompts](prompts/triage-prompts.md) |
 | Working out when an attack started, and which backup is clean | [Finding when the attacker landed](docs/incident-timeline.md) | [Cleaning up after malware](docs/malware-recovery.md) |
+| Repairing a PC that is infected, will not start, or keeps crashing | [The recovery toolkit](docs/recovery-toolkit.md) | [Recovery prompts](prompts/recovery-prompts.md) |
 | Paying for Microsoft 365 Business Premium or Intune and Defender | [Getting full value from Intune and Defender](docs/intune-defender-value.md) | [Microsoft tenant example](docs/microsoft-tenant-example.md) |
 | Tired of passwords and codes | [Passkeys and phishing-resistant sign-in](docs/passkeys.md) | [Tier 1](docs/tier-1-family-basics.md) |
 | Wondering whether to pay for credit monitoring | [Credit freezes, and the limits of monitoring](docs/credit-freeze.md) | [Myths and marketing tricks](docs/myths.md) |
@@ -73,7 +74,7 @@ Want to report a scam, even one that did not work? See [How to report a scam](do
 
 Not sure what a word means? See the [glossary](docs/glossary.md).
 
-Status: version 2.6, December 2026. Products, menus, and prices change. Every price has an as-of date and a source in [docs/costs.md](docs/costs.md). Check before you buy. This is general guidance, not professional advice.
+Status: version 2.7, December 2026. Products, menus, and prices change. Every price has an as-of date and a source in [docs/costs.md](docs/costs.md). Check before you buy. This is general guidance, not professional advice.
 
 ![The four moves behind almost every scam: pretend to be someone you trust, rush you, get you to do the work, and cash out with a payment that cannot be undone](assets/diagram-four-moves.svg)
 
@@ -205,6 +206,7 @@ That is an example, not a requirement. The [alternatives](docs/alternatives.md) 
 | [docs/social-engineering.md](docs/social-engineering.md) | Smishing, vishing, voicemail callbacks, QR codes, fake help desks, fake profiles, trusted-user phishing, deepfakes, and USB baiting | Beginner |
 | [docs/safe-detonation.md](docs/safe-detonation.md) | Windows Sandbox, virtual machine snapshots, and online scanners, with their privacy limits | Helper |
 | [docs/ai-firewall.md](docs/ai-firewall.md) | AI as a second opinion on messages, a reputation score, and guardrail tools for AI agents | Helper to builder |
+| [docs/recovery-toolkit.md](docs/recovery-toolkit.md) | Defender Offline scan step by step, second-opinion scanners, Safe Mode, built-in Windows repair, rescue USB drives, and Hiren's BootCD PE | Helper |
 | [docs/incident-timeline.md](docs/incident-timeline.md) | Basic forensics to find when an attacker landed, offline scanning, and choosing a clean backup | Helper |
 | [docs/intune-defender-value.md](docs/intune-defender-value.md) | Remote isolation, live response, remote rebuilds, and recovery with and without preparation | Admin |
 | [docs/myths.md](docs/myths.md) | Busted myths, and marketing tricks used to sell security | Beginner |

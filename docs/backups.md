@@ -43,6 +43,25 @@ They still help, because most of them keep old versions and deleted files for a 
 6. **Do a restore test.** Pick one file, delete a copy, and bring it back from each backup. Repeat twice a year.
 7. **Write down where the backups are and how to open them,** and keep that with your important papers. Tell your helper.
 
+## A free tool for versioned, encrypted backups: KopiaUI
+
+The built-in tools above are enough for most homes. If you want one tool that backs up a PC or Mac to an external drive or a cloud storage account, keeps many versions, and encrypts everything before it leaves the computer, [Kopia](https://kopia.io/) is a good free option. KopiaUI is its desktop app.
+
+- **What it does:** "Kopia uses end-to-end encryption, with user-controlled encryption keys". Each snapshot "is always incremental", and "Multiple copies of the same file will be stored once", which saves space. Policies set "how frequently/when Kopia should automatically create snapshots". [Kopia](https://kopia.io/docs/features/).
+- **Where it can store backups:** cloud storage such as S3-compatible services, Backblaze B2, Azure, and Google Cloud, plus SFTP, WebDAV, and a Kopia repository server. [Kopia](https://kopia.io/docs/features/). A folder on an external drive also works. [Kopia](https://kopia.io/docs/getting-started/).
+- **Cost:** free and open source (Apache 2.0). [GitHub](https://github.com/kopia/kopia). Cloud storage is paid separately.
+- **Platforms:** Windows, Mac, and Linux. On Windows: `winget install Kopia.KopiaUI`. [Kopia](https://kopia.io/docs/installation/).
+
+**Getting started (about 30 minutes):**
+
+1. Install KopiaUI from the [installation page](https://kopia.io/docs/installation/).
+2. Create a repository (the place backups go): an external drive folder, or a cloud storage bucket.
+3. Choose a long repository password and **save it in your password manager and on paper.** Kopia warns: "There is absolutely no way to restore any of your backed up files from a repository if you forget your password!" [Kopia](https://kopia.io/docs/getting-started/).
+4. Add the folders to protect (Documents, Pictures, Desktop) and set a schedule.
+5. **Test a restore.** Mount a snapshot or use Restore, and open one file. Kopia calls mounting "the recommended way of restoring files/directories from snapshots". [Kopia](https://kopia.io/docs/getting-started/).
+
+**Ransomware protection:** malware on the PC can reach a backup the PC can write to. Kopia can use object lock (storage that cannot be changed or deleted for a set time), but "Kopia currently only supports object locks when using an S3 repo", and "Once a bucket has Object Lock enabled, it cannot be disabled". [Kopia](https://kopia.io/docs/advanced/ransomware-protection/). For a home, an external drive you unplug after each backup gives similar protection for free.
+
 ## Protect the backup itself
 
 - **Unplug it.** Ransomware encrypts every drive it can reach, including a backup drive left connected and any shared folder on the network.

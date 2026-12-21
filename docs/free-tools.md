@@ -84,6 +84,14 @@ Never open the link to check it. Copy it, or take a screenshot.
 
 | Tool | What it checks |
 | --- | --- |
+| [Microsoft Safety Scanner](https://learn.microsoft.com/defender-endpoint/safety-scanner-download) | A free on-demand second scan of a Windows PC. It stops working 10 days after download. See the [recovery toolkit](recovery-toolkit.md) for more |
+| [urlscan.io](https://urlscan.io/) | What a web page does and where it redirects, without you visiting it. Choose Unlisted or Private for anything personal: public scans can be searched by anyone. [urlscan.io](https://docs.urlscan.io/pages/faq) |
+| [URLhaus](https://urlhaus.abuse.ch/) | Whether a link is in a database of addresses known to spread malware, from abuse.ch and Spamhaus |
+| [PhishTool](https://www.phishtool.com/) | "A forensic phishing email analysis platform" for a suspicious email file. A free Community edition exists, for one user with limited analyses |
+| [Hybrid Analysis](https://www.hybrid-analysis.com/), [ANY.RUN](https://any.run/plans/), [Joe Sandbox Basic](https://joesecurity.org/joe-sandbox-cloud), [Triage](https://tria.ge/) | Online sandboxes that run a suspicious file and report what it does. Free tiers are limited, and free results are generally shared publicly: Joe Sandbox Basic lists "Samples & results publicly shared". For helpers. See [safe detonation](safe-detonation.md) |
+| [MetaDefender Cloud](https://www.opswat.com/products/metadefender/cloud) | A file checked with "20+ industry-leading anti-malware engines". OPSWAT says it removes files "immediately after analysis" |
+| [Sucuri SiteCheck](https://sitecheck.sucuri.net/) | Whether your own website shows signs of malware or blocklisting. It "will not detect anything on the server-side" |
+| [Microsoft file submission](https://www.microsoft.com/en-us/wdsi/filesubmission) | Send Microsoft a file you think Defender got wrong, either way. Up to 50 MB |
 | [VirusTotal](https://www.virustotal.com/) | Links and files against many security scanners. Do not upload personal documents: uploaded files can be seen by other subscribers |
 | [Google Safe Browsing site status](https://transparencyreport.google.com/safe-browsing/search) | Whether Google currently flags a site |
 | [Bitdefender Scamio](https://www.bitdefender.com/en-us/consumer/scamio) | A free chatbot that reviews a message, link, or screenshot |

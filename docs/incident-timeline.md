@@ -55,7 +55,7 @@ A family member says their browser keeps opening pages they did not choose, and 
 
 ## Offline scanning
 
-Some malware hides from antivirus while Windows is running. An offline scan starts the computer in a separate, trusted environment and scans before the malware can load. Microsoft Defender Offline runs "with one click directly from the Windows Security app". [Microsoft](https://learn.microsoft.com/defender-endpoint/microsoft-defender-offline). Choose **Virus and threat protection > Scan options > Microsoft Defender Offline scan**. The computer restarts, and the scan takes about 15 minutes. Use it when malware returns after removal, or before you trust a device to copy files from. See [cleaning up after malware](malware-recovery.md#cleaning-a-windows-pc-outcomes-1-and-2).
+Some malware hides from antivirus while Windows is running. An offline scan starts the computer in a separate, trusted environment and scans before the malware can load. Microsoft Defender Offline runs "with one click directly from the Windows Security app". [Microsoft](https://learn.microsoft.com/defender-endpoint/microsoft-defender-offline). Choose **Virus and threat protection > Scan options > Microsoft Defender Offline scan**. The computer restarts, and the scan takes about 15 minutes. Use it when malware returns after removal, or before you trust a device to copy files from. Step-by-step instructions are in the [recovery toolkit](recovery-toolkit.md#step-1-microsoft-defender-offline-scan).
 
 ## Preparation is the real forensics
 
