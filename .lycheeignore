@@ -1,0 +1,13 @@
+# Hosts excluded from the automated link check. Each one serves real pages to
+# browsers but refuses or breaks for automated checkers. Check these by hand
+# before a release.
+#
+# FTC sites return 404 to automated clients for pages that exist.
+^https://consumer\.ftc\.gov/
+^https://www\.ftc\.gov/
+# Redirects to a sign-in page.
+^https://account\.microsoft\.com/
+# HTTP/2 errors or timeouts from the GitHub runner.
+^https://www\.cyber\.gov\.au/
+^https://www\.sophos\.com/
+^https://cybercrime\.gov\.in/

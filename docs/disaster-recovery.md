@@ -10,7 +10,7 @@ Checked December 2026.
 
 ## The rule: an untested backup is not a backup
 
-**A backup that has never been restored is a hope, not a backup.** Microsoft's own backup guidance says "a successful backup job alone doesn't demonstrate that a workload is recoverable", and warns of "corrupted backup data" despite "successful backup job completion". [Microsoft](https://learn.microsoft.com/azure/backup/azure-backup-3-2-1-1-0-strategy), [Microsoft cloud security benchmark](https://learn.microsoft.com/security/benchmark/azure/mcsb-v2-backup-recovery#br-4-regularly-test-backup). The US CISA tells organizations to "regularly test the availability and integrity of backups in a disaster recovery scenario". [CISA](https://www.cisa.gov/stopransomware/ransomware-guide).
+**A backup that has never been restored is a hope, not a backup.** Microsoft's own backup guidance says "a successful backup job alone doesn't demonstrate that a workload is recoverable", and warns of "corrupted backup data" despite "successful backup job completion". [Microsoft](https://learn.microsoft.com/azure/backup/azure-backup-3-2-1-1-0-strategy), [Microsoft cloud security benchmark](https://learn.microsoft.com/security/benchmark/azure/mcsb-v2-backup-recovery#br-4). The US CISA tells organizations to "regularly test the availability and integrity of backups in a disaster recovery scenario". [CISA](https://www.cisa.gov/stopransomware/ransomware-guide).
 
 ## Why offline matters
 
