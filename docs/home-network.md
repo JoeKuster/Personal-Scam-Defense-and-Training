@@ -94,7 +94,7 @@ This level takes patience. If it sounds like too much, Level 1 is a perfectly go
 
 ## Devices that no longer get updates
 
-Every device has an end-of-support date, after which its maker stops fixing security flaws. After that date, known flaws stay open for good.
+Every device has an end-of-support date, after which its maker stops fixing security flaws. After that date, known flaws stay open for good. For every option, from extended updates to air gapping, see [end-of-life software and devices](end-of-life.md).
 
 1. **Find the date.** The maker's support page lists it. [endoflife.date](https://endoflife.date/) collects dates for many products in one place.
 2. **Replace it if it holds or touches anything important.** A phone, a computer, a router, or anything used for email or banking should not be used past its end date. For a Windows 10 PC, see the [Windows guide](platforms/windows.md).

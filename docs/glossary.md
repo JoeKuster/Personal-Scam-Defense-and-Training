@@ -12,6 +12,7 @@ Plain-language meanings for the words used in this repository. Listed A to Z.
 | Adware | An app whose real job is to show ads, often full-screen and hard to close. Usually arrives disguised as a "cleaner" or "booster." |
 | After-action review | A short meeting after an exercise or incident to list what went well, what to fix, and who fixes it. See [tabletop exercises](tabletop-exercises.md). |
 | AI agent | An AI tool that can take actions for you, such as browsing, clicking, sending, or running commands, not only answer questions. |
+| Air gap | Keeping a device off every network, so data reaches it only by hand, for example on a USB drive. See [end-of-life devices](end-of-life.md). |
 | Allow-list | A list of approved apps. Anything not on the list cannot be installed. The opposite of trying to list everything bad. |
 | Antivirus | Software that looks for and blocks known malicious programs. Windows, Mac, Android, and iPhone all have protection built in. |
 | API key | A long secret code that lets a program use a paid service on your account. Treat it like a password. |
@@ -22,9 +23,11 @@ Plain-language meanings for the words used in this repository. Listed A to Z.
 | Blue team, red team | Security jobs. The blue team defends. The red team tests defenses by attacking them with permission. |
 | Browser | The app you use to open websites, such as Chrome, Safari, Edge, or Firefox. |
 | Carrier | The company that provides your mobile phone service. |
+| Certificate authority (CA) | The system that issues digital certificates and vouches for them. You can run a private one for your own devices. See [encryption and PKI](encryption-and-pki.md). |
 | Checkpoint (snapshot) | A saved point in time for a virtual machine that you can roll back to. See [learning labs](learning-labs.md). |
 | ClickFix | The security industry's name for the fake CAPTCHA trick. See Fake CAPTCHA. |
 | Clipboard | Where your device holds what you last copied, until you paste it. |
+| Code signing | Adding a digital signature to a script or program so a computer can check who made it and that it has not changed. See [encryption and PKI](encryption-and-pki.md). |
 | Code word or passphrase | A word or short phrase your family and helper agree on in private and never put in a message or on a device. It can only say no: a caller who knows it still gets a call back. A caller asking for money, a code, or access must say it. |
 | Compliance policy | A set of minimum rules for a managed device, such as "has a PIN" or "is updated." The helper is alerted when a device falls below them. |
 | Compliant device | A device that a management tool has checked and found to meet the rules: encrypted, updated, and protected. |
@@ -40,10 +43,11 @@ Plain-language meanings for the words used in this repository. Listed A to Z.
 | DMARC, SPF, DKIM | Three settings a business publishes so other mail systems can tell real email from its domain apart from forgeries. |
 | DNS | The internet's phone book. It turns a name like example.com into the address a device connects to. |
 | EDR (endpoint detection and response) | Security software that watches a computer's behavior, not only known bad files, and helps investigate and undo an attack. |
+| Elicitation | Steering a conversation so that you reveal details without noticing, for example by saying something wrong so you correct it. See [trusted communication plan](trusted-communication.md). |
 | Encryption | Scrambling a device's storage so a thief cannot read it without your password or recovery key. BitLocker (Windows) and FileVault (Mac) do this. |
 | End of support (end of life) | The date after which a device or program no longer gets security fixes. |
 | End-of-life (EOL) | A device or system the maker no longer updates. New security holes stay open forever. |
-| Elicitation | Steering a conversation so that you reveal details without noticing, for example by saying something wrong so you correct it. See [trusted communication plan](trusted-communication.md). |
+| End-to-end encryption | Encryption where only the sender and recipient can read the data, not the company in the middle. See [encryption and PKI](encryption-and-pki.md). |
 | Endpoint | Any device a person uses: phone, tablet, laptop, desktop. |
 | eSIM | A SIM card built into the phone and set up by software, with no plastic card to swap. |
 | Extension or add-on | A small program installed in a browser. It can read the pages you open. |
@@ -67,6 +71,7 @@ Plain-language meanings for the words used in this repository. Listed A to Z.
 | IoT (Internet of Things) | Everyday devices that connect to the internet: TVs, cameras, speakers, plugs, thermostats. |
 | IP address | The number that identifies an internet connection or a device on a network. |
 | ISO file | A single file that holds an installer disc, used to install an operating system in a virtual machine. |
+| Jailbreaking or rooting | Removing a phone maker's locks so it runs anything. It also removes protections. See [end-of-life devices](end-of-life.md#jailbreaking-and-rooting-phones-research-carefully-first). |
 | Legacy contact | A person you name in an account's settings who can get access after your death. |
 | Lockdown Mode | An Apple setting for people at high risk that switches off features attackers often abuse. |
 | Malware | Any software made to harm you or steal from you. Viruses and ransomware are kinds of malware. |
@@ -86,6 +91,7 @@ Plain-language meanings for the words used in this repository. Listed A to Z.
 | Phishing | A message that pretends to be from a company or person you trust to get you to click a link, share a code, or pay. |
 | Phishing-resistant MFA | A second step that cannot be handed to a fake website, such as a passkey or security key. |
 | Phishing-resistant sign-in | A sign-in method, such as a passkey or security key, that will not answer a fake website. See [passkeys](passkeys.md). |
+| PKI (public key infrastructure) | The certificates, certificate authorities, and rules that let devices prove who they are and sign code. See [encryption and PKI](encryption-and-pki.md). |
 | Pop-up | A small window or message that appears on top of what you were doing. Many fake virus warnings are pop-ups. |
 | Port forwarding | A router setting that lets the internet reach one device in your home. Remove any you do not recognize. |
 | Port-out or SIM swap | A scam where a criminal convinces your phone carrier to move your number to their SIM, so they receive your calls and text codes. |
@@ -96,7 +102,7 @@ Plain-language meanings for the words used in this repository. Listed A to Z.
 | Protection matrix | A table of threats (rows) against protection levels (columns), with a score in each cell. It shows where you are weak and what to add next. |
 | QR code | A square barcode you scan with a phone camera. It opens a link, so treat it like a link from whoever put it there. |
 | Ransomware | Malicious software that locks or scrambles your files and demands payment. |
-| Recovery key | A long code that unlocks an encrypted device if the password is lost. Keep a paper copy away from the device. |
+| Recovery key | A long code that unlocks an encrypted device or backup if the password is lost. Keep a paper copy away from the device. See [encryption and PKI](encryption-and-pki.md). |
 | Recovery phone and recovery email | The phone number and second email address an account uses to let you back in if you forget the password. |
 | Recovery scam | A second scam where someone offers to get your lost money back for a fee. |
 | Remediation | Putting a setting back the way it should be, by hand or automatically by a management tool. |
@@ -137,6 +143,6 @@ Plain-language meanings for the words used in this repository. Listed A to Z.
 | WPA2 and WPA3 | The current locks for Wi-Fi. WPA3 is the newest. Older ones (WEP, or "open") are not safe. |
 | WPS | A push-button way to join Wi-Fi that is easy to attack. Safer switched off. |
 | XDR (extended detection and response) | EDR that also covers email, sign-ins, and cloud apps in one place. |
-| Zero trust | A way of designing security that never trusts a device or person because of where they are. Check every time, and give the least access that does the job. See [home network](home-network.md). |
+| Zero trust | A way of designing security that never trusts a device or person because of where they are. Check every time, and give the least access that does the job. See [zero trust networking](zero-trust.md). |
 
 Back to the [README](../README.md).

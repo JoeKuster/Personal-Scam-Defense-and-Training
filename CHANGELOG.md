@@ -19,6 +19,9 @@
 - Added Keeper, AdGuard, and KnowBe4 to [software I like](docs/software-i-like.md).
 - Added [smart TVs and streaming devices](docs/smart-tvs-and-streaming.md): the risks of untrusted devices on a home network, what TVs collect, a tier list of ways to watch, tracking settings, and why these devices need their own network.
 - Added a winget introduction for helpers to the home network page.
+- Added [end-of-life software and devices](docs/end-of-life.md): support dates, options from extended updates to Linux, isolation, and air gapping, plus cautions on jailbreaking and rooting phones.
+- Added [zero trust networking](docs/zero-trust.md): the NIST and CISA ideas in plain words, and a step-by-step start on Cloudflare's free plan.
+- Added [encryption, keys, and your own PKI](docs/encryption-and-pki.md): end-to-end encryption and recovery key management, free private certificate authorities, signing AI-written code instead of disabling protections, and Microsoft Cloud PKI scenarios and limits.
 - Added [a trusted communication plan](docs/trusted-communication.md): why no channel proves who is calling, a six-part plan, passcodes and how to share them, the playback trick, and open source intelligence to avoid as trust markers.
 - Sourced or removed unsupported claims on the smart TV and security versus privacy pages: maker menu paths now cite the makers, the Vizio filing replaces an unsourced pricing claim, and Kape ownership cites news coverage.
 - Added [security versus privacy](docs/security-vs-privacy.md): how the two differ and conflict, the limits of anonymous browsing, VPN claims and ownership, secure DNS, internet provider opt-outs, data brokers, privacy laws by region, and how to ask for a privacy law.

@@ -36,6 +36,9 @@ It starts with basics that cost nothing and take 15 minutes. It climbs, one leve
 | Wondering what my TV knows about me | [Smart TVs and streaming devices](docs/smart-tvs-and-streaming.md) | [Home network](docs/home-network.md) |
 | Wondering whether I need a VPN, or how to be more private | [Security versus privacy](docs/security-vs-privacy.md) | [Myths](docs/myths.md) |
 | Wondering how to know it is really my family or helper calling | [Trusted communication plan](docs/trusted-communication.md) | [Deepfakes](docs/deepfakes.md) |
+| Stuck with an old computer or phone that no longer gets updates | [End-of-life software and devices](docs/end-of-life.md) | [Linux guide](docs/platforms/linux.md) |
+| Wanting to reach home apps from anywhere without opening ports | [Zero trust networking](docs/zero-trust.md) | [Home network](docs/home-network.md) |
+| Turning on encryption, or signing my own scripts and code | [Encryption, keys, and your own PKI](docs/encryption-and-pki.md) | [Backups](docs/backups.md) |
 | Tired of passwords and codes | [Passkeys and phishing-resistant sign-in](docs/passkeys.md) | [Tier 1](docs/tier-1-family-basics.md) |
 | Wondering whether to pay for credit monitoring | [Credit freezes, and the limits of monitoring](docs/credit-freeze.md) | [Myths and marketing tricks](docs/myths.md) |
 | Traveling abroad | [International travel and border crossings](docs/travel-and-borders.md) | [Phone number pack](docs/scenarios.md#phone-number-pack) |
@@ -161,6 +164,9 @@ That is an example, not a requirement. The [alternatives](docs/alternatives.md) 
 | [docs/backups.md](docs/backups.md) | Backup strategy for ransomware, lost devices, and cloud account problems | Beginner |
 | [docs/home-network.md](docs/home-network.md) | Separate networks for smart devices, end-of-life devices, updates, and zero trust basics | Beginner to helper |
 | [docs/smart-tvs-and-streaming.md](docs/smart-tvs-and-streaming.md) | What TVs and streaming devices collect, a tier list of ways to watch, and why they need their own network | Beginner |
+| [docs/end-of-life.md](docs/end-of-life.md) | Devices past their support date: extended updates, changing the system, isolating, air gapping, and the risks of jailbreaking and rooting phones | Beginner |
+| [docs/zero-trust.md](docs/zero-trust.md) | A zero trust primer and a walk-through of Cloudflare's free plan: DNS filtering, tunnels with no open ports, and sign-in checks | Advanced |
+| [docs/encryption-and-pki.md](docs/encryption-and-pki.md) | End-to-end encryption and recovery keys, running your own free PKI, signing AI-written code, and Microsoft Cloud PKI | Intermediate to advanced |
 | [docs/trusted-communication.md](docs/trusted-communication.md) | A communication plan with family and your helper: passcodes, how to share them, the playback trick, and what attackers can already find about you | Beginner |
 | [docs/security-vs-privacy.md](docs/security-vs-privacy.md) | How security and privacy differ, where they conflict, VPN and secure DNS facts, data brokers, and privacy laws by region | Beginner |
 | [docs/device-hardening.md](docs/device-hardening.md) | Security baselines, hardening by hand, and what device management and Conditional Access add | Beginner to helper |
