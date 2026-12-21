@@ -70,6 +70,6 @@ None of this is required. The call back protects you even if your voice is alrea
 - FBI: [criminals use generative AI to facilitate fraud](https://www.ic3.gov/PSA/2024/PSA241203)
 - Practice a call: the [practice call prompt](../prompts/learner-prompts.md#practice-a-scam-phone-call)
 
-See also: [using AI tools safely](ai-safety.md).
+See also: [using AI tools safely](ai-safety.md) and [social engineering: every channel](social-engineering.md).
 
 Back to the [README](../README.md).

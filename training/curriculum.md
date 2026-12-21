@@ -30,6 +30,7 @@ Most items are from US agencies. The warning signs apply everywhere. Phone numbe
 | E | Read [myths and marketing tricks](../docs/myths.md) and [using AI tools safely](../docs/ai-safety.md) | Fear sells, and AI gets things wrong |
 | F | Skim [what attackers are doing now](../docs/current-tactics.md), then re-score your matrix | Tactics change |
 | G | Run one 20-minute [tabletop exercise](../docs/tabletop-exercises.md) and write down the gaps | Practice beats reading |
+| H | Show the [phishing tells slides](slides/phishing-tells.md), then try the [practice questions](../docs/phishing-triage.md#test-yourself) | AI-written scams no longer look sloppy |
 
 ## Keep handy after month 6
 

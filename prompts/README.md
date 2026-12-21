@@ -21,6 +21,7 @@ If you use an AI chat assistant (Claude, ChatGPT, Copilot, Gemini, or another), 
 | [Learner prompts](learner-prompts.md) | Anyone who wants to get better at spotting scams. No technical skill needed |
 | [Helper prompts](helper-prompts.md) | The trusted helper: planning, the protection matrix, consent conversations, platform translation |
 | [Small business prompts](small-business-prompts.md) | Owners and office managers: payment rules, staff training, practice exercises |
+| [Triage prompts](triage-prompts.md) | Anyone checking a suspicious email, text, call, attachment, or profile, with a risk score and reasons |
 | [Build your own security advisor](build-your-own-advisor.md) | Anyone who wants a saved assistant (a Project, skill, or agent) with safe instructions built in |
 
 Some topic pages end with their own prompt: [backups](../docs/backups.md), [home network](../docs/home-network.md), [hardening devices](../docs/device-hardening.md), [learning labs](../docs/learning-labs.md), [careers](../docs/careers.md), and [threat reports](../docs/threat-reports.md).

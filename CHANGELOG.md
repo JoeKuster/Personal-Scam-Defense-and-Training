@@ -1,5 +1,15 @@
 # Changelog
 
+## Version 2.6, December 2026
+
+- Added [spotting and triaging phishing](docs/phishing-triage.md): a step-by-step check of the sender, links, QR codes, attachments and risky file types, and spoofing clues in headers, a worked example, eight practice questions, and a business triage process. It opens with the warning that AI makes phishing harder to spot by eye.
+- Added [social engineering: every channel](docs/social-engineering.md): smishing, vishing, voicemail callback phishing, AI voice impersonation, QR codes, fake help desks, tech support scams, help desk impersonation, fake LinkedIn profiles, job scams, trusted-user phishing, deepfakes, and USB baiting.
+- Added [opening suspicious links and files safely](docs/safe-detonation.md): Windows Sandbox with an offline configuration file, virtual machine checkpoints, and online scanners with their privacy limits.
+- Added [an AI firewall for messages](docs/ai-firewall.md): AI as a second opinion, a reputation score scale, prompt injection risks, and guardrail tools (NeMo Guardrails, Cisco Foundation-sec-8B and AI Defense, Llama Guard, Prompt Shields, LLM Guard, Guardrails AI, Model Armor). Added [triage prompts](prompts/triage-prompts.md).
+- Added [finding when the attacker landed](docs/incident-timeline.md): where the clues are, a worked example, offline scanning, and choosing a clean backup.
+- Added [getting full value from Intune and Defender](docs/intune-defender-value.md): license comparison, prevention features, remote isolation and live response, remote rebuilds, and recovery with and without preparation.
+- Added [phishing tells slides](training/slides/phishing-tells.md), a short Marp deck.
+
 ## Version 2.5, December 2026
 
 - Added [cleaning up after malware](docs/malware-recovery.md): how to tell whether the antivirus caught it, the device is cleanable, or it is time to factory reset; cleaning a Windows PC; factory reset steps for Windows, Mac, iPhone, Android, Chromebook, and smart devices; and what a reset does not remove (synced and policy-installed extensions, infected backups, account persistence, firmware and boot rootkits).

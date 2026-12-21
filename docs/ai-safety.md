@@ -119,4 +119,6 @@ Reference frameworks are listed in [public threat reports](threat-reports.md#ref
 
 A purpose-built assistant with good instructions is safer than a blank chat. See [build your own security advisor](../prompts/build-your-own-advisor.md).
 
+See also: [an AI firewall for messages](ai-firewall.md) and [triage prompts](../prompts/triage-prompts.md).
+
 Back to the [README](../README.md).

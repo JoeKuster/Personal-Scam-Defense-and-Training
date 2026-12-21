@@ -138,6 +138,6 @@ Start with Microsoft's own guided setup: [Microsoft 365 Business Premium securit
 4. Follow the [managed enrollment playbook](../playbooks/managed-enrollment.md).
 5. Settle into [ongoing operations](../playbooks/ongoing-operations.md).
 6. Measure the tenant against the [CISA SCuBA baselines and the Purview Data Protection Baseline](security-baselines.md#cloud-and-microsoft-365), set up [sensitivity labels and data loss prevention](sensitive-data-storage.md) for the files that matter, and write the [disaster recovery runbooks](disaster-recovery.md), including emergency access accounts.
-See also [hardening devices, with and without a management tool](device-hardening.md), which explains security baselines, configuration drift, and Conditional Access, with a candid note on what running the Microsoft security stack is like.
+See also [hardening devices, with and without a management tool](device-hardening.md), which explains security baselines, configuration drift, and Conditional Access, with a candid note on what running the Microsoft security stack is like. For response and recovery features, see [getting full value from Intune and Defender](intune-defender-value.md).
 
 Back to the [README](../README.md).

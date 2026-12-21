@@ -48,6 +48,11 @@ It starts with basics that cost nothing and take 15 minutes. It climbs, one leve
 | Wondering how accounts get taken over even with two-step sign-in | [Beyond the password](docs/beyond-the-password.md) | [Passkeys](docs/passkeys.md) |
 | Got a malware alert, or a device a scammer controlled | [Cleaning up after malware](docs/malware-recovery.md) | [Recovering an account after phishing](docs/account-compromise-recovery.md) |
 | Typed a password into a fake page, or an account is acting strangely | [Recovering an account after phishing](docs/account-compromise-recovery.md) | [Beyond the password](docs/beyond-the-password.md) |
+| Not sure whether an email, text, call, or attachment is a scam | [Spotting and triaging phishing](docs/phishing-triage.md) | [Social engineering: every channel](docs/social-engineering.md), [phishing tells slides](training/slides/phishing-tells.md) |
+| Wanting to open a suspicious link or file without risking my computer | [Opening suspicious links and files safely](docs/safe-detonation.md) | [An AI firewall for messages](docs/ai-firewall.md) |
+| Using AI to check messages, or putting guardrails on an AI agent | [An AI firewall for messages](docs/ai-firewall.md) | [Triage prompts](prompts/triage-prompts.md) |
+| Working out when an attack started, and which backup is clean | [Finding when the attacker landed](docs/incident-timeline.md) | [Cleaning up after malware](docs/malware-recovery.md) |
+| Paying for Microsoft 365 Business Premium or Intune and Defender | [Getting full value from Intune and Defender](docs/intune-defender-value.md) | [Microsoft tenant example](docs/microsoft-tenant-example.md) |
 | Tired of passwords and codes | [Passkeys and phishing-resistant sign-in](docs/passkeys.md) | [Tier 1](docs/tier-1-family-basics.md) |
 | Wondering whether to pay for credit monitoring | [Credit freezes, and the limits of monitoring](docs/credit-freeze.md) | [Myths and marketing tricks](docs/myths.md) |
 | Traveling abroad | [International travel and border crossings](docs/travel-and-borders.md) | [Phone number pack](docs/scenarios.md#phone-number-pack) |
@@ -68,7 +73,7 @@ Want to report a scam, even one that did not work? See [How to report a scam](do
 
 Not sure what a word means? See the [glossary](docs/glossary.md).
 
-Status: version 2.5, December 2026. Products, menus, and prices change. Every price has an as-of date and a source in [docs/costs.md](docs/costs.md). Check before you buy. This is general guidance, not professional advice.
+Status: version 2.6, December 2026. Products, menus, and prices change. Every price has an as-of date and a source in [docs/costs.md](docs/costs.md). Check before you buy. This is general guidance, not professional advice.
 
 ![The four moves behind almost every scam: pretend to be someone you trust, rush you, get you to do the work, and cash out with a payment that cannot be undone](assets/diagram-four-moves.svg)
 
@@ -152,7 +157,7 @@ That is an example, not a requirement. The [alternatives](docs/alternatives.md) 
 | [docs/if-you-were-scammed.md](docs/if-you-were-scammed.md) | What to do right now, and where to report | Beginner |
 | [docs/reporting.md](docs/reporting.md) | How and where to report a scam, by type and by country | Beginner |
 | [docs/glossary.md](docs/glossary.md) | Plain-language meanings | Beginner |
-| [training/](training/) | Free six-month curriculum and a printable one-page guide | Beginner |
+| [training/](training/) | Free six-month curriculum, a printable one-page guide, and [phishing tells slides](training/slides/phishing-tells.md) | Beginner |
 
 ### The method
 
@@ -196,6 +201,12 @@ That is an example, not a requirement. The [alternatives](docs/alternatives.md) 
 | [docs/beyond-the-password.md](docs/beyond-the-password.md) | Consent phishing, device codes, fake sign-in pages, prompt bombing, infostealers, SIM swaps, and what stops each | Beginner to helper |
 | [docs/malware-recovery.md](docs/malware-recovery.md) | Caught, cleanable, or reset: deciding after a malware alert, cleaning a PC, factory resets, and what a reset does not remove | Beginner to helper |
 | [docs/account-compromise-recovery.md](docs/account-compromise-recovery.md) | Rolling passwords, killing sessions and app trusts, removing forwarding, delegates, and inbox rules, reading sign-in logs, and blocking attackers | Beginner to admin |
+| [docs/phishing-triage.md](docs/phishing-triage.md) | Checking a message step by step: sender, links, QR codes, attachments and risky file types, spoofing clues, a worked example, and practice questions | Beginner to helper |
+| [docs/social-engineering.md](docs/social-engineering.md) | Smishing, vishing, voicemail callbacks, QR codes, fake help desks, fake profiles, trusted-user phishing, deepfakes, and USB baiting | Beginner |
+| [docs/safe-detonation.md](docs/safe-detonation.md) | Windows Sandbox, virtual machine snapshots, and online scanners, with their privacy limits | Helper |
+| [docs/ai-firewall.md](docs/ai-firewall.md) | AI as a second opinion on messages, a reputation score, and guardrail tools for AI agents | Helper to builder |
+| [docs/incident-timeline.md](docs/incident-timeline.md) | Basic forensics to find when an attacker landed, offline scanning, and choosing a clean backup | Helper |
+| [docs/intune-defender-value.md](docs/intune-defender-value.md) | Remote isolation, live response, remote rebuilds, and recovery with and without preparation | Admin |
 | [docs/myths.md](docs/myths.md) | Busted myths, and marketing tricks used to sell security | Beginner |
 | [docs/deepfakes.md](docs/deepfakes.md) | Cloned voices and fake video, and what still works | Beginner |
 | [docs/ai-safety.md](docs/ai-safety.md) | Using AI tools safely, including prompt injection | Beginner to helper |
