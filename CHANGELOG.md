@@ -19,6 +19,7 @@
 - Added Keeper, AdGuard, and KnowBe4 to [software I like](docs/software-i-like.md).
 - Added [smart TVs and streaming devices](docs/smart-tvs-and-streaming.md): the risks of untrusted devices on a home network, what TVs collect, a tier list of ways to watch, tracking settings, and why these devices need their own network.
 - Added a winget introduction for helpers to the home network page.
+- Added [systems management](docs/systems-management.md): Ansible and Azure Arc for configuration changes, Arc's free features and paid services with cost cautions, security cautions for the Arc agent, a comparison table, getting-started links, and use for supported family members.
 - Added [sensitive data storage](docs/sensitive-data-storage.md): a scoring matrix from cloud storage to Purview labels and key vaults, what each option does not protect against, retention and storage advice for tax, financial, and medical records, and a layered recipe.
 - Added [disaster recovery](docs/disaster-recovery.md): building a plan, offline and immutable backups, restore testing, a phished email account runbook built from Microsoft's response steps, and a failed-restore runbook.
 - Added [security baselines](docs/security-baselines.md): a catalog of cloud, Windows, Apple, Linux, government, and network baselines, finding a balance point, and cautions on using AI for hardening decisions.

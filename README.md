@@ -40,6 +40,7 @@ It starts with basics that cost nothing and take 15 minutes. It climbs, one leve
 | Wanting to reach home apps from anywhere without opening ports | [Zero trust networking](docs/zero-trust.md) | [Home network](docs/home-network.md) |
 | Deciding where to keep tax returns, medical records, and ID scans | [Sensitive data storage](docs/sensitive-data-storage.md) | [Backups](docs/backups.md) |
 | Planning for a hacked account, a dead laptop, or a failed restore | [Disaster recovery](docs/disaster-recovery.md) | [If you were scammed](docs/if-you-were-scammed.md) |
+| Pushing settings to many machines, or managing a relative's home server | [Systems management: Ansible and Azure Arc](docs/systems-management.md) | [Device hardening](docs/device-hardening.md) |
 | Choosing a hardening standard for a business | [Security baselines](docs/security-baselines.md) | [Device hardening](docs/device-hardening.md) |
 | Turning on encryption, or signing my own scripts and code | [Encryption, keys, and your own PKI](docs/encryption-and-pki.md) | [Backups](docs/backups.md) |
 | Tired of passwords and codes | [Passkeys and phishing-resistant sign-in](docs/passkeys.md) | [Tier 1](docs/tier-1-family-basics.md) |
@@ -169,6 +170,7 @@ That is an example, not a requirement. The [alternatives](docs/alternatives.md) 
 | [docs/smart-tvs-and-streaming.md](docs/smart-tvs-and-streaming.md) | What TVs and streaming devices collect, a tier list of ways to watch, and why they need their own network | Beginner |
 | [docs/sensitive-data-storage.md](docs/sensitive-data-storage.md) | A scoring matrix of storage options, what each does not protect against, and a layered recipe for taxes, financial, and medical records | Beginner to intermediate |
 | [docs/disaster-recovery.md](docs/disaster-recovery.md) | Building a recovery plan, offline backups, restore testing, and runbooks for a phished account and a failed restore | Beginner to intermediate |
+| [docs/systems-management.md](docs/systems-management.md) | Ansible and Azure Arc for deploying configuration changes: free and paid Arc features, cost and security cautions, pros and cons, and use for supported family members | Advanced |
 | [docs/security-baselines.md](docs/security-baselines.md) | The baselines catalog (Microsoft, CISA, Apple, Linux, DISA, CIS, NIST, network) and finding a balance point between security and usability | Advanced |
 | [docs/end-of-life.md](docs/end-of-life.md) | Devices past their support date: extended updates, changing the system, isolating, air gapping, and the risks of jailbreaking and rooting phones | Beginner |
 | [docs/zero-trust.md](docs/zero-trust.md) | A zero trust primer and a walk-through of Cloudflare's free plan: DNS filtering, tunnels with no open ports, and sign-in checks | Advanced |

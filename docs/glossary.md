@@ -14,9 +14,11 @@ Plain-language meanings for the words used in this repository. Listed A to Z.
 | AI agent | An AI tool that can take actions for you, such as browsing, clicking, sending, or running commands, not only answer questions. |
 | Air gap | Keeping a device off every network, so data reaches it only by hand, for example on a USB drive. See [end-of-life devices](end-of-life.md). |
 | Allow-list | A list of approved apps. Anything not on the list cannot be installed. The opposite of trying to list everything bad. |
+| Ansible | Free, open-source software that applies settings to many machines over SSH or WinRM, described in YAML playbooks. See [systems management](systems-management.md). |
 | Antivirus | Software that looks for and blocks known malicious programs. Windows, Mac, Android, and iPhone all have protection built in. |
 | API key | A long secret code that lets a program use a paid service on your account. Treat it like a password. |
 | Authenticator app | An app that shows a short, changing code or an approval prompt as your second step when signing in. |
+| Azure Arc | A Microsoft service that lists and manages machines outside Azure from the Azure portal. The core is free; many add-on services are paid. See [systems management](systems-management.md). |
 | Background account | In the worked example, an account the helper creates and runs for a protected user so that devices can be managed. The protected user never needs its password. |
 | Backup | A second copy of your photos, contacts, and files, kept somewhere other than the device. |
 | BEC (business email compromise) | A scam where a criminal pretends to be a boss, vendor, or customer by email to redirect a payment. |
@@ -94,6 +96,7 @@ Plain-language meanings for the words used in this repository. Listed A to Z.
 | Phishing-resistant MFA | A second step that cannot be handed to a fake website, such as a passkey or security key. |
 | Phishing-resistant sign-in | A sign-in method, such as a passkey or security key, that will not answer a fake website. See [passkeys](passkeys.md). |
 | PKI (public key infrastructure) | The certificates, certificate authorities, and rules that let devices prove who they are and sign code. See [encryption and PKI](encryption-and-pki.md). |
+| Playbook (Ansible) | A file listing the settings and steps Ansible applies to a group of machines. Not the same as this guide's playbooks folder. See [systems management](systems-management.md). |
 | Pop-up | A small window or message that appears on top of what you were doing. Many fake virus warnings are pop-ups. |
 | Port forwarding | A router setting that lets the internet reach one device in your home. Remove any you do not recognize. |
 | Port-out or SIM swap | A scam where a criminal convinces your phone carrier to move your number to their SIM, so they receive your calls and text codes. |
