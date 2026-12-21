@@ -17,7 +17,7 @@ Not sure what a word means? See the [glossary](glossary.md).
 Two additions matter for ransomware and are worth the small effort:
 
 - **One copy that is offline or cannot be changed.** A drive that is unplugged, or a cloud backup that keeps old versions the attacker cannot delete.
-- **A restore you have actually tested.** An untested backup is a hope, not a backup.
+- **A restore you have actually tested.** An untested backup is a hope, not a backup. See [restore testing](disaster-recovery.md#restore-testing-step-by-step).
 
 ![The 3-2-1 backup rule: three copies, two kinds of storage, one somewhere else, plus one copy kept offline](../assets/diagram-3-2-1-backup.svg)
 
@@ -109,6 +109,8 @@ See [Tier 3](tier-3-small-business.md).
 - [CISA: StopRansomware](https://www.cisa.gov/stopransomware)
 - [UK NCSC: protect your data](https://www.ncsc.gov.uk/collection/top-tips-for-staying-secure-online/protect-your-data)
 - [No More Ransom](https://www.nomoreransom.org/)
+
+Next: turn these backups into a plan with [disaster recovery](disaster-recovery.md), including what to do when a restore fails. For where to keep the most sensitive files, see [sensitive data storage](sensitive-data-storage.md).
 
 ```text
 Help me design a backup plan. Ask me, one at a time, what devices I have, where my photos and documents live now, and what I already back up.

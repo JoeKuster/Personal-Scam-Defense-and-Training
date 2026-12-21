@@ -17,7 +17,7 @@ Steps 1 to 10 work in any country. Phone numbers and reporting sites marked (US)
    - Payment app: report it in the app and to the bank or card linked to it.
    - Cryptocurrency, including a crypto ATM: it usually cannot be reversed. Report it to the exchange or ATM operator and to the cybercrime agency today anyway.
    - Cash or gold handed to a courier, or cash sent by mail: call the police now. If it was mailed, call the shipping company and ask to stop the package.
-5. **Change the password on your main email account.** Use a different device from the one the scammer touched, such as a family member's phone. Then change your bank password. Turn on two-step sign-in if it is off. While you do this, expect emails and texts that look like part of it: "confirm your reset," "secure your account here." Do not use them. Open each site by typing its address, or use the app you already had.
+5. **Change the password on your main email account.** Use a different device from the one the scammer touched, such as a family member's phone. Then change your bank password. Turn on two-step sign-in if it is off. If the email account itself was taken over, follow the [phished email account runbook](disaster-recovery.md#runbook-1-a-phished-email-account). While you do this, expect emails and texts that look like part of it: "confirm your reset," "secure your account here." Do not use them. Open each site by typing its address, or use the app you already had.
 
 ## Today
 

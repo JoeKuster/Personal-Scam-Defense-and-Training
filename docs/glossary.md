@@ -39,7 +39,9 @@ Plain-language meanings for the words used in this repository. Listed A to Z.
 | Credit freeze | A free lock on your credit file (US) that stops anyone opening new credit in your name. You can lift it whenever you need to. |
 | Credit monitoring | A service that tells you after something changes on your credit file. It reports. It does not prevent. See [credit freezes](credit-freeze.md). |
 | Data broker | A company that collects and sells personal details about people. See [security versus privacy](security-vs-privacy.md). |
+| Data loss prevention (DLP) | Business tools that spot sensitive data, such as card or Social Security numbers, and warn or block before it is shared. See [sensitive data storage](sensitive-data-storage.md). |
 | Deepfake | Audio, video, or a picture made by a computer to look or sound like a real person. |
+| Disaster recovery plan | A written plan for getting data and systems back after a loss, with priorities, who does what, and tested restores. See [disaster recovery](disaster-recovery.md). |
 | DMARC, SPF, DKIM | Three settings a business publishes so other mail systems can tell real email from its domain apart from forgeries. |
 | DNS | The internet's phone book. It turns a name like example.com into the address a device connects to. |
 | EDR (endpoint detection and response) | Security software that watches a computer's behavior, not only known bad files, and helps investigate and undo an attack. |
@@ -65,7 +67,7 @@ Plain-language meanings for the words used in this repository. Listed A to Z.
 | Hardening | Changing a device's settings so there are fewer ways in. |
 | Hardware security key | A small USB or tap-to-phone device that holds a passkey and cannot be copied. YubiKey is a well-known brand. |
 | Home lab | Spare or virtual computers set up at home for safe practice. See [learning labs](learning-labs.md). |
-| Immutable storage | Backup storage that cannot be changed or deleted for a set time, even by an administrator. |
+| Immutable storage | Backup storage that cannot be changed or deleted for a set time, even by an administrator. See [disaster recovery](disaster-recovery.md). |
 | Infostealer | Malware that copies saved passwords, sign-in sessions, and wallet files and sends them to a criminal. |
 | Inject | A new fact dropped into a practice exercise to make it harder. |
 | IoT (Internet of Things) | Everyday devices that connect to the internet: TVs, cameras, speakers, plugs, thermostats. |
@@ -104,18 +106,22 @@ Plain-language meanings for the words used in this repository. Listed A to Z.
 | Ransomware | Malicious software that locks or scrambles your files and demands payment. |
 | Recovery key | A long code that unlocks an encrypted device or backup if the password is lost. Keep a paper copy away from the device. See [encryption and PKI](encryption-and-pki.md). |
 | Recovery phone and recovery email | The phone number and second email address an account uses to let you back in if you forget the password. |
+| Recovery point objective (RPO) | How much recent data you can afford to lose, which sets how often you back up. See [disaster recovery](disaster-recovery.md). |
 | Recovery scam | A second scam where someone offers to get your lost money back for a fee. |
+| Recovery time objective (RTO) | How long you can be without a system before it really hurts. See [disaster recovery](disaster-recovery.md). |
 | Remediation | Putting a setting back the way it should be, by hand or automatically by a management tool. |
 | Remote access tool | An app that lets someone see or control a device from elsewhere. Useful for a trusted helper, dangerous in a stranger's hands. |
 | Router | The box that provides Wi-Fi at home. |
+| Runbook | Step-by-step instructions for one situation, written in advance, such as a hacked email account. See [disaster recovery](disaster-recovery.md). |
 | Sandbox | A safe, separate copy of a system for practice, where mistakes do not touch real data. |
 | Scenario pack | A small set of mostly free controls for one specific worry, such as an aging parent or a business that pays invoices. Works at any tier. |
 | Second person | Someone other than the helper, named on the printed sheet, whom the protected user calls if the helper ever asks for money or secrets, or if something feels wrong. |
 | Secure DNS | Encrypted address lookups (DNS over HTTPS or DNS over TLS), so your internet provider cannot read them. See [security versus privacy](security-vs-privacy.md). |
 | Secure web gateway | A business service that checks all web traffic from a device, not only site names. |
-| Security baseline | A published list of recommended settings for a device or program. See [hardening devices](device-hardening.md). |
+| Security baseline | A published list of recommended settings for a device or program. See [hardening devices](device-hardening.md) and the [baselines catalog](security-baselines.md). |
 | Security key | A small physical device (USB or tap) used as a very strong second sign-in step. |
 | Security patch | An update that fixes a security hole. |
+| Sensitivity label | A Microsoft Purview tag on a file or email, such as Confidential, that can add encryption and markings that travel with it. See [sensitive data storage](sensitive-data-storage.md). |
 | Sextortion | A threat to share a private picture unless the victim pays or sends more. |
 | Sideloading | Installing an app from outside the official app store. A common way junk and malware arrive. |
 | Sign-in session | The "stay signed in" state a browser keeps. A thief who copies it is signed in as you without the password. |
@@ -123,6 +129,7 @@ Plain-language meanings for the words used in this repository. Listed A to Z.
 | Smishing | Phishing by text message. |
 | SOC (security operations center) | A team that monitors security alerts. |
 | Standard user | A computer account that cannot install most software or change system settings without an admin's password. |
+| STIG | Security Technical Implementation Guide: the US Department of Defense's strict settings for a specific product. See [security baselines](security-baselines.md). |
 | Sync | Keeps the same files on every device, and copies deletions and damage too. Not a backup. See [backups](backups.md). |
 | Tabletop exercise | A talk-through of a made-up incident, to find gaps in a plan without touching real systems. See [tabletop exercises](tabletop-exercises.md). |
 | Tenant | An organization's private space in a cloud service such as Microsoft 365 or Google Workspace. It holds the organization's accounts, devices, and rules. |

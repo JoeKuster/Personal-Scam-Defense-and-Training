@@ -27,6 +27,8 @@ Three cautions:
 - **Apply it in stages.** A full enterprise baseline dropped onto a family laptop in one go will cause trouble. Test on one device first.
 - **Full baselines are written for organizations.** At home, the short lists in the platform guides give most of the benefit.
 
+For the full catalog (CISA SCuBA, DISA STIGs, NIST, CIS Controls, network guidance) and how to find a balance point between security and usability, see [security baselines](security-baselines.md).
+
 ## Hardening without a management tool
 
 Everything here is free and done by hand on each device. For the exact menu paths, follow the guide for each system.

@@ -38,6 +38,9 @@ It starts with basics that cost nothing and take 15 minutes. It climbs, one leve
 | Wondering how to know it is really my family or helper calling | [Trusted communication plan](docs/trusted-communication.md) | [Deepfakes](docs/deepfakes.md) |
 | Stuck with an old computer or phone that no longer gets updates | [End-of-life software and devices](docs/end-of-life.md) | [Linux guide](docs/platforms/linux.md) |
 | Wanting to reach home apps from anywhere without opening ports | [Zero trust networking](docs/zero-trust.md) | [Home network](docs/home-network.md) |
+| Deciding where to keep tax returns, medical records, and ID scans | [Sensitive data storage](docs/sensitive-data-storage.md) | [Backups](docs/backups.md) |
+| Planning for a hacked account, a dead laptop, or a failed restore | [Disaster recovery](docs/disaster-recovery.md) | [If you were scammed](docs/if-you-were-scammed.md) |
+| Choosing a hardening standard for a business | [Security baselines](docs/security-baselines.md) | [Device hardening](docs/device-hardening.md) |
 | Turning on encryption, or signing my own scripts and code | [Encryption, keys, and your own PKI](docs/encryption-and-pki.md) | [Backups](docs/backups.md) |
 | Tired of passwords and codes | [Passkeys and phishing-resistant sign-in](docs/passkeys.md) | [Tier 1](docs/tier-1-family-basics.md) |
 | Wondering whether to pay for credit monitoring | [Credit freezes, and the limits of monitoring](docs/credit-freeze.md) | [Myths and marketing tricks](docs/myths.md) |
@@ -164,6 +167,9 @@ That is an example, not a requirement. The [alternatives](docs/alternatives.md) 
 | [docs/backups.md](docs/backups.md) | Backup strategy for ransomware, lost devices, and cloud account problems | Beginner |
 | [docs/home-network.md](docs/home-network.md) | Separate networks for smart devices, end-of-life devices, updates, and zero trust basics | Beginner to helper |
 | [docs/smart-tvs-and-streaming.md](docs/smart-tvs-and-streaming.md) | What TVs and streaming devices collect, a tier list of ways to watch, and why they need their own network | Beginner |
+| [docs/sensitive-data-storage.md](docs/sensitive-data-storage.md) | A scoring matrix of storage options, what each does not protect against, and a layered recipe for taxes, financial, and medical records | Beginner to intermediate |
+| [docs/disaster-recovery.md](docs/disaster-recovery.md) | Building a recovery plan, offline backups, restore testing, and runbooks for a phished account and a failed restore | Beginner to intermediate |
+| [docs/security-baselines.md](docs/security-baselines.md) | The baselines catalog (Microsoft, CISA, Apple, Linux, DISA, CIS, NIST, network) and finding a balance point between security and usability | Advanced |
 | [docs/end-of-life.md](docs/end-of-life.md) | Devices past their support date: extended updates, changing the system, isolating, air gapping, and the risks of jailbreaking and rooting phones | Beginner |
 | [docs/zero-trust.md](docs/zero-trust.md) | A zero trust primer and a walk-through of Cloudflare's free plan: DNS filtering, tunnels with no open ports, and sign-in checks | Advanced |
 | [docs/encryption-and-pki.md](docs/encryption-and-pki.md) | End-to-end encryption and recovery keys, running your own free PKI, signing AI-written code, and Microsoft Cloud PKI | Intermediate to advanced |

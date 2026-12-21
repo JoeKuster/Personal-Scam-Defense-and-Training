@@ -14,7 +14,7 @@ Use this tier for a business with staff, customer data, invoices, or payments. B
 | Endpoint detection and response | Microsoft Defender for Business | Attacks that get past antivirus, with automated investigation and remediation |
 | Email and collaboration protection | Microsoft Defender for Office 365 Plan 1 | Malicious links and attachments, impersonation and spoofing |
 | Office apps, mailbox, 1 TB storage | Microsoft 365 apps, Exchange Online, OneDrive | Gives the business one managed platform with file versioning |
-| Data protection basics | Sensitivity labels and data loss prevention | Accidental sharing of customer data |
+| Data protection basics | Sensitivity labels and data loss prevention. See [sensitive data storage](sensitive-data-storage.md) | Accidental sharing of customer data |
 
 ## Recommended baseline
 
