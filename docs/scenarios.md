@@ -47,6 +47,8 @@ For an older relative, the helper can offer to be added as a read-only viewer or
 
 ## Family verification pack
 
+For the full plan, including how scammers trick you into saying details first, see the [trusted communication plan](trusted-communication.md).
+
 **Covers:** "grandchild in jail" calls, cloned voices and deepfake video, and anyone pretending to be a relative or your trusted helper. **Cost:** free. **Time:** 15 minutes.
 
 1. **Agree on a code word or passphrase,** with your family and with your trusted helper. A short phrase of three or four unrelated words is harder to guess than one word. Anyone who calls with an emergency, or asks for money, a code, or access to a device, must say it.

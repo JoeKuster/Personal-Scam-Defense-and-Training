@@ -43,6 +43,7 @@ Plain-language meanings for the words used in this repository. Listed A to Z.
 | Encryption | Scrambling a device's storage so a thief cannot read it without your password or recovery key. BitLocker (Windows) and FileVault (Mac) do this. |
 | End of support (end of life) | The date after which a device or program no longer gets security fixes. |
 | End-of-life (EOL) | A device or system the maker no longer updates. New security holes stay open forever. |
+| Elicitation | Steering a conversation so that you reveal details without noticing, for example by saying something wrong so you correct it. See [trusted communication plan](trusted-communication.md). |
 | Endpoint | Any device a person uses: phone, tablet, laptop, desktop. |
 | eSIM | A SIM card built into the phone and set up by software, with no plastic card to swap. |
 | Extension or add-on | A small program installed in a browser. It can read the pages you open. |
@@ -75,8 +76,10 @@ Plain-language meanings for the words used in this repository. Listed A to Z.
 | Network segmentation | Splitting one network into separate parts so that a problem in one part cannot reach the others. |
 | NFC | The short-range radio behind tap-to-pay. Some security keys use it to tap on a phone. |
 | Offline backup | A backup copy that is unplugged or otherwise out of reach of the computer, so ransomware cannot touch it. See [backups](backups.md). |
+| OSINT (open source intelligence) | Information gathered from public sources: people-search sites, social media, breach data. Scammers use it to sound like they know you. See [trusted communication plan](trusted-communication.md). |
 | Operating system (OS) | The main software that runs a device, such as Android, iOS, Windows, or macOS. |
 | Passkey | A newer way to sign in with your fingerprint, face, or device PIN in place of a password. A passkey cannot be typed into a fake site. |
+| Passcode | See Code word or passphrase, and the [trusted communication plan](trusted-communication.md). |
 | Passphrase | See Code word or passphrase. |
 | Password manager | An app that creates and remembers a different strong password for every site and fills it in only on the real site. |
 | Passwordless | Signing in with no password at all, usually with a passkey. |

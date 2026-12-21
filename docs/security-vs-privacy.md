@@ -118,11 +118,11 @@ To be fair, some claims have held up when tested. Private Internet Access produc
 
 The VPN market looks crowded and is not.
 
-- One company, Kape Technologies, owns ExpressVPN, CyberGhost, Private Internet Access, and ZenMate. [Wikipedia: Kape Technologies](https://en.wikipedia.org/wiki/Kape_Technologies).
+- One company, Kape Technologies, owns ExpressVPN, CyberGhost, Private Internet Access, and ZenMate. [The Register](https://www.theregister.com/2021/09/14/expressvpn_bought/).
 - A 2025 study by Citizen Lab researchers found three groups of Android VPN apps that looked independent, shared hidden ownership and the same security flaws, and had more than 700 million downloads between them. [Citizen Lab: Hidden Links](https://citizenlab.ca/2025/08/hidden-links-analyzing-secret-families-of-vpn-apps/).
 - The seven apps in the 2020 leak above appeared to be one white-labeled service: the same product sold under seven names. [Comparitech](https://www.comparitech.com/blog/information-security/ufo-vpn-data-exposure/).
 
-Some VPN review sites are owned by VPN companies too, so read "best VPN" lists with care.
+Review sites can be owned by VPN companies too. In 2021 Kape bought the company behind vpnMentor and Wizcase, two large VPN review sites. [TechRadar](https://techradar.com/news/kape-signs-dollar150m-deal-for-fellow-security-firm-webselense). Read "best VPN" lists with care.
 
 ### Some "privacy" tools make you less safe
 
@@ -131,7 +131,7 @@ A privacy tool can move your traffic from a connection you had reason to trust t
 - In 2024 the FBI warned that free VPN apps, including MaskVPN, DewVPN, and ShieldVPN, had secretly turned users' computers into a network that criminals rented to hide their own activity. [FBI notice](https://www.ic3.gov/PSA/2024/PSA240529).
 - The Citizen Lab study above found serious security flaws shared across the app families it examined.
 
-A free VPN has to earn money somehow. If you cannot tell how, assume it is from you.
+Those free apps paid for themselves with their users' computers. If you cannot tell how a free VPN earns its money, be wary of it.
 
 ### When a VPN is worth it
 
@@ -151,11 +151,10 @@ How it compares with a VPN:
 | The addresses you connect to | Yes | Yes | No, only the VPN's address |
 | The site name sent when a secure connection starts | Yes | Usually yes | No |
 | Who sees it instead | | The DNS service you chose sees your lookups | The VPN company sees everything |
-| Speed cost | None | Little or none | Often noticeable |
 
 The "usually yes" matters. A newer feature called Encrypted Client Hello hides that site name too, but only on sites and browsers that support it. [Cloudflare: Encrypted Client Hello](https://developers.cloudflare.com/ssl/edge-certificates/ech/).
 
-So secure DNS is not equal to a VPN. It hides less. For the common goal of stopping your provider keeping an easy log of every site you look up, it gets a good share of the benefit for free, without slowing your connection, and with a provider you choose.
+So secure DNS is not equal to a VPN. It hides less. For the common goal of stopping your provider keeping an easy log of every site you look up, it gets a good share of the benefit for free, with a provider you choose.
 
 **Turn it on:**
 
@@ -202,7 +201,7 @@ The United States has no single national law covering all personal data. A bill 
 
 ### If your region has no privacy law
 
-You can ask for one. Lawmakers count messages from the people they represent.
+You can ask for one.
 
 1. **Find who represents you.**
    - United States, national and state: [USA.gov elected officials](https://www.usa.gov/elected-officials), [find your state legislator](https://pluralpolicy.com/find-your-legislator)

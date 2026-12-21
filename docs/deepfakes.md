@@ -25,7 +25,7 @@ Each of these has a simple answer below. For the extortion case, go straight to 
 None of these depend on spotting the fake.
 
 1. **Hang up and call back on the old number.** Use the number already saved in your phone, the number on the back of your card, or a paper bill. A real emergency survives a two-minute call back. This is the check that always works.
-2. **A code word or passphrase,** for family and your helper only. It can only say no, never yes: a caller who cannot say it is a scammer, and a caller who can say it still gets a call back. Never say it on a call that is recorded, transcribed, or joined by an AI note-taker, and never type it into an AI chat. See the [family verification pack](scenarios.md#family-verification-pack).
+2. **A code word or passphrase,** for family and your helper only. It can only say no, never yes: a caller who cannot say it is a scammer, and a caller who can say it still gets a call back. Never say it on a call that is recorded, transcribed, or joined by an AI note-taker, and never type it into an AI chat. See the [family verification pack](scenarios.md#family-verification-pack) and the [trusted communication plan](trusted-communication.md).
 3. **Do not trust a "new number" or "new email."** "I lost my phone, this is my new number" is the opening line of the scam. Check on the old number first.
 4. **Ask something only the real person would know.** A wrong answer proves it is fake. A right answer proves nothing, because the scammer may be reading the real person's messages. Still call back.
 5. **A second person only counts if you called them yourself.** Anyone the caller puts on the line is part of the call.

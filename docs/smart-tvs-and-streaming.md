@@ -69,10 +69,10 @@ This ranking is a judgment, based on the sources on this page. It weighs what is
 | Tier | How you watch | What is collected | Security concerns | Make it better |
 | --- | --- | --- | --- | --- |
 | **S** | **Antenna into a TV that is not online** | Nothing. A classic broadcast has no path back to the broadcaster | None from the network. The TV is not on it | Keep the TV offline. A newer broadcast standard (NextGen TV, or ATSC 3.0) can send data back if the TV is connected |
-| **A** | **Apple TV box, TV kept offline** | Apple records viewing and searches in its own TV app. No on-screen tracking was found. Apps must ask before tracking you across other apps | Updated for many years in practice. One company's ecosystem | Turn off "Allow Apps to Ask to Track". Review each app's own privacy settings |
-| **B** | **Game console (Xbox, PlayStation), TV kept offline** | Account activity and usage data. Xbox splits this into required data and optional data you can switch off. No on-screen tracking was found | Well maintained and updated. A valuable account, so protect it with two-step sign-in | Turn off optional data and personalized adverts. Uses far more electricity than a streaming stick |
-| **B** | **Certified Google TV or Android TV box from a known maker (Google TV Streamer, Nvidia Shield)** | Viewing, searches, and an advertising ID, inside Google's advertising business | Certified and patched. Nvidia has updated a 2015 box for a decade | Limit advert personalization in your Google account. Install apps only from the official store |
-| **C** | **Roku player or Amazon Fire TV stick** | Heavy tracking of what you open and watch, used for adverts. These platforms earn much of their money from advertising | From known makers and updated. Roku had about 591,000 accounts broken into in 2024 by criminals reusing stolen passwords | Use a unique password and two-step sign-in. Turn off personalized adverts in the privacy menu |
+| **A** | **Apple TV box, TV kept offline** | Apple records viewing and searches in its own TV app. Apps must ask before tracking you across other apps ([Apple](https://support.apple.com/en-us/102420)) | One company's ecosystem | Turn off "Allow Apps to Ask to Track". Review each app's own privacy settings |
+| **B** | **Game console (Xbox, PlayStation), TV kept offline** | Account activity and usage data. Xbox splits this into required data and optional data you can switch off | A valuable account, so protect it with two-step sign-in | Turn off optional data and personalized adverts |
+| **B** | **Certified Google TV or Android TV box from a known maker (Google TV Streamer, Nvidia Shield)** | Viewing, searches, and an advertising ID, inside Google's advertising business | Certified by Google | Limit advert personalization in your Google account. Install apps only from the official store |
+| **C** | **Roku player or Amazon Fire TV stick** | Heavy tracking of what you open and watch, used for adverts | From known makers and updated. Roku had about 591,000 accounts broken into in 2024 by criminals reusing stolen passwords | Use a unique password and two-step sign-in. Turn off personalized adverts in the privacy menu |
 | **C** | **Cable or satellite box** | The provider sees everything you watch, and may use it for targeted adverts | The provider manages updates. In the US, federal law limits what cable operators may collect and share without consent | Use the provider's privacy page to opt out of targeted advertising |
 | **D** | **Smart TV's built-in apps, tracking turned off, on the guest network** | App use and an advertising ID still go to the TV maker. On some brands, some tracking may continue after you opt out | Update support runs out, often long before the screen does. Flaws like the LG ones above | Install updates. Keep it on the guest network. Recheck the privacy settings after each update |
 | **E** | **Smart TV with default settings, on your main network** | Everything in the table above, including what is on screen from other devices on many brands | The same flaws, with a clear path to your computers and phones | Move down this list: at minimum, guest network and tracking off |
@@ -93,13 +93,13 @@ Menu names change with every software update. Look for these words, and if you c
 | Maker | Where to look |
 | --- | --- |
 | Roku TV | Settings > Privacy > Smart TV experience > turn off "Use info from TV inputs". Adverts are under Settings > Privacy > Advertising. [Roku user guide](https://image.roku.com/c3VwcG9ydC1B/Roku-TV-User-Guide-14-0-en-US.pdf) |
-| Samsung | Settings > Support > Terms & Policies > "Viewing Information Services" |
-| LG | Settings > All Settings > Support > Privacy & Terms (on older sets, "Live Plus") |
-| Vizio | System > Reset & Admin > "Viewing Data" |
-| Amazon Fire TV | Settings > Preferences > Privacy Settings |
+| Samsung | Settings > Support > Terms & Privacy > Privacy Choices > turn off "Viewing Information Services". Interest-based adverts and voice are separate switches. [Samsung on ACR](https://www.samsung.com/us/support/answer/ANS10010616/), [path via Malwarebytes](https://www.malwarebytes.com/blog/news/2026/03/samsung-tvs-stop-spying-on-viewers-in-texas-heres-how-to-disable-acr-anywhere) |
+| LG | Settings > All Settings > General > System > Additional Settings > turn off "Live Plus". Then under User Agreements, untick Viewing Information, Voice Information, and interest-based adverts. [Tom's Guide](https://www.tomsguide.com/tvs/your-tv-is-watching-you-how-to-turn-off-data-collection-on-lg-samsung-roku-and-more) |
+| Vizio | All Settings > Privacy & Legal > turn off "Viewing Data". This does not stop separate "Activity Data". [Vizio viewing data policy](https://www.vizio.com/en/terms/privacy-policy/viewing-data-privacy-policy) |
+| Amazon Fire TV | Settings > Preferences > Privacy Settings: turn off Device Usage Data, Collect App Usage Data, and Interest-based Ads. [Amazon privacy settings FAQ](https://www.amazon.com/gp/help/customer/display.html?nodeId=GQFYXZHZB2H629WN) |
 | Others | Look under Privacy, Terms, or Support for "viewing data", "interactive TV", "content recognition", or "interest-based adverts" |
 
-The Samsung, LG, Vizio, and Fire TV paths are as reported by [Consumer Reports](https://www.consumerreports.org/electronics/privacy/how-to-turn-off-smart-tv-snooping-features-a4840102036/) and were not checked on a TV for this guide.
+The Roku, Samsung, Vizio, and Fire TV paths come from the makers' own pages (Samsung's path from a news report). The LG path comes from a news report. None was checked on a TV for this guide, and paths differ between model years.
 
 While you are there:
 
@@ -107,7 +107,6 @@ While you are there:
 2. Turn off the always-listening microphone if you do not use it. Some TVs have a physical switch.
 3. Decline any optional "terms" you skipped past during setup. Many TVs let you revisit them.
 4. Turn on automatic updates if the TV stays online.
-5. Repeat after a major update. Settings have been known to come back.
 
 ## Why they belong on their own network
 
@@ -122,7 +121,7 @@ How to do it, from easiest to most thorough:
 
 1. **Guest network (10 minutes, free).** Put the TV, streaming boxes, and consoles on it. See [Level 1: use the guest network](home-network.md#level-1-use-the-guest-network-10-minutes-free). Casting from a phone may stop working unless the phone joins the guest network too.
 2. **A smart home network with rules (an afternoon).** See [Level 2](home-network.md#level-2-several-separate-networks-an-afternoon).
-3. **Block what you are not comfortable with.** A filtering DNS service, or a firewall rule, can block known tracking and advertising addresses for that network. This is useful and incomplete: research has found that blocklists miss a good share of smart TV tracking. Treat it as a second layer, not the fix.
+3. **Block what you are not comfortable with.** A filtering DNS service, or a firewall rule, can block known tracking and advertising addresses for that network. This is useful and incomplete: a 2020 study found that common blocklists missed a good share of smart TV tracking, and that blocking can break some apps ([Varmarken and others](https://arxiv.org/abs/1911.03447)). Treat it as a second layer, not the fix.
 4. **Leave the TV off the network.** If a streaming box does everything you need, do not give the TV your Wi-Fi password at all. If it already has it, use "forget network" in the TV's settings.
 
 ## Buying checklist
@@ -131,7 +130,7 @@ How to do it, from easiest to most thorough:
 - If setup asks you to turn off a safety feature such as Google Play Protect, stop and return it.
 - Check how long the maker promises updates. Samsung has promised up to seven years of system updates on recent TVs, and LG five on recent models. Many makers publish nothing.
 - Prefer a TV with a physical microphone switch, or no always-listening microphone.
-- A cheaper TV is often cheaper because the maker earns money from your viewing data afterward.
+- Some makers earn more from adverts and viewing data than from the TVs. In early 2024 Vizio reported a gross loss on its devices and $88.3 million gross profit from its advertising and data business in the same quarter. [Vizio results filed with the SEC](https://www.sec.gov/Archives/edgar/data/1835591/000183559124000030/exhibit991-q12024.htm).
 - Plan to treat the TV as a screen. The streaming box is cheap to replace when its updates stop. The TV is not.
 
 ## For helpers
