@@ -2,7 +2,8 @@
 
 ## Version 2.7, December 2026
 
-- Added [the recovery toolkit](docs/recovery-toolkit.md): a step-by-step Microsoft Defender Offline scan, second-opinion scanners (with retired tools to avoid and a US note on Kaspersky), Sysinternals Autoruns and Process Explorer, Safe Mode, the Windows Recovery Environment, SFC, DISM, and chkdsk, rescue USB drives, and getting started with Hiren's BootCD PE.
+- Added [the recovery toolkit](docs/recovery-toolkit.md): a step-by-step Microsoft Defender Offline scan, second-opinion scanners (with retired tools to avoid), Sysinternals Autoruns and Process Explorer, Safe Mode, the Windows Recovery Environment, SFC, DISM, and chkdsk, rescue USB drives, and getting started with Hiren's BootCD PE.
+- Removed Kaspersky tools from the recovery toolkit. The guide does not recommend Kaspersky software.
 - Added [recovery prompts](prompts/recovery-prompts.md) for guiding someone through recovering an infected or broken computer.
 - Added KopiaUI to [backups](docs/backups.md#a-free-tool-for-versioned-encrypted-backups-kopiaui), with getting-started steps and its ransomware protection limits.
 - Added backup, recovery, and second-opinion scanner sections to [software I like](docs/software-i-like.md), and more free scanners (urlscan.io, URLhaus, PhishTool, online sandboxes, MetaDefender Cloud, Sucuri SiteCheck, Microsoft file submission) to [free tools](docs/free-tools.md#check-a-suspicious-link-file-or-message).

@@ -43,9 +43,6 @@ A second scanner from a different company can catch what the first missed. Run o
 | Emsisoft Emergency Kit | A portable scanner that runs without installing | "free for private use". Businesses need the Pro version | [Emsisoft](https://www.emsisoft.com/en/help/1702/getting-started/) |
 | ESET Online Scanner | "a free, one-time malware scanner for a Windows PC" | Free | [ESET](https://www.eset.com/int/home/online-scanner/) |
 | Trend Micro HouseCall | A free on-demand scanner for Windows | Free | [Trend Micro](https://www.trendmicro.com/en_us/forHome/products/housecall.html) |
-| Kaspersky Virus Removal Tool and Rescue Disk | An on-demand scanner, and a bootable disk that "Detects and removes malware that blocks Windows" | Free. See the US note below | [Kaspersky](https://www.kaspersky.com/downloads/free-virus-removal-tool), [Kaspersky](https://support.kaspersky.com/utility) |
-
-**US readers and Kaspersky:** since September 2024, the US Commerce Department has barred Kaspersky from providing signature updates in the US. [BIS](https://www.bis.gov/kaspersky). In this guide's view, US readers should use the other tools in this table.
 
 **Retired tools to avoid,** because old copies circulating online no longer get updates:
 
@@ -110,7 +107,6 @@ When Windows will not start at all, boot from a USB stick made on another, clean
 | Hiren's BootCD PE | "The free rescue disk for Windows PCs": a Windows PE desktop with a large set of repair, data recovery, and diagnostic tools. Needs a 64-bit PC with 4 GB of memory or more | Free. A few bundled tools have their own license terms | [Download](https://www.hirensbootcd.org/download/), [USB guide](https://www.hirensbootcd.org/usb-booting/), [guides](https://www.hirensbootcd.org/guides/), [FAQ](https://www.hirensbootcd.org/faq/) |
 | Rufus | "a utility that helps format and create bootable USB flash drives" from a downloaded ISO file | Free, open source | [Rufus](https://rufus.ie/en/) |
 | Ventoy | Puts several ISO files on one USB stick and lets you choose at start-up | Free, open source | [Ventoy](https://www.ventoy.net/en/index.html) |
-| Kaspersky Rescue Disk | A bootable antivirus scan from outside Windows | Free. See the US note above | [Kaspersky](https://support.kaspersky.com/utility) |
 
 **Getting started with Hiren's BootCD PE:**
 

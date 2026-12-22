@@ -55,7 +55,7 @@ Then give a recommendation with your reasons and your confidence. Lean toward re
 
 ```text
 I need to make a rescue USB stick for a computer that may not start properly. I have [a working Windows PC / a Mac] and a [size] USB stick.
-Explain the options: the Windows installation media from Microsoft, a bootable antivirus rescue disk, and a Windows PE rescue environment such as Hiren's BootCD PE. For each, tell me what it is good for, where the official download page is (just the site name; I will type it), and how to check I have the genuine file.
+Explain the options: the Windows installation media from Microsoft, and a Windows PE rescue environment such as Hiren's BootCD PE. For each, tell me what it is good for, where the official download page is (just the site name; I will type it), and how to check I have the genuine file.
 Then guide me through making the one I choose, step by step, and warn me before any step that erases a drive.
 ```
 
